@@ -133,14 +133,18 @@ body,.ml{font-family:Arial,Helvetica,"Noto Sans","Noto Sans Bengali","Nirmala UI
 .steps{position:relative;display:flex;flex-direction:column;gap:3px}
 .steps:before{content:"";position:absolute;left:28px;top:22px;bottom:22px;width:2px;background:var(--line)}
 .st{position:relative;display:grid;grid-template-columns:36px 1fr auto;column-gap:12px;padding:7px 12px;border-radius:12px;border:1px solid transparent;transition:background .3s,border-color .3s,opacity .3s}
-.st .n{width:32px;height:32px;border-radius:50%;background:#fff;border:2px solid #d3d9e8;display:grid;place-items:center;font-size:15px;z-index:1;transition:all .3s}
+.st .n{width:30px;height:30px;border-radius:50%;background:#fff;border:2px solid #d3d9e8;display:grid;place-items:center;font-size:15px;z-index:1;transition:all .3s}
 .st h3{font-size:14px;color:var(--ink);line-height:1.25;margin-top:1px}
 .st h3 small{display:block;font-size:11.5px;font-weight:400;color:var(--mut);margin-top:1px}
 .st .ms{align-self:start;font-size:11px;font-weight:800;color:var(--mut);padding-top:7px;font-variant-numeric:tabular-nums}
 .st .d{grid-column:2/4;font-size:12.5px;color:#34405c}
 .st .d:empty{display:none}
 .st.done h3 small,.st.skip h3 small{display:none}
-.st.done h3,.st.skip h3{margin-top:6px}
+.st.done h3,.st.skip h3{align-self:center;margin-top:0}
+.st.done .ms,.st.skip .ms{padding-top:0;align-self:center}
+.srcs{display:flex;flex-wrap:wrap;gap:6px}
+.sch{display:inline-flex;align-items:center;gap:6px;background:#f6f8fc;border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:12px}
+.sch em{font-style:normal;font-weight:800;font-size:11px;color:#fff;background:var(--ok);border-radius:5px;padding:1px 5px}
 .st .d>*{animation:kf .35s ease both}
 .st.idle{opacity:.72}
 .st.act{background:#f3f6ff;border-color:#cdd9fb}
@@ -160,14 +164,6 @@ body,.ml{font-family:Arial,Helvetica,"Noto Sans","Noto Sans Bengali","Nirmala UI
 .lbar b{text-align:right;font-variant-numeric:tabular-nums}
 .q{font-style:italic;color:#24304d}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
-.src{display:grid;grid-template-columns:20px 1fr 86px;gap:8px;align-items:center;padding:3px 0;border-bottom:1px dashed var(--line);font-size:12.5px}
-.src:last-child{border-bottom:0}
-.src .ic{font-size:14px}
-.src small{color:var(--mut);font-size:11px;font-weight:400}
-.src>span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.src .sc{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:var(--ft)}
-.src .sc span{flex:1;height:5px;background:#edf0f6;border-radius:9px;overflow:hidden}
-.src .sc span i{display:block;height:100%;width:0;background:var(--ok);transition:width .8s ease}
 .chk{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:5px;font-size:12px;color:#2d6b48;font-weight:700}
 .esc{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:3px 10px;font-size:12.5px}
 .esc span{color:var(--mut)}
@@ -200,8 +196,6 @@ body,.ml{font-family:Arial,Helvetica,"Noto Sans","Noto Sans Bengali","Nirmala UI
   .st .n{width:28px;height:28px;font-size:13px}
   .steps:before{left:22px}
   .lbar{grid-template-columns:92px 1fr 36px}
-  .src{grid-template-columns:18px 1fr 64px}
-  .src small{display:none}
   .esc{grid-template-columns:auto 1fr}
   .intro p{font-size:14px}
   .k-hd{padding:12px 14px}.k-bar{padding:0 12px}
@@ -379,7 +373,7 @@ function startClock(){t0=performance.now();clock=every(()=>{$('#ptime').textCont
 function stopClock(){if(clock){clearInterval(clock);timers.delete(clock);clock=null}}
 function lbar(name,pct,top){return '<div class="lbar'+(top?' top':'')+'"><span>'+name+'</span><span class="tr2"><i data-w="'+pct+'"></i></span><b>'+pct+'%</b></div>'}
 function fillBars(root){requestAnimationFrame(()=>requestAnimationFrame(()=>root.querySelectorAll('[data-w]').forEach(i=>i.style.width=i.dataset.w+'%')))}
-function srcRow(s){return '<div class="src"><span class="ic">'+s[0]+'</span><span><b>'+s[1]+'</b> <small>— '+s[2]+'</small></span><span class="sc"><span><i data-w="'+Math.round(s[3]*100)+'"></i></span>'+s[3].toFixed(2)+'</span></div>'}
+function srcRow(s){return '<span class="sch" title="'+s[2]+'">'+s[0]+' <b>'+s[1]+'</b><em>'+s[3].toFixed(2)+'</em></span>'}
 function resetPipe(){renderSteps();setStatus('Sedia');$('#ptime').textContent='⏱ 0.0 s';$('#sumr').className='sumr';$('#sumr').innerHTML='';$('.pipe .k-sub').style.display='';$('#hint').style.display=''}
 function beginPipe(){resetPipe();$('#hint').style.display='none';setStatus('Memproses…','warn');startClock()}
 function endPipe(parts){stopClock();setStatus('Selesai','ok');const s=$('#sumr');s.innerHTML=parts.map(p=>'<span>'+p+'</span>').join('<i class="sep"></i>');s.className='sumr show';$('.pipe .k-sub').style.display='none'}
@@ -414,7 +408,7 @@ async function voiceFlow(id,auto){
   stepD(0,'<div class="box">Menukar 7 saat audio kepada teks…</div>');
   for(let i=0;i<bars.length;i++){bars[i].classList.add('p');await sleep(55,id)}
   vn.querySelector('.vn').classList.remove('playing');
-  const det=stepD(0,'<div class="box">'+lbar('Bahasa dikesan: <b>বাংলা (Bengali)</b>',98,1)+'<div class="alt">Calon lain: हिन्दी 1% · Lain-lain 1% · Audio 0:07 · kualiti baik</div></div>');fillBars(det);
+  const det=stepD(0,'<div class="box">'+lbar('Bahasa dikesan: <b>বাংলা (Bengali)</b> <span class="alt">· calon lain: हिन्दी 1%</span>',98,1)+'</div>');fillBars(det);
   await sleep(700,id);
   // transcript in bubble
   const tx=vn.querySelector('.tx');tx.innerHTML='<div class="tr"><div class="lab"><span class="k-ai">AI</span> Transkrip · বাংলা</div><div class="bn" lang="bn"></div><button class="tgl" data-t="trbm">🌐 Lihat terjemahan BM</button><div class="bm" id="trbm">'+V.trBM+'</div></div>';
@@ -439,7 +433,7 @@ async function voiceFlow(id,auto){
   stepDone(2,'0.3 s',true);await sleep(700,id);
 
   // 5. Knowledge search
-  stepAct(3);const sd=stepD(3,'<div class="box"></div>').firstElementChild;
+  stepAct(3);const sd=stepD(3,'<div class="box srcs"></div>').firstElementChild;
   const srcs=[['⚖️','Akta Pasport 1966','Pasport ialah dokumen milik pemegang',.94],['⚖️','Akta ATIPSOM 2007','Antipemerdagangan Orang & Antipenyeludupan Migran',.91],['📘','Garis panduan JTKSM','Penyimpanan pasport pekerja asing',.88]];
   for(const s of srcs){await sleep(450,id);const w=document.createElement('div');w.innerHTML=srcRow(s);const r=w.firstElementChild;r.classList.add('k-fade');sd.appendChild(r);fillBars(r)}
   await sleep(400,id);stepDone(3,'0.5 s');await sleep(400,id);
@@ -482,7 +476,7 @@ async function faqFlow(id,key){
   await sleep(500,id);
   stepAct(2);$('#presence').textContent='sedang menaip…';const tb=typingBubble();await sleep(700,id);
   stepD(2,'<div class="box"><div class="tags" style="margin-top:0;align-items:center"><b>'+T.intent+'</b><span class="k-chip ok">RISIKO RENDAH</span><span class="k-chip">Keyakinan 0.98</span></div></div>');stepDone(2,'0.2 s');await sleep(500,id);
-  stepAct(3);const sd=stepD(3,'<div class="box"></div>').firstElementChild;
+  stepAct(3);const sd=stepD(3,'<div class="box srcs"></div>').firstElementChild;
   for(const s of T.src){await sleep(320,id);const w=document.createElement('div');w.innerHTML=srcRow(s);const r=w.firstElementChild;r.classList.add('k-fade');sd.appendChild(r);fillBars(r)}
   stepDone(3,'0.4 s');await sleep(400,id);
   stepAct(4);S(4).querySelector('.tt').textContent='5. Jawapan dijana dalam '+d.pill;await sleep(600,id);tb.remove();
