@@ -172,6 +172,7 @@
 .draft[contenteditable=true]{background:#fffbe6;border-color:#f0a020}
 .acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;align-items:center}
 .acts .note{font-size:11px;color:var(--mut);flex-basis:100%}
+.acts .k-btn:disabled{opacity:.5;cursor:default;filter:none}
 .sent{display:none;margin-top:10px;background:#e3f6ec;color:#155f39;border-radius:10px;padding:10px 12px;font-size:13px;font-weight:700}
 .sent.on{display:block}
 .caret:after{content:"▍";color:var(--blue);animation:bl 1s steps(1) infinite;margin-left:1px}
@@ -464,7 +465,9 @@ function classify(text){
   }
   sc.ref='SISPAA-2026-'+(118370+Math.floor(Math.random()*90));
   sc.sms=sc.sms.replace(/SISPAA-2026-\d+/,sc.ref); sc.draft=sc.draft.replace(/SISPAA-2026-\d+/,sc.ref);
-  sc.draft=sc.draft.replace(/Salam sejahtera [^,]+,/,'Salam sejahtera Tuan/Puan,');
+  const agName=sc.fields[1].v, office=sc.dstFull.replace(/^Pegawai /,'').replace(/ \(.*\)$/,'');
+  sc.draft='Salam sejahtera Tuan/Puan,\n\nTerima kasih kerana menghubungi '+agName+'. Aduan anda ('+sc.ref+') mengenai '+sc.fields[0].v.toLowerCase()+(empName?' terhadap '+empName:'')+' telah diterima dan saya ditugaskan mengendalikannya.\n\nMohon lengkapkan maklumat yang ditanda dalam borang aduan anda dan muat naik dokumen sokongan yang berkaitan. Saya akan menghubungi anda dalam '+sc.eta+'.\n\n'+sc.draft.split('\n').slice(-2).join('\n');
+  sc.flag={h:'Tiada aduan lain terhadap majikan ini (30 hari)',rows:[],hint:'✦ AI menyemak rekod SISPAA: tiada corak berulang dikesan. Medan berkeyakinan rendah perlu disahkan dengan pengadu.'};
   sc.who='Pengadu: (pengguna log masuk MyDigital ID)';
   sc.marks=[];
   if(empName) sc.marks.push([empName,'Majikan']);
@@ -570,7 +573,8 @@ function prepOfficer(sc){
   const p=sc.fields.find(f=>f.pri); $('oPri').innerHTML=`<span class="pri ${p.pri}">${p.pri}</span>`;
   $('oWho').textContent=sc.who; $('oEta').textContent=sc.eta;
   $('oSum').innerHTML=sc.sum.map(s=>`<li>${s}</li>`).join('');
-  $('oFlag').innerHTML=`<h4>⚑ ${esc(sc.flag.h)} <span class="k-ai">AI</span></h4><table>${sc.flag.rows.map(r=>`<tr><td>${r[0]}</td><td>${esc(r[1])}</td><td><span class="k-chip">${esc(r[2])}</span></td></tr>`).join('')}</table><p class="hint">${esc(sc.flag.hint)}</p>`;
+  $('oFlag').style.cssText=sc.flag.rows.length?'':'border-color:#cfe9da;background:#f3fbf6';
+  $('oFlag').innerHTML=`<h4 style="${sc.flag.rows.length?'':'color:var(--ok)'}">${sc.flag.rows.length?'⚑':'✓'} ${esc(sc.flag.h)} <span class="k-ai">AI</span></h4><table>${sc.flag.rows.map(r=>`<tr><td>${r[0]}</td><td>${esc(r[1])}</td><td><span class="k-chip">${esc(r[2])}</span></td></tr>`).join('')}</table><p class="hint">${esc(sc.flag.hint)}</p>`;
   const lo=sc.fields.filter(f=>f.c<70).length; $('st1').textContent=(sc.fields.length-lo)+'/'+sc.fields.length;
   updStats(); $('oRuj').textContent=sc.oruj;
   $('draft').textContent=''; $('draft').dataset.full=sc.draft; $('draft').dataset.typed='';

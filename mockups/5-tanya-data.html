@@ -631,7 +631,7 @@ async function demo(){
     var chip=$('[data-fu="forecast"]',card);scrollTo($('.fu',card),'center');await sleep(500);
     chip.classList.add('pulse');await sleep(1300);chip.classList.remove('pulse');
     await runForecast(card);
-    await sleep(700);scrollTo(card,'start');
+    await sleep(700);scrollTo(innerWidth<640?$('figure.chart',card):card,'start');
     toast('✓ Demo selesai – cuba soalan susulan atau contoh lain');
   }catch(e){if(e!==ABORT)throw e}
   finally{if(g===gen){demoRunning=false;busy=false;playBtn.classList.remove('run')}}
