@@ -387,7 +387,7 @@ function initChat(){chat.innerHTML='';add('HARI INI','day');
 function resetAll(){run++;clearAll();setBusy(false);lang='bm';renderLangs();renderChips();setLang('bm',true);initChat();resetPipe();
   $('#field').classList.remove('recording');const m=$('#mic');m.classList.remove('rec');m.innerHTML=MIC;$('#txt').value='';$('#presence').textContent='dalam talian';setChannel('wa')}
 
-function setChannel(ch){$('#phone').classList.toggle('portal',ch==='portal');document.querySelectorAll('.chan button').forEach(b=>b.classList.toggle('on',b.dataset.ch===ch));$('#sbarR').innerHTML=ch==='portal'?'🔒 Portal KESUMA &nbsp;🔋':'▂▄▆ 5G &nbsp;🔋'}
+function setChannel(ch){$('#phone').classList.toggle('portal',ch==='portal');document.querySelectorAll('.chan button').forEach(b=>b.classList.toggle('on',b.dataset.ch===ch));$('#sbarR').innerHTML=ch==='portal'?'🔒 &nbsp;🔋':'▂▄▆ 5G &nbsp;🔋'}
 
 /* ---------- Scenario: voice note (passport) ---------- */
 async function voiceFlow(id,auto){
@@ -455,7 +455,7 @@ async function voiceFlow(id,auto){
 
   // 7. Escalation
   stepAct(5);await sleep(900,id);
-  const ed=stepD(5,'<div class="box"><div class="esc"><span>No. kes</span><b class="ref">'+V.ref+'</b><span>Keutamaan</span><b style="color:var(--bad)">Tinggi · petunjuk buruh paksa</b><span>Dihala ke</span><b>Pegawai JTKSM bertugas</b><span>Sasaran</span><b>Dihubungi dalam 24 jam</b></div><div class="hitl">🧑‍⚖️ Manusia dalam gelung: pegawai menyemak kes sebelum sebarang tindakan penguatkuasaan.</div></div>');
+  const ed=stepD(5,'<div class="box"><div class="esc"><span>No. kes</span><b class="ref">'+V.ref+'</b><span>Keutamaan</span><b style="color:var(--bad)">Tinggi · petunjuk buruh paksa</b><span>Dihala ke</span><b>Pegawai JTKSM bertugas</b><span>Sasaran</span><b>Dihubungi dalam 24 jam</b></div><div class="hitl">🧑‍⚖️ Manusia dalam gelung: pegawai sahkan sebelum sebarang tindakan.</div></div>');
   stepDone(5,'0.2 s');glow(ed.firstElementChild);
   await sleep(500,id);
   const tb2=typingBubble();await sleep(900,id);tb2.remove();
