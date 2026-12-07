@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ms"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portal Rasmi Kementerian Sumber Manusia</title>
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bar:#071440;--hd:#244080;--blue:#1a4fd1;--pink:#e91e63;--dk:#222;--ft:#12306b;--ft2:#0a1840}
+*{box-sizing:border-box;margin:0}
+html{height:100%}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#222;min-height:100%;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.w{max-width:1740px;margin:0 auto;padding:0 88px}
+.bar{background:var(--bar);color:#fff;height:42px;display:flex;align-items:center;justify-content:space-between;padding:0 88px;font-size:13px;font-weight:700}
+.bar span{margin-right:8px;opacity:.9}.bar i{font-style:normal;margin:0 8px;opacity:.4}
+.hd{background:var(--hd);height:114px;display:flex;align-items:center;justify-content:space-between;padding:0 100px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.crest{width:92px;height:76px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 35%,#ffd23f,#c8102e 60%,#7a0a1b);border:3px solid #e6b422}
+.logo small{display:block;font-size:19px;font-weight:400}.logo b{font-size:28px;font-weight:400}
+.ic{display:flex;gap:12px}.ic div{width:58px;height:58px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#c8102e;box-shadow:0 2px 6px #0004}
+.nav{background:#fff;height:76px;display:flex;justify-content:center;gap:62px;box-shadow:0 2px 6px #0002;position:sticky;top:0;z-index:40}
+.mi{position:relative;display:flex;align-items:center;font-size:19px;font-weight:500;cursor:pointer;color:#111;text-transform:uppercase}
+.mi.act{font-weight:700;border-top:5px solid var(--blue);margin-top:-1px}
+.mi em{font-style:normal;font-size:13px;margin-left:6px}
+.dd{display:none;position:absolute;top:76px;left:-24px;background:#fff;min-width:300px;padding:14px 24px;box-shadow:0 8px 18px #0003;z-index:50}
+.mi:hover .dd{display:block}
+.dd a{display:block;padding:10px 0;font-size:18px;font-weight:400;color:#222}.dd a:hover{color:var(--blue)}
+.hero{position:relative;height:534px;overflow:hidden;background:#e7f0fb}
+.sl{position:absolute;inset:0;opacity:0;transition:opacity .8s;display:flex;align-items:center;justify-content:center;padding:0 90px}
+.sl.on{opacity:1}
+.s1{background:linear-gradient(110deg,#fff 0,#dcecff 40%,#b9d8f7)}
+.s2{background:linear-gradient(110deg,#dcdcdc,#f1f1f1)}
+.s3{background:linear-gradient(90deg,#2a0f6e,#7b2cbf 45%,#fff 46%)}
+.s4{background:linear-gradient(110deg,#ffe27a,#ffcd2e)}
+.s1 h2{font-size:54px;line-height:.95;font-style:italic;font-weight:900;color:#0a1a5c;max-width:520px;margin-right:60px}
+.s1 h2 small{display:inline-block;background:#0a1a5c;color:#fff;padding:2px 18px;font-size:34px;margin-bottom:12px}
+.s1 p{max-width:360px;color:#0a1a5c;font-weight:700;font-size:20px}
+.box{background:#fff;border-radius:18px;padding:22px 26px;max-width:380px;box-shadow:0 4px 14px #0002;color:#0a1a5c;font-weight:700;margin-left:40px}
+.qr{background:#0a1a5c;border-radius:20px;color:#ffd23f;padding:22px;text-align:center;font-weight:700;font-style:italic;margin-left:30px;font-size:22px}
+.qr div{width:140px;height:140px;margin:12px auto 0;background:repeating-conic-gradient(#000 0 25%,#fff 0 50%) 0 0/20px 20px;border:6px solid #fff}
+.s2 h3{font-size:34px;color:#333;font-weight:400}.s2 h2{font-size:92px;font-weight:900;color:#333;line-height:1}.s2 h2 b{color:#ff7a00;display:block}
+.s2 img,.person{width:300px;height:380px;margin-left:50px;border-radius:50% 50% 0 0;background:linear-gradient(180deg,#f4c9a5,#ff7a00)}
+.s3 h2{font-size:62px;color:#fff;font-weight:900;line-height:1;margin-right:90px}.s3 h2 b{color:#b3122e}
+.s3 div.r{font-size:30px;color:#222;max-width:560px;text-align:center}
+.s3 .r b{display:block;font-size:76px;color:#b3122e;margin-bottom:12px}
+.s4 h2{font-size:56px;font-style:italic;max-width:560px;font-weight:800;color:#222}.s4 p{font-size:26px;margin-top:18px}
+.arr{position:absolute;top:50%;color:#fff;font-size:44px;opacity:.85;cursor:pointer;z-index:5;user-select:none;text-shadow:0 0 6px #0006}
+.tk{width:calc(100% - 176px);margin:13px 88px;height:57px;background:var(--dk);display:flex;color:#fff;align-items:center;overflow:hidden}
+.tk b{background:var(--pink);height:100%;padding:0 55px;display:flex;align-items:center;font-size:18px;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%);min-width:430px}
+.tk span{padding-left:22px;font-size:18px;white-space:nowrap}
+.sec{padding:36px 0}.gry{background:#f4f5f8}
+h3.t{font-size:24px;font-weight:600;text-transform:uppercase;display:flex;align-items:center;gap:20px;color:#222}
+h3.t:after{content:"";width:70px;height:2px;background:var(--blue)}
+.cr{display:flex;gap:30px;margin:40px 0 20px}
+.lg{flex:1;height:200px;background:#fafafa;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:30px;position:relative;text-align:center}
+.lg:after{content:"";position:absolute;right:0;bottom:0;border-style:solid;border-width:0 0 50px 50px;border-color:transparent transparent #ddd transparent}
+.dots{display:flex;justify-content:center;gap:10px;margin:30px 0 40px}.dots i{width:30px;height:5px;background:#999;border-radius:3px}.dots i:first-child{background:var(--blue)}
+.two{display:grid;grid-template-columns:1fr 700px;gap:24px}
+.tabs{display:flex;gap:8px;margin:34px 0 0}.tabs div{background:#fff;padding:18px 20px;font-size:19px;font-weight:600;color:var(--hd);opacity:.7;cursor:pointer}.tabs div.on{opacity:1;box-shadow:0 -2px 4px #0001}
+.nc{background:#fff;display:flex;gap:30px;padding:14px;height:300px}
+.nc div{flex:1;padding:26px;border:1px solid #eee}.nc h4{font-family:Georgia,serif;font-size:31px;font-weight:400;margin-bottom:16px}.nc p{color:#666;font-size:18px;line-height:1.9;margin-bottom:26px}
+.btn{display:inline-block;border:1px solid var(--blue);color:var(--blue);padding:12px 20px;border-radius:30px;font-size:18px;font-weight:700;cursor:pointer}
+.pp{display:grid;grid-template-columns:1fr 1fr;margin-top:100px}
+.pp a{height:200px;color:#fff;font-weight:700;font-size:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-transform:uppercase}
+.pp a i{font-style:normal;width:86px;height:86px;border-radius:50%;background:#ffffff26;display:flex;align-items:center;justify-content:center;font-size:30px}
+.r1{background:#c8102e}.b1{background:#0c1a9c}
+.ag{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:50px}
+.ag div{background:#fff;height:112px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:17px;text-align:center;gap:8px}
+.ag div:before{content:"";width:50px;height:46px;border-radius:50%;background:radial-gradient(circle,#ffd23f,#c8102e 70%)}
+.q{text-align:center;font-style:italic;color:#666;font-size:30px;padding:46px 0 36px}
+.f1{background:var(--ft);color:#fff;padding:30px 100px;display:flex;justify-content:space-between;font-size:18px;line-height:2.1}
+.f2{background:var(--ft2);color:#a9b2c9;text-align:center;padding:42px 20px 60px;font-size:18px;line-height:3}
+.side{position:fixed;right:0;top:310px;z-index:30;width:51px}.side div{height:52px;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px}.side div+div{background:#1877f2}
+.acc{position:fixed;right:30px;bottom:96px;width:56px;height:56px;border-radius:50%;background:#1a73e8;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;z-index:30;box-shadow:0 2px 8px #0005}
+.up{position:fixed;right:34px;bottom:24px;width:46px;height:46px;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;z-index:30}
+#fab{position:fixed;right:96px;bottom:24px;z-index:60;background:var(--pink);color:#fff;border:0;border-radius:999px;padding:14px 22px;font:700 15px Arial;cursor:pointer;box-shadow:0 8px 24px #e91e6366;height:46px}
+#chat{position:fixed;right:30px;bottom:84px;z-index:70;width:min(420px,calc(100vw - 40px));height:min(620px,calc(100vh - 110px));background:#fff;border-radius:18px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px #0006}
+#chat.on{display:flex}
+.ch{background:var(--hd);color:#fff;padding:16px 20px}.ch b{display:block;font-size:17px}.ch small{opacity:.8}
+#log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:#f4f5f8}
+.m{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.4}
+.m.bot{background:#fff;align-self:flex-start;border-bottom-left-radius:4px}.m.me{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 14px;background:#f4f5f8;max-height:190px;overflow-y:auto}.ruj{margin-top:6px;font-size:12px;color:#5a6a90;border-top:1px solid #e4e8f2;padding-top:5px}.chips .cat{background:#e8eefc;border-color:#c5d2f5;color:#12306b;font-weight:700}.chips .bk{background:#12306b;color:#fff;border-color:#12306b}
+.in{display:flex;gap:8px;padding:12px;border-top:1px solid #eee}.in input{flex:1;border:1px solid #ccd;border-radius:999px;padding:11px 16px;font-size:15px;outline:0}.in button{border:0;background:var(--pink);color:#fff;border-radius:999px;padding:0 18px;font-weight:700;cursor:pointer}
+@media(max-width:900px){.w,.bar,.hd,.f1{padding-left:16px;padding-right:16px}.nav{overflow-x:auto;justify-content:flex-start;gap:22px;padding:0 16px}.mi{font-size:14px;white-space:nowrap}.hero{height:420px}.sl{padding:0 16px;transform-origin:left}.sl>*:not(:first-child){display:none}.s1 h2{font-size:34px}.s2 h2{font-size:44px}.s3 h2{font-size:34px;margin:0}.s4 h2{font-size:34px}.hd .ic{display:none}.logo b{font-size:18px}.two{grid-template-columns:1fr}.cr{overflow-x:auto}.lg{min-width:200px}.tk{width:calc(100% - 32px);margin:10px 16px}.tk b{min-width:auto;padding:0 30px;font-size:13px}.ag{grid-template-columns:repeat(4,1fr)}.nc{flex-direction:column;height:auto}.pp{margin-top:30px}.f1{flex-direction:column}}
+</style></head>
+<body>
+<div class="bar"><div><span>f</span><span>t</span><span>yt</span><span>ig</span></div><div>DIREKTORI<i>|</i>INTRANET<i>|</i>EN<i>|</i>&#128269;</div></div>
+<div class="hd"><div class="logo"><div class="crest"></div><div><small>PORTAL RASMI</small><b>KEMENTERIAN SUMBER MANUSIA</b></div></div>
+<div class="ic"><div>FAQ</div><div style="color:#111">Tel</div><div style="color:#2a6bd6">Aduan</div><div style="color:#333">Menu</div></div></div>
+<div class="nav" id="nav"></div>
+
+<div class="hero" id="hero">
+<div class="sl s1 on"><h2><small>KAJIAN</small><br>TAHAP KESEDIAAN PEMBANGUNAN BAKAT</h2><p>Menilai Tahap Kesediaan Organisasi dalam Pembangunan Bakat Secara Tangkas.</p><div class="box">Mengapa Anda Perlu Sertai?<br><br>Menilai tahap kesediaan pembangunan bakat organisasi.<br>Mengenal pasti peluang penambahbaikan.</div><div class="qr">Imbas Kod QR dan Sertai Kajian Ini Hari Ini!<div></div></div></div>
+<div class="sl s2"><div><h3>GARIS PANDUAN PELAKSANAAN</h3><h2>ATURAN KERJA<b>FLEKSIBEL</b></h2></div><div class="person"></div></div>
+<div class="sl s3"><h2>AGENDA<br><b>REFORMASI</b><br>PERKHIDMATAN AWAM</h2><div class="r"><b>Reformasi Satu Kemestian</b>Kerajaan melangkah dengan iltizam untuk mengubah wajah perkhidmatan awam agar lebih pantas, telus dan berjiwa rakyat.</div></div>
+<div class="sl s4"><div><h2>Latihan kemahiran yang ditawarkan</h2><p>Hubungi kami di talian 03-88865555<br>Isnin - Jumaat, 9.00 pagi - 5.00 petang</p></div></div>
+<div class="arr" style="left:24px" onclick="go(-1)">&#8249;</div><div class="arr" style="right:60px" onclick="go(1)">&#8250;</div>
+</div>
+<div class="tk"><b>PENGUMUMAN/AKTIVITI TERKINI</b><span>BUKU LAPORAN TAHUNAN 2025</span></div>
+
+<div class="sec"><div class="w"><h3 class="t">Perkhidmatan dalam talian</h3>
+<div class="cr"><div class="lg" style="color:#f26b21">MyFutureJobs</div><div class="lg" style="color:#0a3d91">JTM</div><div class="lg" style="color:#c8102e">ePPAX</div><div class="lg" style="color:#0a3d91">TIPS</div><div class="lg" style="color:#c8102e">eIC</div></div>
+<div class="dots"><i></i><i></i></div></div></div>
+
+<div class="sec gry"><div class="w"><div class="two">
+<div><h3 class="t">Info lanjut</h3><div class="tabs"><div class="on">KENYATAAN MEDIA</div><div>AKTIVITI TERKINI</div><div>TENDER</div></div>
+<div class="nc"><div><h4>KENYATAAN MEDIA 2026</h4><p>OKTOBER 2026 Berikut adalah Laporan Media yang mengandungi isu-isu yang berkaitan deng...</p><span class="btn">SELANJUTNYA</span></div><div><h4>KENYATAAN MEDIA 2025</h4><p>KENYATAAN MEDIA (07.08.2025) SEMBANG SANTAI TEH TARIK &ndash; SUARA AKAR UMBI PEKERJA GIG DIANGKAT ...</p><span class="btn">SELANJUTNYA</span></div></div></div>
+<div><h3 class="t">Pautan pantas</h3><div class="pp"><a class="r1"><i>&#128269;</i>Pekerjaan</a><a class="b1"><i>&#129309;</i>Gaji Minimum</a><a class="b1"><i>&#128202;</i>Data Terbuka &amp; Statistik</a><a class="r1"><i>&#128196;</i>e-AKTA</a></div></div>
+</div></div></div>
+
+<div class="sec"><div class="w"><h3 class="t">Jabatan &amp; Agensi</h3>
+<div class="ag"><div>JHEKS</div><div>JKKP</div><div>JPPM</div><div>MAHKAMAH PERUSAHAAN</div><div>JTM</div><div>PTPK</div><div style="color:#2e9e5b">PERKESO</div><div>JPK</div></div>
+<div class="dots"><i></i><i></i><i></i></div>
+<div class="q">" Pekerja MADANI Kesuma Bangsa "</div></div></div>
+
+<div class="f1"><div>Kementerian Sumber Manusia,<br>Aras 6-12, Menara PERKESO Putrajaya,<br>No. 6, Persiaran Perdana, Presint 2,<br>62100 W.P.Putrajaya.</div><div>Tel : 03 8880 6200</div><div>E-mel: aduan.ukk[@]mohr[dot]gov[dot]my</div></div>
+<div class="f2">Tarikh Kemaskini : 3/12/2026.<br>| Dasar Privasi | Polisi Keselamatan | Notis Hakcipta | Penafian |<br>Hakcipta Terpelihara &copy; Kementerian Sumber Manusia 2023.<br>Paparan terbaik menggunakan pelayar Mozilla Firefox dan Google Chrome dengan resolusi skrin 1366 x 768</div>
+
+<div class="side"><div>&#9786;</div><div>f</div></div>
+<div class="acc">&#9855;</div><a class="up" href="#">&#9650;</a>
+<button id="fab" onclick="openChat()">Tanya KESUMA AI</button>
+<div id="chat"><div class="ch"><b>Pembantu AI KESUMA</b><small>Prototaip demonstrasi</small></div><div id="log"></div><div class="chips" id="chips"></div><div class="in"><input id="q" placeholder="Taip soalan anda..." autocomplete="off"><button onclick="send()">Hantar</button></div></div>
+
+<script>
+var M=[["Laman Utama",[]],["Info Korporat",["Menteri dan Timbalan Menteri","Pengurusan Tertinggi","Ketua Pegawai Digital","Profil Korporat","Jabatan & Agensi","Direktori Kakitangan","Carta Organisasi","Prestasi Piagam Pelanggan"]],["Sumber",["Penggajian Pekerja Asing","Polisi Keselamatan Siber","e-AKTA","Perkhidmatan Atas Talian","Penerbitan","Data Terbuka","Statistik Pasaran Buruh Malaysia","Tender","Buku Laporan Tahunan 2025 (KESUMA)"]],["Media",["Kenyataan Media","Keratan Akhbar","Arkib","Galeri"]],["Laman Mikro",["Tribunal Pekerja Gig","Akta Pekerja Gig 2025","Portal e-MASCO","Sistem Insurans Pekerjaan (SIP) PERKESO","Flexible Work Arrangement (FWA)","Gaji Minimum","Portal Psikologi KESUMA"]],["Pertanyaan",["Soalan Lazim","Maklumbalas dan Aduan","Peta Laman","Sistem Pengurusan Aduan Awam (SISPAA)"]]];
+document.getElementById('nav').innerHTML=M.map(function(m,i){return '<div class="mi'+(i?'':' act')+'">'+m[0]+(m[1].length?'<em>&#9660;</em><div class="dd">'+m[1].map(function(x){return '<a>'+x+'</a>'}).join('')+'</div>':'')+'</div>'}).join('');
+var sl=document.querySelectorAll('.sl'),ci=0;
+function go(d){sl[ci].classList.remove('on');ci=(ci+d+sl.length)%sl.length;sl[ci].classList.add('on')}
+setInterval(function(){go(1)},6000);
+var C=["Gaji & Upah","Pekerja Gig","Pekerja Asing","Aduan & Hubungi","Latihan & TVET","Kerja Fleksibel","Pekerjaan","Info Kementerian","Data & Media","Keselamatan & Perusahaan","Tentang AI & English"];
+var E=[
+[0,"Berapa kadar gaji minimum sekarang?",["gaji minimum","kadar gaji","minimum wage","berapa gaji"],"Kadar gaji minimum ditetapkan melalui Perintah Gaji Minimum dan dikemas kini dari semasa ke semasa. Kadar semasa serta tarikh berkuat kuasa dipaparkan di halaman Gaji Minimum.","Laman Mikro > Gaji Minimum"],
+[0,"Siapa layak menerima gaji minimum?",["layak gaji","siapa layak","pengecualian gaji","kelayakan gaji"],"Gaji minimum terpakai kepada pekerja di sektor swasta mengikut syarat dalam Perintah Gaji Minimum. Syarat dan pengecualian terperinci boleh disemak di halaman rujukan.","Laman Mikro > Gaji Minimum"],
+[0,"Majikan tidak bayar gaji, apa saya boleh buat?",["tak bayar gaji","tidak bayar gaji","gaji tertunggak","lewat gaji","unpaid","tak dibayar","tidak dibayar"],"Anda boleh membuat aduan atau tuntutan gaji kepada Jabatan Tenaga Kerja (JTK) yang terdekat. Sediakan kontrak kerja, slip gaji dan bukti bekerja. Aduan juga boleh dihantar melalui SISPAA.","Pertanyaan > Maklumbalas dan Aduan"],
+[0,"Bagaimana kadar kerja lebih masa dikira?",["lebih masa","overtime"],"Di bawah Akta Kerja 1955, kadar kerja lebih masa ialah 1.5 kali kadar bayaran biasa pada hari bekerja, 2 kali pada hari rehat dan 3 kali pada cuti umum, tertakluk pada kelayakan pekerja di bawah Akta.","Sumber > e-AKTA"],
+[0,"Berapa had jam bekerja seminggu?",["jam bekerja","waktu bekerja","jam kerja","working hours","had jam"],"Akta Kerja 1955 (pindaan 2022) menetapkan waktu bekerja biasa tidak melebihi 45 jam seminggu.","Sumber > e-AKTA"],
+[1,"Apa itu Akta Pekerja Gig 2025?",["akta pekerja gig","akta gig"],"Akta ini menyediakan kerangka perlindungan bagi pekerja gig, termasuk hak asas dan mekanisme menyelesaikan pertikaian. Teks akta dan penerangan ringkas tersedia di halaman khasnya.","Laman Mikro > Akta Pekerja Gig 2025"],
+[1,"Bagaimana membuat tuntutan di Tribunal Pekerja Gig?",["tribunal"],"Tuntutan dikemukakan kepada Tribunal Pekerja Gig. Halaman tribunal menyediakan prosedur, borang dan maklumat hubungan. Sediakan bukti seperti rekod pendapatan dan komunikasi dengan platform.","Laman Mikro > Tribunal Pekerja Gig"],
+[1,"Siapa dikira sebagai pekerja gig?",["pekerja gig","siapa gig","penghantar makanan","e hailing","rider","gig worker"],"Secara umum, individu yang mendapat kerja atau tugasan melalui platform digital, contohnya penghantar makanan dan pemandu e-hailing. Definisi tepat tertakluk kepada akta.","Laman Mikro > Akta Pekerja Gig 2025"],
+[1,"Adakah pekerja gig dilindungi PERKESO?",["dilindungi perkeso","perkeso gig","gig perkeso","perlindungan sosial"],"Pekerja gig boleh dilindungi melalui skim keselamatan sosial untuk pekerja bekerja sendiri di bawah PERKESO. Semak syarat caruman dan faedah di portal PERKESO.","Jabatan & Agensi > PERKESO"],
+[2,"Bagaimana majikan memohon pekerja asing?",["mohon pekerja asing","permohonan pekerja asing","ambil pekerja asing","pekerja asing","penggajian"],"Aliran ringkas: (1) majikan daftar ID dan buat permohonan di FWCMS, (2) siasatan dan pengesyoran JTKSM, (3) notifikasi kelulusan, (4) permohonan kuota melalui modul eQuota, (5) hadir temuduga di OSC KSM, (6) slip kelulusan kuota (SKK), (7) bayar levi kepada JIM dalam 30 hari dari tarikh SKK, (8) Surat Kelulusan Bersyarat (SKB).","Sumber > Penggajian Pekerja Asing"],
+[2,"Apa itu sistem FWCMS dan ePPAx?",["apa itu fwcms","fwcms dan","eppax"],"FWCMS ialah sistem untuk permohonan dan pengurusan pekerja asing. ePPAx ialah Sistem Pengurusan Pekerja Asing Bersepadu. Kedua-duanya boleh dicapai melalui bahagian Perkhidmatan Dalam Talian.","Laman Utama > Perkhidmatan Dalam Talian"],
+[2,"Nombor mana untuk bertanya tentang pekerja asing?",["nombor pekerja asing","hubungi pekerja asing","telefon pekerja asing","bertanya pekerja asing"],"Bahagian Pengurusan Pekerja Asing, KSM: 03-8885 2939 / 2940. Bahagian Pekerja Asing, JTKSM: 03-8886 5208 / 2403 / 5235 / 2406. Bahagian Pekerja Asing, JIM (Unit VDR): 03-8880 1589.","Banner: Penggajian Pekerja Asing"],
+[3,"Bagaimana membuat aduan kepada kementerian?",["buat aduan","membuat aduan","nak adu","sispaa","aduan","complaint"],"Aduan boleh dibuat melalui Sistem Pengurusan Aduan Awam (SISPAA), atau dihantar melalui e-mel ke aduan.ukk@mohr.gov.my. Sertakan nama, no. telefon, butiran aduan dan dokumen sokongan.","Pertanyaan > SISPAA"],
+[3,"Bagaimana menyemak status aduan saya?",["status aduan","semak aduan","semak status"],"Status aduan boleh disemak melalui SISPAA menggunakan nombor rujukan aduan. Jika perlu bantuan, hubungi 03 8880 6200.","Pertanyaan > SISPAA"],
+[3,"Saya diberhentikan tanpa sebab, apa langkah saya?",["diberhentikan","dibuang kerja","pemecatan","dipecat","buang kerja","terminated"],"Anda boleh mengemukakan representasi pemecatan tanpa sebab yang wajar kepada Jabatan Perhubungan Perusahaan Malaysia (JPPM) dalam tempoh 60 hari dari tarikh pemberhentian. Sediakan surat pemberhentian dan kontrak kerja.","Jabatan & Agensi > JPPM"],
+[3,"Apakah nombor telefon dan alamat kementerian?",["telefon kementerian","nombor telefon","alamat","hubungi kami","contact","phone","lokasi","pejabat"],"Kementerian Sumber Manusia, Aras 6-12, Menara PERKESO Putrajaya, No. 6, Persiaran Perdana, Presint 2, 62100 W.P. Putrajaya. Tel: 03 8880 6200. E-mel: aduan.ukk@mohr.gov.my.","Footer laman utama"],
+[4,"Apakah kursus kemahiran yang ditawarkan JTM?",["kursus","kemahiran","tvet","latihan","jtm"],"Bidang latihan merangkumi teknologi kimpalan, pengangkutan, sivil, elektronik, penyelenggaraan elektrik, ICT, percetakan dan pengeluaran produk. Maklumat lanjut di portal JTM.","Perkhidmatan Dalam Talian > JTM"],
+[4,"Bagaimana menghubungi JTM?",["hubungi jtm","telefon jtm","emel jtm","contact jtm"],"Talian JTM: 03-8886 5555 (Isnin-Jumaat, 9.00 pagi - 5.00 petang). E-mel: jtm@mohr.gov.my. Portal: www.jtm.gov.my.","Perkhidmatan Dalam Talian > JTM"],
+[4,"Apa itu TIPS (TVET Instructor ePROFILING System)?",["tips","profiling","pengajar tvet"],"TIPS ialah TVET Instructor ePROFILING System, sistem untuk memprofil pengajar TVET bagi memastikan pengajar yang tepat, latihan yang tepat dan masa yang tepat.","Perkhidmatan Dalam Talian > TIPS"],
+[4,"Apa itu Kajian Kesediaan Pembangunan Bakat?",["kajian","bakat","uktvet"],"Kajian ini dijalankan oleh Unit Koordinasi TVET (UKTVET), KESUMA untuk menilai tahap kesediaan organisasi dalam pembangunan bakat secara tangkas dan menyokong inisiatif RMK-13 serta Pelan Tindakan Majlis TVET ASEAN 2021-2030. Imbas kod QR pada banner untuk menyertainya.","Banner utama"],
+[5,"Apa itu aturan kerja fleksibel (FWA)?",["fwa","kerja fleksibel","aturan kerja","flexible work"],"FWA ialah pengaturan yang membolehkan pekerja dan majikan bersetuju mengubah waktu, hari atau tempat bekerja. Garis panduan pelaksanaan boleh dirujuk di halaman FWA.","Laman Mikro > FWA"],
+[5,"Bagaimana memohon FWA daripada majikan?",["mohon fwa","memohon fwa","permohonan fwa","apply fwa"],"Pekerja boleh mengemukakan permohonan bertulis kepada majikan. Di bawah Akta Kerja 1955 (pindaan 2022), majikan perlu memberi keputusan dalam tempoh 60 hari dan menyatakan sebab jika permohonan ditolak.","Laman Mikro > FWA"],
+[6,"Bagaimana mencari pekerjaan?",["cari kerja","mencari kerja","mencari pekerjaan","job","kerja kosong","jawatan kosong","myfuturejobs"],"Gunakan MyFutureJobs, penyedia perkhidmatan pekerjaan kebangsaan, untuk mencari jawatan kosong dan memadankan resume anda.","Perkhidmatan Dalam Talian > MyFutureJobs"],
+[6,"Bagaimana majikan menyiarkan kekosongan jawatan?",["siar jawatan","iklan jawatan","kekosongan","majikan siar"],"Majikan boleh mendaftar dan menyiarkan kekosongan jawatan melalui MyFutureJobs.","Perkhidmatan Dalam Talian > MyFutureJobs"],
+[6,"Apa itu Sistem Insurans Pekerjaan (SIP)?",[" sip ","insurans pekerjaan","hilang kerja","kehilangan pekerjaan"],"SIP memberi bantuan kewangan sementara dan sokongan mencari kerja semula bagi pekerja yang kehilangan pekerjaan, tertakluk kepada syarat. Semak kelayakan di portal SIP PERKESO.","Laman Mikro > SIP PERKESO"],
+[7,"Apakah jabatan dan agensi di bawah KESUMA?",["jabatan","agensi","di bawah kesuma"],"Antaranya JHEKS, JKKP (Keselamatan dan Kesihatan Pekerjaan), JPPM (Perhubungan Perusahaan), Mahkamah Perusahaan, JTM (Tenaga Manusia), PTPK, PERKESO dan JPK.","Info Korporat > Jabatan & Agensi"],
+[7,"Siapakah menteri dan timbalan menteri?",["menteri"],"Profil Menteri dan Timbalan Menteri dipaparkan di halaman Info Korporat.","Info Korporat > Menteri dan Timbalan Menteri"],
+[7,"Apakah waktu operasi pejabat?",["waktu pejabat","waktu operasi","buka pukul","office hours"],"Talian JTM beroperasi Isnin hingga Jumaat, 9.00 pagi - 5.00 petang. Waktu bagi jabatan lain boleh berbeza, sila rujuk laman masing-masing.","Info Korporat > Direktori Kakitangan"],
+[7,"Apa itu Agenda Reformasi Perkhidmatan Awam?",["reformasi","arpa"],"Kerajaan beriltizam mengubah perkhidmatan awam agar lebih pantas, telus dan berjiwa rakyat, dipacu oleh inovasi, semangat kerjasama dan integriti. Laman sesawang: www.arpa.gov.my.","Banner utama"],
+[8,"Di mana boleh dapatkan statistik pasaran buruh?",["statistik","data terbuka","pasaran buruh","data"],"Statistik Pasaran Buruh Malaysia dan Data Terbuka boleh dicapai melalui menu Sumber atau pautan pantas Data Terbuka & Statistik.","Sumber > Statistik Pasaran Buruh Malaysia"],
+[8,"Di mana Buku Laporan Tahunan 2025?",["laporan tahunan","buku laporan"],"Buku Laporan Tahunan 2025 (KESUMA) boleh dimuat turun melalui menu Sumber, dan juga dipaparkan pada ticker pengumuman.","Sumber > Buku Laporan Tahunan 2025"],
+[8,"Apakah kenyataan media terkini?",["kenyataan media","akhbar","media"],"Antara kenyataan terkini: Laporan Media Oktober 2026, dan Kenyataan Media (07.08.2025) mengenai sembang santai teh tarik bersama pekerja gig. Senarai penuh di halaman Media.","Media > Kenyataan Media"],
+[8,"Apa itu Polisi Keselamatan Siber?",["siber","cyber"],"Dokumen polisi yang menggariskan langkah keselamatan maklumat dan siber kementerian. Boleh dirujuk melalui menu Sumber.","Sumber > Polisi Keselamatan Siber"],
+[9,"Apa langkah jika berlaku kemalangan di tempat kerja?",["kemalangan","keselamatan tempat kerja","jkkp","osh"],"Dapatkan rawatan segera, kemudian majikan perlu melaporkan kepada JKKP mengikut peraturan dan pekerja boleh menuntut faedah melalui PERKESO. Rujuk JKKP dan PERKESO untuk prosedur terperinci.","Jabatan & Agensi > JKKP / PERKESO"],
+[9,"Apa itu Mahkamah Perusahaan dan eIC?",["mahkamah perusahaan","eic","industrial court"],"Mahkamah Perusahaan membicarakan pertikaian perusahaan. eIC (e-Industrial Court) ialah sistem dalam talian untuk urusan mahkamah tersebut.","Perkhidmatan Dalam Talian > eIC"],
+[9,"Apa itu portal e-MASCO?",["masco"],"e-MASCO ialah portal rujukan Klasifikasi Pekerjaan Standard Malaysia (MASCO) untuk mengenal pasti kod dan huraian pekerjaan.","Laman Mikro > Portal e-MASCO"],
+[9,"Apa itu Portal Psikologi KESUMA?",["psikologi","kesihatan mental","mental"],"Portal sokongan kesejahteraan psikologi pekerja. Akses melalui menu Laman Mikro.","Laman Mikro > Portal Psikologi KESUMA"],
+[10,"Apa yang boleh dibuat oleh pembantu AI ini?",["boleh buat","fungsi","apa yang ai","siapa awak","siapa kamu","who are you","what can you","pembantu ai"],"Saya boleh menjawab soalan lazim 24 jam dalam Bahasa Melayu dan English, menunjuk halaman yang betul pada portal, dan menyertakan rujukan sumber. Jika soalan di luar bidang saya, saya akan menyerahkannya kepada pegawai.","Prototaip demonstrasi"],
+[10,"Can you answer in English?",["english","inggeris"],"Yes. I can answer questions in English and Bahasa Melayu. Try asking about minimum wage, gig workers, foreign worker applications or how to file a complaint.","Prototaip demonstrasi"],
+[10,"How do I file a complaint?",["file a complaint","how to complain","make a complaint"],"You can submit a complaint via the Public Complaints Management System (SISPAA) or email aduan.ukk@mohr.gov.my. Include your contact details, a description of the issue and supporting documents.","Pertanyaan > SISPAA"],
+[10,"How do employers apply for foreign workers?",["foreign worker","hire foreign"],"Employers register and apply through FWCMS, followed by JTKSM review, quota application via eQuota, attendance at OSC KSM, approval slip (SKK), levy payment to JIM within 30 days and a Conditional Approval Letter (SKB).","Sumber > Penggajian Pekerja Asing"]
+];
+function n(s){return " "+s.toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/ +/g," ").trim()+" "}
+var log=document.getElementById('log'),chipsEl=document.getElementById('chips'),first=true,cur=null;
+function add(t,c,r){var d=document.createElement('div');d.className='m '+c;d.textContent=t;if(r){var x=document.createElement('div');x.className='ruj';x.textContent='Rujukan: '+r;d.appendChild(x)}log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+function chips(){var h='';if(cur===null){h=C.map(function(c,i){return '<button class="cat" onclick="pick('+i+')">'+c+'</button>'}).join('')}else{h='<button class="bk" onclick="pick(null)">&#8249; Kategori</button>'+E.map(function(e,i){return e[0]===cur?'<button onclick="ask('+i+')">'+e[1]+'</button>':''}).join('')}chipsEl.innerHTML=h}
+function pick(i){cur=i;chips()}
+function openChat(){var c=document.getElementById('chat');c.classList.toggle('on');if(first&&c.classList.contains('on')){first=false;add("Salam! Saya pembantu AI KESUMA. Pilih kategori di bawah atau taip soalan anda, contohnya tentang gaji minimum, pekerja gig, pekerja asing atau aduan.","bot");chips()}}
+function reply(e){var t=add("...","bot");setTimeout(function(){t.remove();add(e[3],"bot",e[4]);if(e[0]!==cur){cur=e[0];chips()}},550)}
+function ask(i){add(E[i][1],'me');reply(E[i])}
+function find(q){var t=n(q),b=-1,s=0;for(var i=0;i<E.length;i++){if(n(E[i][1])===t)return i;var sc=0;E[i][2].forEach(function(k){if(t.indexOf(k)>=0)sc+=k.length});if(sc>s){s=sc;b=i}}return b}
+function send(){var i=document.getElementById('q'),v=i.value.trim();if(!v)return;i.value='';add(v,'me');var t=n(v);
+if(/ (terima kasih|thanks|thank you|tq) /.test(t)){return setTimeout(function(){add("Sama-sama! Ada apa-apa lagi yang boleh saya bantu?","bot")},400)}
+if(/ (salam|hai|hello|hi|assalamualaikum|selamat pagi|selamat petang) /.test(t)&&t.length<30){return setTimeout(function(){add("Salam sejahtera! Apa yang boleh saya bantu hari ini?","bot")},400)}
+var k=find(v);if(k>=0)return reply(E[k]);
+var t2=add("...","bot");setTimeout(function(){t2.remove();add("Maaf, saya belum menjumpai jawapan yang tepat. Soalan ini akan dirujuk kepada pegawai (03 8880 6200 / aduan.ukk@mohr.gov.my). Sementara itu, cuba pilih kategori di bawah.","bot");cur=null;chips()},550)}
+document.getElementById('q').addEventListener('keydown',function(e){if(e.key==='Enter')send()});
+</script></body></html>

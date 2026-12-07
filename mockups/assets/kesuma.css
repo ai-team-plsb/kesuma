@@ -1,0 +1,56 @@
+/* Shared design base for KESUMA AI mock-ups. Colours follow the portal prototype. */
+:root{
+  --bar:#071440;--hd:#244080;--blue:#1a4fd1;--pink:#e91e63;--red:#c8102e;
+  --ft:#12306b;--ink:#1d2433;--mut:#5a6a90;--line:#e4e8f2;--bg:#f4f5f8;--card:#fff;
+  --ok:#1e9e5b;--warn:#f0a020;--bad:#d93636;
+  --r:14px;--sh:0 6px 24px #12306b1f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+
+/* Top chrome shared by every demo */
+.k-bar{background:var(--bar);color:#fff;height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:12px;font-weight:700}
+.k-bar a{opacity:.85}.k-bar a:hover{opacity:1}
+.k-hd{background:var(--hd);color:#fff;display:flex;align-items:center;gap:14px;padding:14px 24px}
+.k-crest{width:46px;height:40px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 35%,#ffd23f,#c8102e 60%,#7a0a1b);border:2px solid #e6b422;flex:none}
+.k-hd small{display:block;font-size:11px;opacity:.85;letter-spacing:.06em}
+.k-hd b{font-size:18px;font-weight:400}
+.k-hd .k-title{margin-left:auto;text-align:right}
+.k-hd .k-title b{font-weight:700;font-size:16px}
+.k-proto{display:inline-block;background:#ffd23f;color:#071440;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;letter-spacing:.04em}
+
+/* Layout */
+.k-wrap{max-width:1200px;margin:0 auto;padding:24px}
+.k-card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:20px}
+.k-h1{font-size:26px;font-weight:800;color:var(--ft)}
+.k-h2{font-size:18px;font-weight:700;color:var(--ft);margin-bottom:10px}
+.k-sub{color:var(--mut);font-size:14px}
+
+/* Buttons and chips */
+.k-btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:11px 20px;font-weight:700;font-size:14px;background:var(--blue);color:#fff;transition:transform .1s,filter .15s}
+.k-btn:hover{filter:brightness(1.08)}.k-btn:active{transform:scale(.97)}
+.k-btn.pink{background:var(--pink)}.k-btn.ghost{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+.k-chip{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:#e8eefc;color:var(--ft)}
+.k-chip.ok{background:#e3f6ec;color:var(--ok)}.k-chip.warn{background:#fff3dc;color:#a76a00}.k-chip.bad{background:#fde6e6;color:var(--bad)}
+
+/* Demo control: floating "Main Demo" button + reset */
+.k-demo{position:fixed;right:20px;bottom:20px;z-index:100;display:flex;gap:8px}
+.k-demo .k-btn{box-shadow:0 8px 24px #e91e6366}
+
+/* AI touches */
+.k-ai{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:#7b2cbf;background:#f1e6fb;padding:3px 8px;border-radius:999px}
+.k-ai:before{content:"✦"}
+.k-typing{display:inline-flex;gap:4px}.k-typing i{width:7px;height:7px;border-radius:50%;background:#9aa6c4;animation:kb 1s infinite}
+.k-typing i:nth-child(2){animation-delay:.15s}.k-typing i:nth-child(3){animation-delay:.3s}
+@keyframes kb{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+.k-ruj{margin-top:8px;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:6px}
+.k-ruj:before{content:"Rujukan: ";font-weight:700}
+.k-fade{animation:kf .4s ease both}@keyframes kf{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.k-glow{animation:kg 1.2s ease 2}@keyframes kg{50%{box-shadow:0 0 0 4px #e91e6355}}
+
+.k-foot{text-align:center;color:var(--mut);font-size:12px;padding:24px}
+
+@media(max-width:800px){.k-hd .k-title{display:none}.k-wrap{padding:14px}}
