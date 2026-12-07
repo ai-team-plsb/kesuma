@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ms"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanya Data – KESUMA AI (Prototaip)</title>
+<link rel="stylesheet" href="assets/kesuma.css">
+<style>
+:root{--ai:#7b2cbf;--or:#e8730c}
+body{padding-bottom:72px}
+.k-wrap{padding-top:18px}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.intro p{color:var(--mut);font-size:15px;max-width:860px}
+.intro p b{color:var(--ft)}
+.rep{flex:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 8px 7px 14px;font-size:13px;font-weight:700;color:var(--ft);display:inline-flex;align-items:center;gap:8px;transition:border-color .2s}
+.rep i{font-style:normal;background:#c5cde0;color:#fff;border-radius:999px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:12px;padding:0 6px;transition:background .2s}
+.rep.has i{background:var(--blue)}
+.rep.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.08);border-color:var(--blue)}}
+
+/* Ask box */
+.ask{padding:18px 20px 16px}
+.sbar{display:flex;align-items:center;gap:10px;border:2px solid #d5dcec;border-radius:999px;padding:6px 6px 6px 20px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.sbar:focus-within,.sbar.on{border-color:var(--blue);box-shadow:0 0 0 5px #1a4fd11f}
+.sbar>svg{flex:none;color:var(--mut)}
+#q{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:19px;color:var(--ink);background:transparent;padding:10px 0}
+#q::placeholder{color:#8792ad}
+.mic{flex:none;width:46px;height:46px;border-radius:50%;border:0;background:#eef2fb;color:var(--blue);display:grid;place-items:center;position:relative;transition:background .2s,color .2s}
+.mic:hover{background:#e1e8fa}
+.mic.rec{background:var(--pink);color:#fff}
+.mic.rec:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:3px solid var(--pink);animation:ring 1s infinite}
+@keyframes ring{from{opacity:.8;transform:scale(.85)}to{opacity:0;transform:scale(1.35)}}
+.go{padding:13px 24px;font-size:16px;flex:none}
+.go.press{transform:scale(.93);filter:brightness(1.2)}
+.ex{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.ex>span,.fu>span{font-size:11.5px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin-right:2px}
+button.k-chip{border:1px solid transparent;font-size:13px;padding:7px 13px;text-align:left;line-height:1.3;transition:background .15s,border-color .15s,transform .1s}
+button.k-chip:hover{background:#dbe5fb;border-color:#b9c9f3}
+button.k-chip:active{transform:scale(.97)}
+.k-chip .tag{display:inline-block;font-size:10px;font-weight:800;background:#fff;color:var(--blue);border-radius:4px;padding:1px 4px;margin-right:6px;vertical-align:1px}
+
+/* Results */
+#results{margin-top:18px;display:flex;flex-direction:column;gap:18px}
+.empty{border:2px dashed #d5dcec;border-radius:var(--r);padding:26px;background:#fbfcfe;text-align:center}
+.empty .em-h{display:flex;flex-direction:column;align-items:center;gap:8px}
+.empty .em-h b{font-size:18px;color:var(--ft)}
+.em-g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px auto 0;max-width:900px;text-align:left}
+.em-g div{background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 10px #12306b0f;display:grid;grid-template-columns:40px 1fr;gap:2px 12px}
+.em-g svg{grid-row:span 2;width:40px;height:40px;padding:9px;border-radius:10px;background:#eef2fb;color:var(--blue)}
+.em-g b{color:var(--ft);font-size:14px}.em-g span{color:var(--mut);font-size:13px}
+.em-src{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;font-size:12px;color:var(--mut)}
+.em-src b{margin-right:4px}
+
+.res{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:20px 22px;scroll-margin-top:12px;border-top:4px solid var(--ai)}
+.res.sub{margin-left:34px;border-top-color:#b48ae0;position:relative}
+.res.sub:before{content:"";position:absolute;left:-22px;top:-20px;height:56px;width:16px;border-left:2px solid #d9c6ef;border-bottom:2px solid #d9c6ef;border-bottom-left-radius:12px}
+.res-top{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.qe{flex:1 1 360px;min-width:0}
+.qe-l{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px;font-size:12px;color:var(--mut);font-weight:700}
+.qe-l .lang{background:var(--bg);border-radius:999px;padding:2px 8px}
+.qe h2{font-size:21px;color:var(--ft);line-height:1.3}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.kpi{background:var(--bg);border-radius:10px;padding:8px 14px;min-width:132px;border-left:3px solid var(--blue)}
+.kpi small{display:block;font-size:10.5px;color:var(--mut);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.kpi b{font-size:22px;color:var(--ft);white-space:nowrap}.kpi b em{font-style:normal}
+.kpi b span{font-size:12px;font-weight:700;color:var(--mut);margin-left:3px}
+.kpi.good{border-left-color:var(--ok)}.kpi.good b{color:#14774a}
+.kpi.ai{border-left-color:var(--ai);background:#f6effd}.kpi.ai b{color:#5b2a8f}
+
+.think{margin-top:16px;background:#faf8fe;border:1px dashed #d4bff0;border-radius:12px;padding:14px 16px}
+.th-h{display:flex;align-items:center;gap:10px;font-weight:700;color:#5b2a8f;font-size:14px;margin-bottom:4px}
+.steps li{list-style:none;display:grid;grid-template-columns:24px 1fr;gap:1px 10px;padding:6px 0;font-size:13.5px;align-items:center}
+.steps .st{grid-row:span 2;align-self:start;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#e8eefc;color:var(--ft);font-size:11px;font-weight:800;transition:background .2s}
+.steps b{color:var(--ft)}.steps .d{color:var(--mut);font-size:12.5px;grid-column:2}
+.spin{width:12px;height:12px;border:2px solid #b9c9f3;border-top-color:var(--blue);border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.steps li.done .st{background:var(--ok);color:#fff}
+.steps li.new{animation:hl 1.6s ease}
+@keyframes hl{0%,40%{background:#f1e6fb}100%{background:transparent}}
+.think.out{animation:tout .3s ease forwards}
+@keyframes tout{to{opacity:0;transform:translateY(-6px)}}
+
+.body{animation:kf .45s ease both}
+.ins{margin-top:16px;background:linear-gradient(90deg,#f6effd,#fff 75%);border-left:4px solid var(--ai);border-radius:10px;padding:12px 16px}
+.ins p{font-size:16.5px;line-height:1.55;margin-top:6px}
+.ins p b{color:var(--ft)}
+.ins .ins2{margin-top:10px;padding-top:10px;border-top:1px dashed #d9c6ef;font-size:15.5px;line-height:1.55}
+.ins .ins2 .mut{color:var(--mut);font-size:14px}
+.caret:after{content:"";display:inline-block;width:2px;height:1.05em;background:var(--ai);margin-left:2px;vertical-align:-2px;animation:blink .8s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;margin-top:16px;align-items:start}
+.lay.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+figure.chart{position:relative;margin:0;min-width:0}
+figcaption b{display:block;font-size:16.5px;color:var(--ft);line-height:1.3}
+figcaption span{font-size:13px;color:var(--mut)}
+.cv{margin-top:8px;min-height:180px}
+.cv svg{display:block;overflow:visible}
+.dnote{font-size:11.5px;color:var(--mut);font-style:italic;margin-top:2px;display:flex;align-items:center;gap:6px}
+.dnote:before{content:"ⓘ";font-style:normal}
+.tip{position:absolute;left:0;top:0;pointer-events:none;background:#071440;color:#fff;font-size:12.5px;line-height:1.4;padding:7px 10px;border-radius:8px;box-shadow:0 6px 18px #0004;opacity:0;transition:opacity .12s;white-space:nowrap;z-index:5}
+.tip.on{opacity:1}
+[data-tip]{cursor:pointer}
+rect[data-tip]:hover{filter:brightness(1.12)}
+.an-line{clip-path:inset(0 100% 0 0);animation:rv 1.3s cubic-bezier(.4,.1,.2,1) forwards;animation-delay:var(--d,0s)}
+@keyframes rv{to{clip-path:inset(0 0 0 0)}}
+.an-fade{opacity:0;animation:fi .45s ease forwards;animation-delay:var(--d,0s)}
+@keyframes fi{to{opacity:1}}
+.an-bx{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:gx .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,0s)}
+.an-by{transform-box:fill-box;transform-origin:center bottom;transform:scaleY(0);animation:gx .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,0s)}
+@keyframes gx{to{transform:none}}
+
+.side{display:flex;flex-direction:column;gap:10px;min-width:0}
+.side details{border:1px solid var(--line);border-radius:10px;background:#fff}
+.side summary{cursor:pointer;padding:10px 14px;font-weight:700;font-size:14px;color:var(--ft);list-style:none;display:flex;align-items:center;gap:8px}
+.side summary::-webkit-details-marker{display:none}
+.side summary:after{content:"▾";margin-left:auto;transition:transform .2s;color:var(--mut)}
+.side details[open] summary:after{transform:rotate(180deg)}
+.side summary:hover{color:var(--blue)}
+.how .steps{padding:0 14px 8px}
+.how .steps li{padding:5px 0;font-size:13px}
+.tw{max-height:280px;overflow:auto;padding-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:6px 12px;text-align:right;border-top:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{background:var(--bg);font-size:11.5px;color:var(--mut);position:sticky;top:0}
+tr.fc td{font-style:italic;color:#5b2a8f;background:#faf7fe}
+.side .k-ruj{margin-top:0}
+.en .k-ruj:before{content:"Source: "}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;color:var(--ft);transition:border-color .15s,color .15s,background .15s}
+.act:hover{border-color:var(--blue);color:var(--blue)}
+.act.done{background:#e3f6ec;color:#14774a;border-color:#bfe6cf;cursor:default}
+.fu{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+button.fuq{background:#f1e6fb;color:#5b2a8f}
+button.fuq:hover{background:#e7d5f8;border-color:#cfb2ee}
+button.fuq.used{background:#eef0f4;color:#7b86a3;cursor:default}
+button.fuq.used:before{content:"✓ "}
+.pulse{animation:kg 1.2s ease 2;border-color:var(--pink)!important}
+
+/* "Why" answer */
+.why{margin-top:14px}
+.why .warnrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fac{margin-top:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fac li{list-style:none;background:var(--bg);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:28px 1fr;gap:4px 10px}
+.fac li>i{font-style:normal;grid-row:span 3;width:26px;height:26px;border-radius:50%;background:#e8dcf6;color:#5b2a8f;font-weight:800;display:grid;place-items:center;font-size:13px}
+.fac li b{color:var(--ft);font-size:14.5px}.fac li span{font-size:13.5px;color:#3c4763}
+.fac li em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--mut)}
+.cav{margin-top:12px;font-size:13px;color:#7a5200;background:#fff8e8;border-radius:8px;padding:9px 12px}
+.why .acts{margin-top:12px}
+
+.toast{position:fixed;left:20px;bottom:26px;transform:translateY(20px);background:#071440;color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;font-weight:700;box-shadow:0 10px 30px #0004;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:none}
+#play.run{filter:saturate(.6);cursor:progress}
+
+.toast{text-align:left}
+@media(max-width:980px){.lay,.lay.two{grid-template-columns:1fr}.em-g{grid-template-columns:1fr}}
+@media(max-width:640px){
+  .intro{flex-direction:column;align-items:flex-start;gap:10px}
+  .intro p{font-size:14px}
+  .ask{padding:14px}
+  .sbar{padding:4px 4px 4px 14px;gap:6px}
+  .sbar>svg{display:none}
+  #q{font-size:16px}
+  .mic{width:40px;height:40px}
+  .go{padding:11px 14px;font-size:14px}.go .gt{display:none}
+  button.k-chip{font-size:12.5px}
+  .res{padding:16px}
+  .res.sub{margin-left:14px}.res.sub:before{left:-12px;width:8px}
+  .qe h2{font-size:18px}
+  .kpis{width:100%;justify-content:flex-start}
+  .kpi{flex:1 1 calc(50% - 10px);min-width:0;padding:8px 10px}
+  .kpi b{font-size:19px}
+  .ins p{font-size:15px}
+  .fac{grid-template-columns:1fr}
+  .toast{left:10px;bottom:66px;max-width:calc(100% - 20px)}
+  .k-demo{right:10px;bottom:10px}.k-demo .k-btn{padding:9px 14px;font-size:13px}
+}
+</style></head><body>
+<div class="k-bar"><a href="index.html">‹ Semua demo</a><span class="k-proto">PROTOTAIP – BUKAN SISTEM RASMI</span></div>
+<div class="k-hd"><div class="k-crest"></div><div><small>KEMENTERIAN SUMBER MANUSIA</small><b>KESUMA AI</b></div><div class="k-title"><small>Demo 05</small><b>Tanya Data</b></div></div>
+
+<main class="k-wrap">
+  <div class="intro">
+    <p><b>Tanya statistik pasaran buruh dalam bahasa biasa (BM atau English)</b> — AI pilih set data yang betul, lukis carta, terangkan dapatan dalam 2–3 ayat dan tunjuk sumbernya.</p>
+    <button class="rep" id="rep" type="button" title="Item yang ditambah ke laporan draf">Laporan draf <i id="repN">0</i></button>
+  </div>
+
+  <section class="k-card ask">
+    <form class="sbar" id="f" autocomplete="off">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="text" aria-label="Soalan anda" placeholder="Tanya apa sahaja tentang pasaran buruh…">
+      <button type="button" class="mic" id="mic" aria-label="Tanya dengan suara" title="Tanya dengan suara"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <button type="submit" class="k-btn go" id="go"><span class="gt">Tanya</span> ✦</button>
+    </form>
+    <div class="ex" id="ex"><span>Cuba tanya</span></div>
+  </section>
+
+  <section id="results" aria-live="polite"></section>
+</main>
+<div class="k-foot">Mock-up cadangan · Data rekaan · Bukan laman rasmi Kementerian Sumber Manusia</div>
+<div class="k-demo"><button class="k-btn ghost" id="reset">↺ Set semula</button><button class="k-btn pink" id="play">▶ Main Demo</button></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+var OR='#e8730c', ORT='#b85a00', BL='#1a4fd1', BL2='#a8bcee', TX='#1d2433', MU='#5a6a90', AI='#7b2cbf';
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function nf(v,d){return Number(v).toLocaleString('en-MY',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})}
+function sgn(v,d){return (v<0?'−':v>0?'+':'')+nf(Math.abs(v),d)}
+function kfmt(v){return v>=1000?nf(v/1000,1)+'k':nf(v)}
+function tickfmt(v){return v>=10000?nf(v/1000)+'k':nf(v)}
+function r1(v){return Math.round(v*10)/10}
+function nice(max){var raw=max/4,mag=Math.pow(10,Math.floor(Math.log10(raw))),n=raw/mag,st=n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10;st*=mag;return{top:Math.ceil(max/st)*st,step:st}}
+
+/* ---------------- Labels ---------------- */
+var LBL={
+ ms:{det:'Bahasa Melayu dikesan',q:'Soalan anda',think:'AI sedang menganalisis soalan anda…',sum:'Ringkasan AI',how:'Bagaimana AI menjawab',tbl:'Lihat jadual data',fu:'Soalan susulan',note:'Data ilustrasi untuk demonstrasi',add:'Tambah ke laporan',added:'✓ Dalam laporan',ask:'Tanya susulan',sub:'Susulan'},
+ en:{det:'English dikesan · jawapan dalam English',q:'Your question',think:'AI is analysing your question…',sum:'AI summary',how:'How AI answered',tbl:'View data table',fu:'Follow-up questions',note:'Data ilustrasi untuk demonstrasi · Illustrative data for demonstration',add:'Add to report',added:'✓ In report',ask:'Ask follow-up',sub:'Follow-up'}
+};
+
+/* ---------------- Fictional demo datasets ---------------- */
+var VAC=[['Pembuatan',18420],['Perdagangan borong & runcit',12960],['Pembinaan',9870],['Penginapan & makanan',8310],['Maklumat & komunikasi',6450],['Kesihatan & kerja sosial',4980]];
+var WAGE=[['Selangor',1284],['Johor',962],['W.P. Kuala Lumpur',845],['Pulau Pinang',512],['Perak',438],['Sabah',389],['Sarawak',342],['Kedah',301],['Negeri Sembilan',276],['Melaka',214],['Pahang',198],['Kelantan',152],['Terengganu',131],['Perlis',47],['W.P. Labuan',29],['W.P. Putrajaya',22]];
+var TVET=[['2020',182400],['2021',196100],['2022',231500],['2023',258300],['2024',287600],['2025',314200]];
+var GIG=[['Jan',21420],['Feb',19780],['Mar',24130],['Apr',22640],['May',27910],['Jun',26350],['Jul',29840],['Aug',31220],['Sep',30460],['Oct',33710],['Nov',35110]];
+function sum(a){return a.reduce(function(s,x){return s+x[1]},0)}
+var VS=sum(VAC), WS=sum(WAGE), GS=sum(GIG);
+
+var Q={
+ youth:'Bandingkan kadar pengangguran belia Sabah dan Selangor 2022–2025',
+ vac:'Sektor mana paling banyak kekosongan jawatan di MyFutureJobs bulan ini?',
+ wage:'Berapa aduan gaji tertunggak mengikut negeri tahun ini?',
+ tvet:'Trend pendaftaran kursus TVET 2020–2025',
+ gig:'Show gig workers registered with PERKESO by month in 2026'
+};
+
+var D={
+ youth:{lang:'ms',file:'pengangguran-belia-sabah-selangor',
+  how:[['Faham soalan','Niat: bandingkan trend · Metrik: kadar pengangguran belia · Negeri: Sabah, Selangor'],
+       ['Pilih set data','Statistik Pasaran Buruh – pengangguran belia mengikut negeri'],
+       ['Penapis','Negeri: Sabah, Selangor · Tahun: 2022–2025 · Umur: 15–24'],
+       ['Kira & lukis carta','Purata tahunan dan jurang (mata %) → carta garis, 2 siri']],
+  kpis:[{l:'Jurang 2025',v:5.7,d:1,u:'mata %'},{l:'Perubahan Sabah',v:-2.7,d:1,sg:1,u:'mata',tone:'good'},{l:'Perubahan Selangor',v:-0.8,d:1,sg:1,u:'mata',tone:'good'}],
+  ins:'Kadar pengangguran belia <b>Sabah kekal lebih tinggi</b> berbanding Selangor sepanjang 2022–2025, walaupun <b>jurang mengecil daripada 7.6 kepada 5.7 mata peratusan</b>. Sabah turun 2.7 mata (16.8% → 14.1%), manakala Selangor turun 0.8 mata (9.2% → 8.4%).',
+  chart:{type:'line',title:'Sabah kekal lebih tinggi, tetapi jurang dengan Selangor semakin mengecil',sub:'Kadar pengangguran belia (umur 15–24), %, 2022–2025',yLabel:'Kadar pengangguran (%)',x:['2022','2023','2024','2025'],fx:'2026',yMax:20,ticks:[0,5,10,15,20],gaps:[0,3],
+   series:[{name:'Sabah',color:OR,tc:ORT,v:[16.8,15.9,14.9,14.1],pos:'above',f:{v:13.2,lo:12.2,hi:14.2}},
+           {name:'Selangor',color:BL,tc:BL,v:[9.2,8.9,8.6,8.4],pos:'below',f:{v:8.1,lo:7.6,hi:8.6}}]},
+  src:'Data Terbuka KESUMA – Statistik Pasaran Buruh, pengangguran belia mengikut negeri (data ilustrasi)',
+  fu:[['why','Kenapa Sabah lebih tinggi?'],['gender','Tunjuk mengikut jantina'],['forecast','Ramalkan 2026']]
+ },
+ vac:{lang:'ms',file:'kekosongan-mengikut-sektor',
+  how:[['Faham soalan','Niat: kedudukan sektor · Metrik: kekosongan jawatan aktif · Tempoh: bulan semasa'],
+       ['Pilih set data','MyFutureJobs – kekosongan jawatan aktif mengikut sektor (MSIC)'],
+       ['Penapis','Status: aktif · Tarikh: 1–7 Dis 2026 · Seluruh Malaysia'],
+       ['Kira & lukis carta','Jumlah ikut sektor → 6 teratas → carta palang mendatar']],
+  kpis:[{l:'Jumlah 6 sektor',v:VS,d:0},{l:'Bahagian Pembuatan',v:VAC[0][1]/VS*100,d:1,u:'%'},{l:'Sektor #1',txt:'Pembuatan'}],
+  ins:'<b>Pembuatan</b> mendahului dengan <b>18,420 kekosongan aktif</b> — kira-kira 1.4 kali ganda sektor kedua, Perdagangan borong & runcit (12,960). Enam sektor teratas menawarkan '+nf(VS)+' kekosongan setakat 7 Disember 2026.',
+  chart:{type:'hbar',title:'Pembuatan menawarkan paling banyak kekosongan jawatan bulan ini',sub:'Kekosongan jawatan aktif di MyFutureJobs, 6 sektor teratas, Disember 2026 (setakat 7 Dis)',xLabel:'Bilangan kekosongan aktif',items:VAC,hl:1,unit:'kekosongan'},
+  tbl:{h:['#','Sektor','Kekosongan','Bahagian (%)'],r:VAC.map(function(x,i){return[i+1,x[0],nf(x[1]),nf(x[1]/VS*100,1)]})},
+  src:'Data Terbuka KESUMA – MyFutureJobs, kekosongan jawatan mengikut sektor (data ilustrasi)',
+  fu:[['q:tvet','Trend pendaftaran kursus TVET 2020–2025'],['q:youth','Bandingkan pengangguran belia Sabah & Selangor']]
+ },
+ wage:{lang:'ms',file:'aduan-gaji-tertunggak-mengikut-negeri',
+  how:[['Faham soalan','Niat: jumlah mengikut negeri · Metrik: aduan gaji tertunggak · Tempoh: tahun semasa'],
+       ['Pilih set data','Aduan Jabatan Tenaga Kerja (Semenanjung, Sabah & Sarawak) – kategori gaji'],
+       ['Penapis','Kategori: gaji tidak/lewat dibayar · 1 Jan–30 Nov 2026 · 16 negeri & WP'],
+       ['Kira & lukis carta','Kiraan ikut negeri → susun menurun → carta palang mendatar']],
+  kpis:[{l:'Jumlah aduan',v:WS,d:0},{l:'3 negeri teratas',v:(WAGE[0][1]+WAGE[1][1]+WAGE[2][1])/WS*100,d:0,u:'%'},{l:'Tertinggi',txt:'Selangor'}],
+  ins:'<b>Selangor, Johor dan Kuala Lumpur</b> mencatat <b>separuh ('+nf((WAGE[0][1]+WAGE[1][1]+WAGE[2][1])/WS*100)+'%)</b> daripada '+nf(WS)+' aduan gaji tertunggak yang diterima pada Jan–Nov 2026. Selangor sahaja menyumbang '+nf(WAGE[0][1])+' aduan ('+nf(WAGE[0][1]/WS*100)+'%).',
+  chart:{type:'hbar',title:'Separuh aduan gaji tertunggak datang dari tiga negeri',sub:'Aduan gaji tertunggak diterima mengikut negeri, Jan–Nov 2026',xLabel:'Bilangan aduan',items:WAGE,hl:3,unit:'aduan',rowH:25},
+  tbl:{h:['Negeri','Aduan','Bahagian (%)'],r:WAGE.map(function(x){return[x[0],nf(x[1]),nf(x[1]/WS*100,1)]})},
+  src:'Data Terbuka KESUMA – Statistik Aduan Jabatan Tenaga Kerja (data ilustrasi)',
+  fu:[['q:vac','Sektor paling banyak kekosongan bulan ini'],['q:youth','Bandingkan pengangguran belia Sabah & Selangor']]
+ },
+ tvet:{lang:'ms',file:'pendaftaran-tvet-2020-2025',
+  how:[['Faham soalan','Niat: trend masa · Metrik: pendaftaran kursus TVET · Tempoh: 2020–2025'],
+       ['Pilih set data','Pendaftaran Latihan TVET – JTM, PTPK & institusi latihan KESUMA'],
+       ['Penapis','Tahun: 2020–2025 · Semua peringkat (Sijil – Diploma) · Seluruh Malaysia'],
+       ['Kira & lukis carta','Jumlah tahunan & perubahan (%) → carta lajur']],
+  kpis:[{l:'Pendaftaran 2025',v:314200,d:0},{l:'Pertumbuhan 2020–25',v:(314200/182400-1)*100,d:0,sg:1,u:'%',tone:'good'},{l:'Lonjakan terbesar',txt:'2022',u:'+18%'}],
+  ins:'Pendaftaran kursus TVET <b>meningkat 72%</b> dalam tempoh lima tahun, daripada 182,400 (2020) kepada <b>314,200 (2025)</b>. Lonjakan tahunan terbesar berlaku pada 2022 (+18%), dan pertumbuhan kekal sekitar 9–12% setahun sejak itu.',
+  chart:{type:'col',title:'Pendaftaran TVET meningkat setiap tahun sejak 2020',sub:'Jumlah pendaftaran kursus TVET, 2020–2025',yLabel:'Pendaftaran',items:TVET,hl:[5],unit:'pendaftaran'},
+  tbl:{h:['Tahun','Pendaftaran','Perubahan (%)'],r:TVET.map(function(x,i){return[x[0],nf(x[1]),i?sgn((x[1]/TVET[i-1][1]-1)*100,1):'–']})},
+  src:'Data Terbuka KESUMA – Pendaftaran Latihan TVET (JTM & PTPK) (data ilustrasi)',
+  fu:[['q:vac','Sektor paling banyak kekosongan bulan ini'],['q:gig','Gig workers registered with PERKESO in 2026']]
+ },
+ gig:{lang:'en',file:'gig-workers-perkeso-2026',
+  how:[['Understand question','Intent: monthly trend · Metric: new gig-worker registrations · Period: 2026'],
+       ['Choose dataset','PERKESO – Self-Employment Social Security Scheme, gig-worker registrations'],
+       ['Filters','Year: 2026 · Months: Jan–Nov (Dec incomplete) · All platforms & states'],
+       ['Compute & chart','Monthly counts → column chart']],
+  kpis:[{l:'Total Jan–Nov',v:GS,d:0},{l:'Jan → Nov',v:(35110/21420-1)*100,d:0,sg:1,u:'%',tone:'good'},{l:'Peak month',txt:'Nov'}],
+  ins:'Gig-worker registrations with PERKESO <b>rose 64%</b> from January (21,420) to November (35,110) 2026, totalling <b>'+nf(GS)+'</b> so far this year. Monthly sign-ups stepped up from May and have stayed above 26,000 since.',
+  chart:{type:'col',title:'Gig-worker registrations climbed steadily through 2026',sub:'New gig-worker registrations with PERKESO by month, Jan–Nov 2026 (December not yet complete)',yLabel:'Registrations',items:GIG,hl:[10],unit:'registrations'},
+  tbl:{h:['Month','Registrations','vs prev. month'],r:GIG.map(function(x,i){return[x[0]+' 2026',nf(x[1]),i?sgn((x[1]/GIG[i-1][1]-1)*100,1)+'%':'–']})},
+  src:'KESUMA Open Data – PERKESO gig-worker social security registrations (illustrative data)',
+  fu:[['q:tvet','Trend pendaftaran kursus TVET 2020–2025'],['q:wage','Aduan gaji tertunggak mengikut negeri']]
+ },
+ gender:{lang:'ms',file:'pengangguran-belia-jantina-2025',
+  how:[['Faham soalan','Susulan: pecahan jantina bagi soalan sebelum (Sabah, Selangor)'],
+       ['Pilih set data','Statistik Pasaran Buruh – pengangguran belia mengikut negeri & jantina'],
+       ['Penapis','Tahun: 2025 · Umur: 15–24 · Jantina: Lelaki, Perempuan'],
+       ['Kira & lukis carta','Kadar ikut jantina → carta lajur berkumpulan']],
+  ins:'Pada 2025, <b>belia perempuan mencatat kadar pengangguran lebih tinggi</b> di kedua-dua negeri. Jurang jantina lebih besar di Sabah (<b>2.1 mata</b>: 15.3% berbanding 13.2%) berbanding Selangor (1.1 mata: 9.0% berbanding 7.9%).',
+  chart:{type:'gcol',title:'Belia perempuan lebih terkesan, terutamanya di Sabah',sub:'Kadar pengangguran belia (umur 15–24) mengikut jantina, %, 2025',yLabel:'Kadar pengangguran (%)',yMax:20,ticks:[0,5,10,15,20],cats:['Sabah','Selangor'],
+   groups:[{name:'Lelaki',color:'#12306b',v:[13.2,7.9]},{name:'Perempuan',color:'#2a9d8f',v:[15.3,9.0]}]},
+  tbl:{h:['Negeri','Lelaki (%)','Perempuan (%)','Jurang (mata)'],r:[['Sabah','13.2','15.3','2.1'],['Selangor','7.9','9.0','1.1']]},
+  src:'Data Terbuka KESUMA – Statistik Pasaran Buruh, pengangguran belia mengikut jantina (data ilustrasi)'
+ },
+ why:{lang:'ms',type:'text',
+  how:[['Faham soalan','Soalan "kenapa" – memerlukan tafsiran, bukan pengiraan'],
+       ['Cari bukti','Statistik pasaran buruh, data MyFutureJobs & ringkasan kajian (ilustrasi)'],
+       ['Susun faktor','Faktor yang sering dikaitkan · tahap sokongan bukti · had data']],
+  ins:'Data ini menunjukkan <b>apa</b> yang berlaku, bukan <b>mengapa</b>. Berdasarkan data dan kajian berkaitan, beberapa faktor <b>mungkin</b> menyumbang kepada kadar yang lebih tinggi di Sabah:',
+  fac:[['Struktur ekonomi','Lebih bergantung pada pertanian, perladangan dan pelancongan yang bermusim, dengan kurang jawatan formal peringkat permulaan berbanding hab perkilangan & perkhidmatan di Selangor.','Sokongan bukti: sederhana–tinggi'],
+       ['Jarak & akses luar bandar','Peluang kerja tertumpu di beberapa bandar utama; belia di kawasan pedalaman lebih sukar menghadiri temu duga dan latihan.','Sokongan bukti: sederhana'],
+       ['Ketidakpadanan kemahiran','Kekosongan yang memerlukan kemahiran teknikal tertentu mungkin tidak sepadan dengan bidang pengajian lepasan sekolah tempatan.','Sokongan bukti: sederhana'],
+       ['Penghijrahan & saiz sampel','Belia yang berhijrah ke Semenanjung tidak lagi dikira di Sabah; sampel survei negeri yang lebih kecil juga menambah ketidakpastian anggaran.','Sokongan bukti: rendah–sederhana']],
+  cav:'⚠ AI tidak membuat kesimpulan sebab-akibat daripada data ini. Untuk keputusan dasar, sahkan tafsiran dengan pakar ekonomi buruh dan pemilik data.',
+  src:'Tafsiran AI berdasarkan Data Terbuka KESUMA – Statistik Pasaran Buruh & ringkasan kajian pasaran buruh (data ilustrasi)'
+ }
+};
+D.youth.tbl={h:['Tahun','Sabah (%)','Selangor (%)','Jurang (mata)'],r:D.youth.chart.x.map(function(y,i){var a=D.youth.chart.series[0].v[i],b=D.youth.chart.series[1].v[i];return[y,nf(a,1),nf(b,1),nf(a-b,1)]})};
+
+/* ---------------- Charts (hand-written SVG) ---------------- */
+function svg(w,h,inner,label){return '<svg width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="'+esc(label||'')+'">'+inner+'</svg>'}
+function A(on,cls,d){return on?' class="'+cls+'" style="--d:'+d+'s"':''}
+function T(x,y,t,o){o=o||{};return '<text x="'+r1(x)+'" y="'+r1(y)+'"'+(o.a?' text-anchor="'+o.a+'"':'')+' font-size="'+(o.s||12)+'"'+(o.w?' font-weight="'+o.w+'"':'')+' fill="'+(o.c||TX)+'"'+(o.cls||'')+'>'+t+'</text>'}
+
+function lineChart(s,w,mode){
+  var all=mode===true, F=!!mode, nar=w<560, fs=nar?11:12;
+  var H=nar?290:340, m={t:44,r:nar?66:96,l:nar?28:38,b:30};
+  var na=s.x.length, xs=s.showF?s.x.concat([s.fx]):s.x, n=xs.length;
+  var iw=w-m.l-m.r, ih=H-m.t-m.b, pad=nar?12:28;
+  function X(i){return m.l+pad+(iw-2*pad)*i/(n-1)} function Y(v){return m.t+ih*(1-v/s.yMax)}
+  var o='',hits='';
+  if(s.showF){var x0=(X(na-1)+X(na))/2;
+    o+='<g'+A(F,'an-fade',0)+'><rect x="'+r1(x0)+'" y="'+(m.t-30)+'" width="'+r1(w-x0)+'" height="'+(ih+30+26)+'" rx="8" fill="#f7f1fd"/><line x1="'+r1(x0)+'" x2="'+r1(x0)+'" y1="'+(m.t-30)+'" y2="'+(m.t+ih)+'" stroke="#d6c2ee" stroke-dasharray="3 3"/>'+T(w-8,m.t-14,'✦ Unjuran AI'+(nar?'':' (ilustrasi)'),{a:'end',s:fs,w:700,c:AI})+'</g>';}
+  var gx2=s.showF?w-8:m.l+iw;s.ticks.forEach(function(t){var y=Y(t);o+='<line x1="'+m.l+'" x2="'+gx2+'" y1="'+r1(y)+'" y2="'+r1(y)+'" stroke="'+(t?'#edf0f6':'#c3cbe0')+'"/>'+T(m.l-8,y+4,t,{a:'end',s:fs,c:MU})});
+  o+=T(0,m.t-26,s.yLabel,{s:fs,w:700,c:MU});
+  xs.forEach(function(x,i){var f=s.showF&&i===n-1;o+=T(X(i),m.t+ih+20,x+(f?'*':''),{a:'middle',s:fs+1,w:f?700:400,c:f?AI:TX})});
+  (s.gaps||[]).forEach(function(i){if(i>=na)return;var a=s.series[0].v[i],b=s.series[1].v[i],x=X(i),y1=Y(a)+9,y2=Y(b)-9,right=i===0,tx=right?x+8:x-8;
+    o+='<g'+A(all,'an-fade',1.5)+'><line x1="'+r1(x)+'" x2="'+r1(x)+'" y1="'+r1(y1)+'" y2="'+r1(y2)+'" stroke="#8a94ad" stroke-width="1.5" stroke-dasharray="3 3"/><line x1="'+r1(x-4)+'" x2="'+r1(x+4)+'" y1="'+r1(y1)+'" y2="'+r1(y1)+'" stroke="#8a94ad" stroke-width="1.5"/><line x1="'+r1(x-4)+'" x2="'+r1(x+4)+'" y1="'+r1(y2)+'" y2="'+r1(y2)+'" stroke="#8a94ad" stroke-width="1.5"/>'+T(tx,(y1+y2)/2-2,'Jurang',{a:right?'start':'end',s:fs-1,c:MU})+T(tx,(y1+y2)/2+13,nf(a-b,1)+(nar?'':' mata'),{a:right?'start':'end',s:fs,w:700,c:'#3c4763'})+'</g>';
+    hits+='<rect x="'+r1(x-10)+'" y="'+r1(y1)+'" width="20" height="'+r1(y2-y1)+'" fill="transparent" data-tip="<b>Jurang '+xs[i]+'</b><br>'+nf(a,1)+'% − '+nf(b,1)+'% = '+nf(a-b,1)+' mata %"/>';});
+  s.series.forEach(function(se,si){
+    var P=se.v.map(function(v,i){return[X(i),Y(v)]});
+    o+='<g'+A(all,'an-line',si*.2)+'><path d="M'+P.map(function(p){return r1(p[0])+' '+r1(p[1])}).join('L')+'" fill="none" stroke="'+se.color+'" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></g>';
+    var ex=P[na-1][0], ey=P[na-1][1];
+    if(s.showF){var f=se.f,x4=X(na),fy=Y(f.v);
+      o+='<g'+A(F,'an-line',.25+si*.15)+'><path d="M'+r1(ex)+' '+r1(ey)+'L'+r1(x4)+' '+r1(Y(f.hi))+'L'+r1(x4)+' '+r1(Y(f.lo))+'Z" fill="'+se.color+'" opacity=".17"/><path d="M'+r1(ex)+' '+r1(ey)+'L'+r1(x4)+' '+r1(fy)+'" stroke="'+se.color+'" stroke-width="3" stroke-dasharray="7 5" fill="none"/></g>';
+      o+='<g'+A(F,'an-fade',1+si*.15)+'><line x1="'+r1(x4)+'" x2="'+r1(x4)+'" y1="'+r1(Y(f.hi))+'" y2="'+r1(Y(f.lo))+'" stroke="'+se.color+'" stroke-width="1.5" opacity=".55"/><circle cx="'+r1(x4)+'" cy="'+r1(fy)+'" r="5" fill="#fff" stroke="'+se.color+'" stroke-width="2.5"/>'+T(x4,se.pos==='above'?Y(f.hi)-7:Y(f.lo)+16,nf(f.v,1),{a:'middle',s:fs,w:700,c:se.tc})+'</g>';
+      hits+='<circle cx="'+r1(x4)+'" cy="'+r1(fy)+'" r="15" fill="transparent" data-tip="<b>'+se.name+' '+s.fx+' (unjuran AI)</b><br>'+nf(f.v,1)+'% · julat '+nf(f.lo,1)+'–'+nf(f.hi,1)+'%"/>';
+      ex=x4;ey=fy;}
+    P.forEach(function(p,i){var ly=se.pos==='above'?p[1]-11:p[1]+20;
+      o+='<g'+A(all,'an-fade',.3+i*.28+si*.1)+'><circle cx="'+r1(p[0])+'" cy="'+r1(p[1])+'" r="4.5" fill="#fff" stroke="'+se.color+'" stroke-width="2.5"/>'+T(p[0],ly,nf(se.v[i],1),{a:'middle',s:fs,w:700,c:se.tc})+'</g>';
+      hits+='<circle cx="'+r1(p[0])+'" cy="'+r1(p[1])+'" r="15" fill="transparent" data-tip="<b>'+se.name+' '+xs[i]+'</b><br>Kadar pengangguran belia: '+nf(se.v[i],1)+'%"/>';});
+    o+='<g'+A(all,'an-fade',1.3)+'>'+T(ex+12,ey+5,se.name,{s:fs+2,w:800,c:se.tc})+'</g>';
+  });
+  return svg(w,H,o+hits,s.title);
+}
+
+function hbar(s,w,mode){
+  var all=mode===true, nar=w<560, it=s.items, n=it.length, fs=nar?11.5:12.5;
+  var nk=nice(it[0][1]), max=nk.top;
+  var rowH=nar?(s.rowH?36:42):(s.rowH||36), lw=nar?0:(s.labelW||200), barH=nar?(s.rowH?12:16):Math.round(rowH*.62);
+  var m={t:6,r:nar?56:72,l:nar?2:lw,b:36}, H=m.t+rowH*n+m.b, iw=w-m.l-m.r;
+  function X(v){return m.l+iw*v/max}
+  var o='';
+  for(var t=0;t<=max;t+=nk.step){var x=X(t);o+='<line x1="'+r1(x)+'" x2="'+r1(x)+'" y1="'+m.t+'" y2="'+(m.t+rowH*n)+'" stroke="'+(t?'#edf0f6':'#c3cbe0')+'"/>'+T(x,m.t+rowH*n+15,tickfmt(t),{a:'middle',s:fs-1,c:MU})}
+  o+=T(m.l+iw,H-4,s.xLabel+' →',{a:'end',s:fs-1,w:700,c:MU});
+  it.forEach(function(d,i){var y0=m.t+i*rowH,hl=i<s.hl,by=nar?y0+rowH-barH-4:y0+(rowH-barH)/2,bw=Math.max(2,X(d[1])-m.l);
+    if(nar)o+=T(2,by-5,esc(d[0]),{s:fs,w:hl?700:400});else o+=T(lw-12,by+barH/2+4.5,esc(d[0]),{a:'end',s:fs,w:hl?700:400});
+    o+='<rect'+A(all,'an-bx',i*.06)+' x="'+m.l+'" y="'+r1(by)+'" width="'+r1(bw)+'" height="'+barH+'" rx="3" fill="'+(hl?BL:BL2)+'" data-tip="<b>'+esc(d[0])+'</b><br>'+nf(d[1])+' '+s.unit+' · '+nf(d[1]/sum(it)*100,1)+'%"/>';
+    o+='<g'+A(all,'an-fade',.35+i*.06)+'>'+T(m.l+bw+6,by+barH/2+4.5,nf(d[1]),{s:fs,w:700,c:hl?BL:'#3c4763'})+'</g>';});
+  return svg(w,H,o,s.title);
+}
+
+function colChart(s,w,mode){
+  var all=mode===true, nar=w<560, it=s.items, n=it.length, fs=nar?11:12;
+  var nk=nice(Math.max.apply(null,it.map(function(d){return d[1]}))*1.06), max=nk.top;
+  var H=nar?260:320, m={t:40,r:8,l:nar?36:46,b:30}, iw=w-m.l-m.r, ih=H-m.t-m.b, slot=iw/n, bw=Math.min(58,slot*.64);
+  function Y(v){return m.t+ih*(1-v/max)}
+  var o='';
+  for(var t=0;t<=max;t+=nk.step){var y=Y(t);o+='<line x1="'+m.l+'" x2="'+(m.l+iw)+'" y1="'+r1(y)+'" y2="'+r1(y)+'" stroke="'+(t?'#edf0f6':'#c3cbe0')+'"/>'+T(m.l-7,y+4,tickfmt(t),{a:'end',s:fs-.5,c:MU})}
+  o+=T(0,m.t-24,s.yLabel,{s:fs,w:700,c:MU});
+  it.forEach(function(d,i){var x=m.l+slot*i+(slot-bw)/2,y=Y(d[1]),hl=s.hl.indexOf(i)>=0,showV=bw>=30||hl||i===0;
+    o+='<rect'+A(all,'an-by',i*.07)+' x="'+r1(x)+'" y="'+r1(y)+'" width="'+r1(bw)+'" height="'+r1(Y(0)-y)+'" rx="3" fill="'+(hl?BL:BL2)+'" data-tip="<b>'+d[0]+'</b><br>'+nf(d[1])+' '+s.unit+(i?' · '+sgn((d[1]/it[i-1][1]-1)*100,1)+'%':'')+'"/>';
+    if(showV)o+='<g'+A(all,'an-fade',.45+i*.07)+'>'+T(x+bw/2,y-7,kfmt(d[1]),{a:'middle',s:fs,w:700,c:hl?BL:'#3c4763'})+'</g>';
+    o+=T(x+bw/2,m.t+ih+19,d[0],{a:'middle',s:fs,w:hl?700:400});});
+  return svg(w,H,o,s.title);
+}
+
+function gcol(s,w,mode){
+  var all=mode===true, nar=w<560, fs=nar?11:12, H=nar?270:320, m={t:40,r:8,l:nar?30:40,b:50};
+  var iw=w-m.l-m.r, ih=H-m.t-m.b, nc=s.cats.length, slot=iw/nc, bw=Math.min(74,slot*.3), gap=8;
+  function Y(v){return m.t+ih*(1-v/s.yMax)}
+  var o='';
+  var gx2=s.showF?w-8:m.l+iw;s.ticks.forEach(function(t){var y=Y(t);o+='<line x1="'+m.l+'" x2="'+gx2+'" y1="'+r1(y)+'" y2="'+r1(y)+'" stroke="'+(t?'#edf0f6':'#c3cbe0')+'"/>'+T(m.l-7,y+4,t,{a:'end',s:fs,c:MU})});
+  o+=T(0,m.t-24,s.yLabel,{s:fs,w:700,c:MU});
+  s.cats.forEach(function(c,ci){var cx=m.l+slot*ci+slot/2,top=1e9;
+    s.groups.forEach(function(g,gi){var x=cx+(gi?gap/2:-gap/2-bw),v=g.v[ci],y=Y(v);top=Math.min(top,y);
+      o+='<rect'+A(all,'an-by',ci*.15+gi*.1)+' x="'+r1(x)+'" y="'+r1(y)+'" width="'+r1(bw)+'" height="'+r1(Y(0)-y)+'" rx="3" fill="'+g.color+'" data-tip="<b>'+c+' · '+g.name+'</b><br>'+nf(v,1)+'%"/>';
+      o+='<g'+A(all,'an-fade',.5+ci*.15)+'>'+T(x+bw/2,y-7,nf(v,1)+'%',{a:'middle',s:fs,w:700,c:g.color})+'</g>';
+      o+=T(x+bw/2,m.t+ih+16,g.name,{a:'middle',s:fs-1,w:700,c:g.color});});
+    var gp=s.groups[1].v[ci]-s.groups[0].v[ci];
+    o+='<g'+A(all,'an-fade',1)+'>'+T(cx,top-28,'Jurang +'+nf(gp,1)+' mata',{a:'middle',s:fs,w:700,c:'#3c4763'})+'</g>';
+    o+=T(cx,m.t+ih+38,c,{a:'middle',s:fs+2,w:800});});
+  return svg(w,H,o,s.title);
+}
+var RENDER={line:lineChart,hbar:hbar,col:colChart,gcol:gcol};
+var charts=[];
+function renderChart(fig,spec,mode){
+  var cv=$('.cv',fig),w=Math.max(280,Math.floor(cv.clientWidth));
+  cv.innerHTML=RENDER[spec.type](spec,w,mode);fig._spec=spec;
+  $('b',$('figcaption',fig)).textContent=spec.title;$('span',$('figcaption',fig)).textContent=spec.sub;
+  if(charts.indexOf(fig)<0)charts.push(fig);
+}
+var rzT;window.addEventListener('resize',function(){clearTimeout(rzT);rzT=setTimeout(function(){charts.forEach(function(f){if(f.isConnected)renderChart(f,f._spec,false)})},120)});
+
+/* Tooltips */
+function hideTips(){$$('.tip.on').forEach(function(t){t.classList.remove('on')})}
+function showTip(e){
+  var t=e.target&&e.target.closest?e.target.closest('[data-tip]'):null;
+  if(!t){hideTips();return}
+  var fig=t.closest('figure.chart');if(!fig)return;var tip=$('.tip',fig),r=fig.getBoundingClientRect();
+  tip.innerHTML=t.getAttribute('data-tip');tip.classList.add('on');
+  var x=e.clientX-r.left+14,y=e.clientY-r.top-tip.offsetHeight-10;
+  if(x+tip.offsetWidth>r.width)x=e.clientX-r.left-tip.offsetWidth-14;if(x<0)x=4;if(y<0)y=e.clientY-r.top+18;
+  tip.style.transform='translate('+Math.round(x)+'px,'+Math.round(y)+'px)';
+}
+document.addEventListener('mousemove',showTip);document.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')showTip(e)});
+document.addEventListener('mouseleave',hideTips);
+
+/* ---------------- State & helpers ---------------- */
+var ABORT={abort:1}, gen=0, busy=false, demoRunning=false, reportN=0;
+var input=$('#q'), results=$('#results'), sbar=$('#f'), toastEl=$('#toast');
+function sleep(ms){var g=gen;return new Promise(function(res,rej){setTimeout(function(){g===gen?res():rej(ABORT)},ms)})}
+function frame(){var g=gen;return new Promise(function(res,rej){requestAnimationFrame(function(){g===gen?res():rej(ABORT)})})}
+var tT;function toast(m){toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tT);tT=setTimeout(function(){toastEl.classList.remove('on')},2600)}
+function scrollTo(el,block){if(!el)return;el.scrollIntoView({behavior:'smooth',block:block||'start'})}
+async function typeInput(txt,speed){sbar.classList.add('on');input.value='';for(var i=1;i<=txt.length;i++){input.value=txt.slice(0,i);input.scrollLeft=input.scrollWidth;await sleep(speed)}}
+async function typeHTML(el,html,cps){
+  var tmp=document.createElement('div');tmp.innerHTML=html;var txt=tmp.textContent,step=Math.max(1,Math.round(cps/60));
+  el.classList.add('caret');for(var i=0;i<txt.length;i+=step){el.textContent=txt.slice(0,i+step);await frame()}
+  el.innerHTML=html;el.classList.remove('caret');
+}
+function countUp(em){var v=+em.dataset.v,d=+em.dataset.d,sg=em.dataset.s==='1',t0=performance.now();
+  (function tick(t){var p=Math.min(1,(t-t0)/900),e=1-Math.pow(1-p,3),x=v*e;em.textContent=sg?sgn(x,d):nf(x,d);if(p<1&&em.isConnected)requestAnimationFrame(tick)})(t0)}
+function kpiEl(k){var el=document.createElement('div');el.className='kpi k-fade '+(k.tone||'');
+  el.innerHTML='<small>'+k.l+'</small><b>'+(k.txt!=null?'<em>'+k.txt+'</em>':'<em data-v="'+k.v+'" data-d="'+(k.d||0)+'" data-s="'+(k.sg?1:0)+'">0</em>')+(k.u?'<span>'+k.u+'</span>':'')+'</b>';return el}
+function stepLi(s,i,done){var li=document.createElement('li');if(done)li.className='done';li.innerHTML='<span class="st">'+(done?'✓':'<i class="spin"></i>')+'</span><b>'+(i+1)+'. '+esc(s[0])+'</b><span class="d">'+esc(s[1])+'</span>';return li}
+function tableHTML(t){return '<table><thead><tr>'+t.h.map(function(h){return'<th>'+esc(h)+'</th>'}).join('')+'</tr></thead><tbody>'+t.r.map(function(r){return'<tr'+(r.fc?' class="fc"':'')+'>'+r.map(function(c){return'<td>'+esc(c)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table>'}
+function detectLang(q){return /\b(show|the|by|month|how many|what|which|registered|workers)\b/i.test(q)?'en':'ms'}
+
+/* ---------------- Empty state ---------------- */
+var EX=[['youth',Q.youth],['vac',Q.vac],['wage',Q.wage],['tvet',Q.tvet],['gig',Q.gig]];
+$('#ex').insertAdjacentHTML('beforeend',EX.map(function(e){return '<button type="button" class="k-chip exq" data-q="'+esc(e[1])+'">'+(e[0]==='gig'?'<span class="tag">EN</span>':'')+esc(e[1])+'</button>'}).join(''));
+var EMPTY='<div class="empty k-fade"><div class="em-h"><span class="k-ai">AI sedia</span><b>Jawapan anda akan dipaparkan di sini</b><span class="k-sub">Taip soalan, guna mikrofon, atau klik contoh di atas.</span></div>'+
+ '<div class="em-g"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16l4-5 4 3 5-7"/></svg><b>Carta serta-merta</b><span>AI pilih jenis carta yang sesuai — garis, palang atau lajur.</span></div>'+
+ '<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 11h16M4 16h10"/></svg><b>Huraian 2–3 ayat</b><span>Dapatan utama dalam bahasa mudah, sedia untuk taklimat.</span></div>'+
+ '<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Telus &amp; boleh disemak</b><span>Set data, penapis, jadual dan sumber dipaparkan untuk setiap jawapan.</span></div></div>'+
+ '<div class="em-src"><b>Set data disambung:</b><span class="k-chip">Statistik Pasaran Buruh</span><span class="k-chip">MyFutureJobs</span><span class="k-chip">Aduan JTK</span><span class="k-chip">Latihan TVET</span><span class="k-chip">PERKESO</span></div></div>';
+
+/* ---------------- Answer cards ---------------- */
+function makeCard(key,q,sub){
+  var d=D[key],L=LBL[d.lang],el=document.createElement('article');
+  el.className='res k-fade'+(sub?' sub':'')+(d.lang==='en'?' en':'');el.dataset.key=key;
+  el.innerHTML='<header class="res-top"><div class="qe"><div class="qe-l"><span class="k-ai">AI</span>'+(sub?'<span class="lang">↳ '+L.sub+'</span>':'<span>'+L.q+'</span><span class="lang">'+L.det+'</span>')+'</div><h2>“'+esc(q)+'”</h2></div><div class="kpis"></div></header>'+
+   '<div class="think"><div class="th-h"><span class="k-typing"><i></i><i></i><i></i></span>'+L.think+'</div><ol class="steps"></ol></div><div class="body" hidden></div>';
+  return el;
+}
+async function think(card,d,speed){
+  var ol=$('.think .steps',card);
+  for(var i=0;i<d.how.length;i++){var li=stepLi(d.how[i],i,false);li.classList.add('k-fade');ol.append(li);await sleep(speed);li.classList.add('done');$('.st',li).textContent='✓'}
+  await sleep(250);var th=$('.think',card);th.classList.add('out');await sleep(300);th.remove();
+}
+function bodyHTML(key){
+  var d=D[key],L=LBL[d.lang];
+  var acts='<div class="acts">'+(d.chart?'<button class="act" data-act="png">⬇ PNG</button><button class="act" data-act="csv">⬇ CSV</button>':'')+'<button class="act" data-act="add">'+L.add+'</button><button class="act" data-act="ask">'+L.ask+'</button></div>';
+  var how='<details class="how" open><summary>'+L.how+'</summary><ol class="steps">'+d.how.map(function(s,i){return stepLi(s,i,true).outerHTML}).join('')+'</ol></details>';
+  if(d.type==='text'){
+    return '<div class="why"><div class="warnrow"><span class="k-chip warn">⚠ Tafsiran AI – sahkan dengan pakar</span></div>'+
+     '<div class="ins"><span class="k-ai">'+L.sum+'</span><p class="ins-t"></p></div><ol class="fac"></ol><p class="cav" hidden>'+d.cav+'</p>'+
+     '<div class="lay two"><div class="side">'+how+'</div><div class="side"><div class="k-ruj">'+esc(d.src)+'</div>'+acts+'</div></div></div>';
+  }
+  var fu=d.fu?'<div class="fu"><span>'+L.fu+'</span>'+d.fu.map(function(f){var isQ=f[0].indexOf('q:')===0;return '<button type="button" class="k-chip fuq" '+(isQ?'data-q="'+esc(Q[f[0].slice(2)])+'"':'data-fu="'+f[0]+'"')+'>'+esc(f[1])+'</button>'}).join('')+'</div>':'';
+  return '<div class="ins"><span class="k-ai">'+L.sum+'</span><p class="ins-t"></p></div>'+
+   '<div class="lay"><figure class="chart"><figcaption><b></b><span></span></figcaption><div class="cv"></div><div class="tip"></div><div class="dnote">'+L.note+'</div></figure>'+
+   '<aside class="side">'+how+'<details class="tbl"><summary>'+L.tbl+'</summary><div class="tw">'+tableHTML(d.tbl)+'</div></details><div class="k-ruj">'+esc(d.src)+'</div>'+acts+'</aside></div>'+fu;
+}
+async function reveal(card,key){
+  var d=D[key],body=$('.body',card);body.innerHTML=bodyHTML(key);body.hidden=false;scrollTo(card,'start');
+  card._tbl=JSON.parse(JSON.stringify(d.tbl||null));card._file=d.file;
+  if(d.kpis){var kp=$('.kpis',card);d.kpis.forEach(function(k,i){var e=kpiEl(k);e.style.animationDelay=(i*.12)+'s';kp.append(e);var em=$('em[data-v]',e);if(em)countUp(em)})}
+  if(d.chart){var spec=JSON.parse(JSON.stringify(d.chart));renderChart($('figure.chart',card),spec,true)}
+  $$('.fu',card).forEach(function(f){f.style.visibility='hidden'});
+  await sleep(250);
+  await typeHTML($('.ins-t',card),d.ins,d.lang==='en'?90:95);
+  if(d.fac){var ol=$('.fac',card);for(var i=0;i<d.fac.length;i++){var f=d.fac[i],li=document.createElement('li');li.className='k-fade';li.innerHTML='<i>'+(i+1)+'</i><b>'+f[0]+'</b><span>'+f[1]+'</span><em>'+f[2]+'</em>';ol.append(li);await sleep(380)}
+    var cav=$('.cav',card);cav.hidden=false;cav.classList.add('k-fade');}
+  $$('.fu',card).forEach(function(f){f.style.visibility='';f.classList.add('k-fade')});
+}
+async function runMain(key,q){
+  charts=[];results.innerHTML='';
+  var card=makeCard(key,q,false);results.append(card);await frame();scrollTo(card);
+  await think(card,D[key],560);await reveal(card,key);return card;
+}
+async function runSub(key,q,parent){
+  var ex=$('.res.sub[data-key="'+key+'"]');
+  markFu(parent,key);
+  if(ex){scrollTo(ex);ex.classList.add('k-glow');setTimeout(function(){ex.classList.remove('k-glow')},2500);return}
+  var card=makeCard(key,q,true);results.append(card);await frame();scrollTo(card);
+  await think(card,D[key],480);await reveal(card,key);
+}
+function markFu(card,key){var b=card&&$('[data-fu="'+key+'"]',card);if(b){b.classList.add('used');b.classList.remove('pulse','k-glow')}}
+
+async function runForecast(card){
+  var fig=$('figure.chart',card),spec=fig._spec;markFu(card,'forecast');
+  if(spec.showF){scrollTo(fig,'center');return}
+  scrollTo($('.ins',card),'start');
+  var ins=$('.ins',card),p=document.createElement('div');p.className='ins2 k-fade';
+  p.innerHTML='<span class="k-typing"><i></i><i></i><i></i></span> <span class="mut">Membina model unjuran daripada trend 2022–2025…</span>';ins.append(p);
+  await sleep(1400);
+  spec.showF=true;spec.title='Jurang Sabah–Selangor dijangka terus mengecil pada 2026';spec.sub='Kadar pengangguran belia (umur 15–24), %, 2022–2025 sebenar · 2026 unjuran AI dengan julat ketidakpastian';
+  renderChart(fig,spec,'f');
+  var how=$('.how .steps',card),li=stepLi(['Model unjuran','Trend linear 2022–2025 + selang ramalan 80% · ilustrasi sahaja'],how.children.length,true);li.classList.add('new');how.append(li);
+  var S=spec.series,tb=$('.tbl tbody',card),tr=document.createElement('tr');tr.className='fc';
+  var row=['2026 (unjuran)',nf(S[0].f.v,1)+' ('+nf(S[0].f.lo,1)+'–'+nf(S[0].f.hi,1)+')',nf(S[1].f.v,1)+' ('+nf(S[1].f.lo,1)+'–'+nf(S[1].f.hi,1)+')',nf(S[0].f.v-S[1].f.v,1)];
+  tr.innerHTML=row.map(function(c){return'<td>'+c+'</td>'}).join('');tb.append(tr);row.fc=1;card._tbl.r.push(row);
+  var k=kpiEl({l:'Unjuran jurang 2026',v:S[0].f.v-S[1].f.v,d:1,u:'mata %',tone:'ai'});$('.kpis',card).append(k);countUp($('em[data-v]',k));
+  p.innerHTML='<span class="k-ai">Unjuran AI (ilustrasi)</span> <span class="t"></span>';
+  await sleep(500);
+  await typeHTML($('.t',p),'Jika trend 2022–2025 berterusan, kadar <b>Sabah dijangka sekitar 13.2%</b> (julat 12.2–14.2%) dan <b>Selangor 8.1%</b> (7.6–8.6%) pada 2026 — jurang mengecil lagi kepada kira-kira <b>5.1 mata</b>. Unjuran berasaskan trend semata-mata dan tidak mengambil kira kejutan ekonomi.',95);
+}
+
+async function runFallback(q){
+  charts=[];results.innerHTML='';
+  var el=document.createElement('article');el.className='res k-fade';
+  el.innerHTML='<header class="res-top"><div class="qe"><div class="qe-l"><span class="k-ai">AI</span><span>Soalan anda</span></div><h2>“'+esc(q)+'”</h2></div></header><div class="think"><div class="th-h"><span class="k-typing"><i></i><i></i><i></i></span>AI sedang mencari set data yang sepadan…</div></div>';
+  results.append(el);await sleep(1100);
+  $('.think',el).outerHTML='<div class="ins k-fade"><span class="k-ai">AI</span><p>Maaf, set data untuk soalan ini belum disambungkan dalam prototaip. AI hanya menjawab berdasarkan set data rasmi yang tersedia — ia tidak meneka angka. Cuba salah satu soalan berikut:</p></div><div class="fu">'+EX.map(function(e){return '<button type="button" class="k-chip fuq" data-q="'+esc(e[1])+'">'+esc(e[1])+'</button>'}).join('')+'</div><div class="k-ruj">Katalog Data Terbuka KESUMA (data ilustrasi)</div>';
+}
+
+function route(t){t=t.toLowerCase();
+  if(/ramal|unjur|forecast|predict/.test(t))return'forecast';
+  if(/kenapa|mengapa|why/.test(t))return'why';
+  if(/jantina|gender|lelaki|perempuan/.test(t))return'gender';
+  if(/belia|youth|sabah|selangor|pengangguran|unemploy/.test(t))return'youth';
+  if(/kekosongan|vacanc|myfuturejobs|sektor|jawatan/.test(t))return'vac';
+  if(/gig|perkeso|socso/.test(t))return'gig';
+  if(/gaji|wage|aduan/.test(t))return'wage';
+  if(/tvet|kursus|latihan/.test(t))return'tvet';
+  return null}
+
+async function pipeline(q){
+  var key=route(q);
+  if(!key)return runFallback(q);
+  if(key==='forecast'||key==='why'||key==='gender'){
+    var yc=$('.res[data-key="youth"]');
+    if(!yc){input.value=Q.youth;yc=await runMain('youth',Q.youth);await sleep(800)}
+    return key==='forecast'?runForecast(yc):runSub(key,q,yc);
+  }
+  return runMain(key,q);
+}
+async function ask(q,o){
+  o=o||{};q=(q||'').trim();
+  if(busy||demoRunning){toast('Sila tunggu – AI sedang menjawab…');return}
+  if(!q){input.focus();sbar.classList.add('k-glow');setTimeout(function(){sbar.classList.remove('k-glow')},2500);return}
+  busy=true;var g=gen;
+  try{
+    if(o.voice){var mic=$('#mic');mic.classList.add('rec');input.value='';input.placeholder='Mendengar… sila bercakap (BM / English)';await sleep(1700);mic.classList.remove('rec');input.placeholder='Tanya apa sahaja tentang pasaran buruh…'}
+    if(o.typeInput)await typeInput(q,o.voice?30:12);
+    sbar.classList.remove('on');
+    await pipeline(q);
+  }catch(e){if(e!==ABORT)throw e}
+  finally{if(g===gen)busy=false}
+}
+
+/* ---------------- Events ---------------- */
+$('#f').addEventListener('submit',function(e){e.preventDefault();input.blur();ask(input.value)});
+$('#mic').addEventListener('click',function(){ask(Q.youth,{voice:true,typeInput:true})});
+document.addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;
+  if(b.classList.contains('exq')){ask(b.dataset.q,{typeInput:true});return}
+  if(b.classList.contains('fuq')){if(b.classList.contains('used'))return;if(b.dataset.fu)ask(b.textContent);else ask(b.dataset.q,{typeInput:true});return}
+  var act=b.dataset.act;if(!act)return;var card=b.closest('.res'),en=card.classList.contains('en');
+  if(act==='csv')exportCSV(card);
+  else if(act==='png')exportPNG(card);
+  else if(act==='add'){if(b.classList.contains('done'))return;b.classList.add('done');b.textContent=LBL[en?'en':'ms'].added;reportN++;updRep();toast(en?'Added to draft report ('+reportN+' item'+(reportN>1?'s':'')+')':'Ditambah ke Laporan draf ('+reportN+' item)')}
+  else if(act==='ask'){input.value='';input.placeholder=en?'Ask a follow-up about this result…':'Tanya susulan tentang hasil ini…';input.focus({preventScroll:true});scrollTo($('.ask'),'start');
+    $$('.fuq:not(.used)',card).forEach(function(c){c.classList.add('k-glow');setTimeout(function(){c.classList.remove('k-glow')},2500)})}
+});
+$('#rep').addEventListener('click',function(){toast(reportN?'Laporan draf: '+reportN+' item sedia untuk dieksport (PDF / Word)':'Laporan draf kosong – klik “Tambah ke laporan” pada mana-mana jawapan')});
+function updRep(){$('#repN').textContent=reportN;var r=$('#rep');r.classList.toggle('has',reportN>0);r.classList.remove('bump');void r.offsetWidth;if(reportN)r.classList.add('bump')}
+
+function dl(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500)}
+function exportCSV(card){var t=card._tbl;if(!t)return;
+  var c=function(v){v=String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  var csv=[t.h].concat(t.r).map(function(r){return r.map(c).join(',')}).join('\r\n')+'\r\n'+c('Data ilustrasi untuk demonstrasi – '+$('.k-ruj',card).textContent)+'\r\n';
+  dl(new Blob(['﻿'+csv],{type:'text/csv;charset=utf-8'}),(card._file||'data')+'.csv');toast('⬇ CSV dimuat turun');}
+function exportPNG(card){
+  var fig=$('figure.chart',card),s=$('.cv svg',fig);if(!s)return;
+  var w=+s.getAttribute('width'),h=+s.getAttribute('height'),P=24,top=64,W=w+P*2,Hh=h+top+60;
+  var out='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+Hh+'" font-family="Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>'+
+   '<text x="'+P+'" y="30" font-size="17" font-weight="700" fill="#12306b">'+esc(fig._spec.title)+'</text><text x="'+P+'" y="50" font-size="12.5" fill="'+MU+'">'+esc(fig._spec.sub)+'</text>'+
+   '<g transform="translate('+P+','+top+')">'+s.innerHTML.replace(/ class="[^"]*"/g,'')+'</g>'+
+   '<text x="'+P+'" y="'+(Hh-30)+'" font-size="11" font-style="italic" fill="'+MU+'">Data ilustrasi untuk demonstrasi · KESUMA AI (prototaip)</text><text x="'+P+'" y="'+(Hh-13)+'" font-size="11" fill="'+MU+'">Rujukan: '+esc($('.k-ruj',card).textContent)+'</text></svg>';
+  var img=new Image();img.onload=function(){try{var cv=document.createElement('canvas');cv.width=W*2;cv.height=Hh*2;var x=cv.getContext('2d');x.scale(2,2);x.drawImage(img,0,0);
+    cv.toBlob(function(b){if(b){dl(b,(card._file||'carta')+'.png');toast('⬇ PNG dimuat turun')}else toast('PNG tidak dapat dijana dalam pelayar ini')})}catch(err){toast('PNG tidak dapat dijana dalam pelayar ini')}};
+  img.onerror=function(){toast('PNG tidak dapat dijana dalam pelayar ini')};
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(out);
+}
+
+/* ---------------- Demo & reset ---------------- */
+var playBtn=$('#play');
+function reset(){
+  gen++;busy=false;demoRunning=false;playBtn.classList.remove('run');
+  input.value='';input.placeholder='Tanya apa sahaja tentang pasaran buruh…';sbar.classList.remove('on','k-glow');$('#mic').classList.remove('rec');
+  charts=[];results.innerHTML=EMPTY;reportN=0;updRep();$('#rep').classList.remove('bump');toastEl.classList.remove('on');hideTips();
+  window.scrollTo({top:0,behavior:'auto'});
+}
+async function demo(){
+  if(demoRunning)return;
+  reset();demoRunning=true;busy=true;playBtn.classList.add('run');var g=gen;
+  try{
+    await sleep(500);
+    await typeInput(Q.youth,40);
+    await sleep(400);var go=$('#go');go.classList.add('press');await sleep(220);go.classList.remove('press');sbar.classList.remove('on');
+    var card=await runMain('youth',Q.youth);
+    await sleep(1600);
+    var chip=$('[data-fu="forecast"]',card);scrollTo($('.fu',card),'center');await sleep(500);
+    chip.classList.add('pulse');await sleep(1300);chip.classList.remove('pulse');
+    await runForecast(card);
+    await sleep(700);scrollTo(card,'start');
+    toast('✓ Demo selesai – cuba soalan susulan atau contoh lain');
+  }catch(e){if(e!==ABORT)throw e}
+  finally{if(g===gen){demoRunning=false;busy=false;playBtn.classList.remove('run')}}
+}
+playBtn.addEventListener('click',demo);
+$('#reset').addEventListener('click',reset);
+window.__demo={get busy(){return busy||demoRunning}};
+reset();
+})();
+</script>
+</body></html>

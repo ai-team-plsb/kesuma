@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ms"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo 01 · KESUMA AI – Pembantu Suara Pelbagai Bahasa (Prototaip)</title>
+<link rel="stylesheet" href="assets/kesuma.css">
+<style>
+:root{--wa:#0e6b5c;--wa2:#13866f;--wabg:#ebe5dc;--me:#d6f5e0;--sys:#fff6d6}
+body{padding-bottom:70px}
+body,.ml{font-family:Arial,Helvetica,"Noto Sans","Noto Sans Bengali","Nirmala UI","Vrinda","Kohinoor Bangla","Noto Sans Devanagari","Mangal","Kohinoor Devanagari","Noto Sans Tamil","Latha","Tamil Sangam MN","Noto Sans Myanmar","Myanmar Text","Myanmar Sangam MN","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.vw{max-width:1280px;padding-top:18px}
+.intro{display:flex;align-items:center;gap:18px;margin-bottom:16px;flex-wrap:wrap}
+.intro p{flex:1;min-width:260px;font-size:15px;color:var(--mut)}
+.intro p b{color:var(--ft)}
+.chan{display:inline-flex;background:#fff;border-radius:999px;padding:4px;box-shadow:var(--sh);gap:2px}
+.chan button{border:0;background:transparent;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--mut)}
+.chan button.on{background:var(--ft);color:#fff}
+
+.stage{display:grid;grid-template-columns:396px 1fr;gap:28px;align-items:start}
+
+/* ---------- Phone ---------- */
+.phone-col{display:flex;flex-direction:column;align-items:center;gap:10px}
+.phone{width:388px;height:clamp(580px,calc(100vh - 236px),740px);border:11px solid #121826;border-radius:46px;background:#121826;box-shadow:0 24px 60px #07144040,0 0 0 2px #2b3347 inset;position:relative}
+.phone:before{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:96px;height:22px;background:#121826;border-radius:0 0 14px 14px;z-index:5}
+.scr{height:100%;border-radius:35px;overflow:hidden;display:flex;flex-direction:column;background:var(--wabg)}
+.sbar{background:var(--wa);color:#fff;font-size:11px;font-weight:700;display:flex;justify-content:space-between;padding:8px 22px 2px;transition:background .3s}
+.chd{background:var(--wa);color:#fff;display:flex;align-items:center;gap:10px;padding:6px 12px 10px;transition:background .3s}
+.chd .back{font-size:22px;opacity:.9;line-height:1}
+.av{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#ffd23f,#c8102e 62%,#7a0a1b);border:2px solid #ffffffcc;display:grid;place-items:center;font-weight:900;font-size:13px;color:#fff;flex:none}
+.who{flex:1;min-width:0}
+.who b{font-size:15px;display:flex;align-items:center;gap:6px}
+.ver{font-size:10px;font-weight:800;background:#ffffff26;border:1px solid #ffffff55;border-radius:999px;padding:1px 7px;letter-spacing:.02em}
+.who small{font-size:11.5px;opacity:.85;display:block;height:15px}
+.chd .ico{display:flex;gap:14px;font-size:15px;opacity:.9}
+.langs{display:flex;gap:5px;padding:8px 8px;background:#f7f5f1;border-bottom:1px solid #00000010;overflow-x:auto;scrollbar-width:none}
+.langs::-webkit-scrollbar{display:none}
+.langs button{flex:none;border:1px solid #cfd8d4;background:#fff;color:#33504a;font-size:11.5px;font-weight:700;border-radius:999px;padding:4px 8px;transition:all .2s}
+.langs button.on{background:var(--wa);border-color:var(--wa);color:#fff}
+.chat{flex:1;overflow-y:auto;padding:12px 10px 8px;display:flex;flex-direction:column;gap:8px;
+  background-color:var(--wabg);background-image:radial-gradient(#00000009 1.2px,transparent 1.3px),radial-gradient(#ffffff60 1.2px,transparent 1.3px);background-size:22px 22px,22px 22px;background-position:0 0,11px 11px}
+.chat>*{flex:none}
+.chat::-webkit-scrollbar{width:4px}.chat::-webkit-scrollbar-thumb{background:#0002;border-radius:4px}
+.day{align-self:center;background:#ffffffd9;color:#5d6b67;font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:8px;box-shadow:0 1px 1px #0001}
+.sys{align-self:center;background:var(--sys);color:#6a5a1e;font-size:11px;padding:5px 10px;border-radius:8px;text-align:center;max-width:90%;box-shadow:0 1px 1px #0001}
+.msg{max-width:86%;padding:7px 10px 5px;border-radius:10px;font-size:13.5px;line-height:1.45;box-shadow:0 1px 1px #0000001a;position:relative}
+.msg.bot{background:#fff;align-self:flex-start;border-top-left-radius:3px}
+.msg.me{background:var(--me);align-self:flex-end;border-top-right-radius:3px}
+.msg .from{font-size:11.5px;font-weight:800;color:#b5571b;margin-bottom:3px}
+.msg .meta{font-size:10px;color:#7d8c88;text-align:right;margin-top:3px;display:flex;justify-content:flex-end;gap:4px;align-items:center}
+.msg .meta .tk{color:#3b9ae1;font-weight:700;letter-spacing:-2px}
+.msg .k-ai{font-size:10px;padding:2px 7px;margin-bottom:5px}
+.msg .k-ruj{font-size:11px;margin-top:7px}
+.msg ol{margin:6px 0 2px 18px}.msg ol li{margin-bottom:4px}
+.bn{font-size:14.5px;line-height:1.6}
+.typing-b{padding:10px 12px}
+
+/* voice note */
+.vn{display:flex;align-items:center;gap:9px;min-width:232px}
+.vn .pl{width:30px;height:30px;border-radius:50%;border:0;background:var(--wa2);color:#fff;display:grid;place-items:center;font-size:11px;flex:none}
+.wave{display:flex;align-items:center;gap:2px;height:28px;flex:1}
+.wave i{width:3px;border-radius:2px;background:#9bb8af;transition:background .15s}
+.wave i.p{background:var(--wa2)}
+.vn .dur{font-size:11px;color:#5d6b67;font-weight:700;min-width:26px}
+.vn .vav{width:34px;height:34px;border-radius:50%;background:#c9d7ff;color:#1d3a8a;display:grid;place-items:center;font-weight:900;position:relative;flex:none}
+.vn .vav:after{content:"🎤";position:absolute;right:-4px;bottom:-3px;font-size:11px}
+.vn.playing .wave i.p{animation:wv .5s ease-in-out infinite alternate}
+@keyframes wv{to{transform:scaleY(.55)}}
+.tr{margin-top:6px;border-top:1px dashed #9cc7b2;padding-top:6px}
+.tr .lab{font-size:10.5px;font-weight:800;color:var(--wa);display:flex;gap:6px;align-items:center;margin-bottom:2px}
+.tgl{border:0;background:none;color:var(--wa2);font-weight:800;font-size:11.5px;padding:4px 0 0;display:inline-flex;gap:4px;align-items:center}
+.tgl:hover{text-decoration:underline}
+.bm{display:none;margin-top:5px;background:#f1f6f4;border-left:3px solid var(--wa2);border-radius:6px;padding:6px 8px;font-size:12.5px;color:#2f4a44}
+.bm.show{display:block;animation:kf .35s ease both}
+.me .bm{background:#c4ecd2}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.acts button{border:1px solid #cfe3da;background:#f4faf7;color:var(--wa);font-size:11.5px;font-weight:800;border-radius:999px;padding:5px 10px;display:inline-flex;gap:5px;align-items:center}
+.acts button.on{background:var(--wa);color:#fff;border-color:var(--wa)}
+.eq{display:inline-flex;gap:2px;align-items:flex-end;height:11px}
+.eq i{width:2px;background:currentColor;animation:eq .6s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}
+@keyframes eq{from{height:3px}to{height:11px}}
+
+/* case card */
+.case{padding:0;overflow:hidden;min-width:250px}
+.case .top{background:linear-gradient(120deg,#12306b,#1a4fd1);color:#fff;padding:10px 12px}
+.case .top small{display:block;font-size:10.5px;opacity:.85;letter-spacing:.05em;font-weight:700}
+.case .top b{font-size:14.5px}
+.case .bd{padding:9px 12px 4px;font-size:12.5px}
+.case .ref{font-family:Consolas,Menlo,monospace;font-weight:800;font-size:15px;color:var(--ft);background:#eef2fc;border-radius:6px;padding:4px 8px;display:inline-block;margin:3px 0 6px;letter-spacing:.03em}
+.case .row{display:flex;gap:6px;align-items:center;color:#41506f;margin-bottom:3px}
+.case .btns{display:flex;flex-direction:column;border-top:1px solid #edf0f5;margin-top:6px}
+.case .btns button{border:0;background:#fff;color:#1a7ab8;font-weight:800;font-size:12.5px;padding:9px;border-bottom:1px solid #edf0f5}
+.case .btns button:hover{background:#f4f8fd}
+.case .meta{padding:0 10px 5px}
+.office{min-width:240px}
+.office .map{height:70px;border-radius:8px;margin:2px 0 6px;background:
+ linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%),linear-gradient(0deg,transparent 45%,#fff 45% 50%,transparent 50%),linear-gradient(35deg,transparent 60%,#ffffffb0 60% 63%,transparent 63%),#cfe6d6;position:relative}
+.office .map:after{content:"📍";position:absolute;left:58%;top:18%;font-size:22px}
+
+/* chips + input */
+.chips{display:flex;gap:6px;padding:6px 10px 2px;overflow-x:auto;scrollbar-width:none;background:transparent}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:1px solid #b9d7cb;background:#fff;color:var(--wa);font-size:12px;font-weight:700;border-radius:999px;padding:6px 11px;box-shadow:0 1px 1px #0000000d}
+.chips button:hover{background:#f0f8f4}
+.inp{display:flex;gap:7px;padding:6px 8px 12px;align-items:center}
+.field{flex:1;background:#fff;border-radius:22px;height:42px;display:flex;align-items:center;padding:0 14px;position:relative;overflow:hidden;box-shadow:0 1px 1px #0000001a}
+.field input{border:0;outline:0;font:inherit;font-size:13.5px;width:100%;background:transparent}
+.rec{position:absolute;inset:0;background:#fff;display:none;align-items:center;gap:8px;padding:0 14px;font-size:12.5px;color:#c62828;font-weight:700}
+.rec .dot{width:9px;height:9px;border-radius:50%;background:#e53935;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.25}}
+.rec .wv{display:flex;gap:2px;align-items:center;height:20px;flex:1;justify-content:center}
+.rec .wv i{width:3px;height:4px;background:#e57373;border-radius:2px;animation:rw .45s ease-in-out infinite alternate}
+@keyframes rw{to{height:18px}}
+.rec b{color:#5d6b67;font-variant-numeric:tabular-nums}
+.field.recording .rec{display:flex}
+.mic{width:44px;height:44px;border-radius:50%;border:0;background:var(--wa2);color:#fff;display:grid;place-items:center;flex:none;box-shadow:0 2px 6px #0e6b5c55;transition:transform .15s,background .2s}
+.mic svg{width:20px;height:20px}
+.mic.rec{background:#e53935;transform:scale(1.12);animation:pulse 1.1s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #e5393577}100%{box-shadow:0 0 0 14px #e5393500}}
+.phone-cap{font-size:12px;color:var(--mut);text-align:center}
+
+/* Portal skin */
+.phone.portal .sbar,.phone.portal .chd{background:var(--hd)}
+.phone.portal .scr{--wa:#244080;--wa2:#1a4fd1;--wabg:#eef1f8;--me:#dfe8ff}
+.phone.portal .chat{background-image:none}
+
+/* ---------- Pipeline ---------- */
+.pipe{padding:20px 22px}
+.ph{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.ph h2{font-size:19px;color:var(--ft)}
+.ph .st-chip{margin-left:auto}
+.ph .tm{font-family:Consolas,Menlo,monospace;font-size:12px;color:var(--mut);background:var(--bg);border-radius:6px;padding:3px 8px;font-variant-numeric:tabular-nums}
+.pipe .k-sub{font-size:13px;margin-bottom:10px;min-height:20px}
+.steps{position:relative;display:flex;flex-direction:column;gap:3px}
+.steps:before{content:"";position:absolute;left:28px;top:22px;bottom:22px;width:2px;background:var(--line)}
+.st{position:relative;display:grid;grid-template-columns:36px 1fr auto;column-gap:12px;padding:7px 12px;border-radius:12px;border:1px solid transparent;transition:background .3s,border-color .3s,opacity .3s}
+.st .n{width:32px;height:32px;border-radius:50%;background:#fff;border:2px solid #d3d9e8;display:grid;place-items:center;font-size:15px;z-index:1;transition:all .3s}
+.st h3{font-size:14px;color:var(--ink);line-height:1.25;margin-top:1px}
+.st h3 small{display:block;font-size:11.5px;font-weight:400;color:var(--mut);margin-top:1px}
+.st .ms{align-self:start;font-size:11px;font-weight:800;color:var(--mut);padding-top:7px;font-variant-numeric:tabular-nums}
+.st .d{grid-column:2/4;font-size:12.5px;color:#34405c}
+.st .d:empty{display:none}
+.st.done h3 small,.st.skip h3 small{display:none}
+.st.done h3,.st.skip h3{margin-top:6px}
+.st .d>*{animation:kf .35s ease both}
+.st.idle{opacity:.72}
+.st.act{background:#f3f6ff;border-color:#cdd9fb}
+.st.act .n{border-color:var(--blue);box-shadow:0 0 0 0 #1a4fd155;animation:ring 1.1s infinite}
+@keyframes ring{100%{box-shadow:0 0 0 9px #1a4fd100}}
+.st.done .n{background:var(--ok);border-color:var(--ok);color:#fff;font-size:14px;font-weight:900}
+.st.skip{opacity:.6}.st.skip .n{background:#eef0f4}
+.st.alert{background:#fff5f5;border-color:#f5c6c6}
+.st.alert .n{background:var(--bad);border-color:var(--bad)}
+.d .box{margin-top:5px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.st.act .d .box{border-color:#d8e1fa}
+.lbar{display:grid;grid-template-columns:auto 1fr 40px;gap:10px;align-items:center;font-size:12px;margin:2px 0}
+.alt{font-size:11px;color:var(--mut)}
+.lbar .tr2{height:7px;background:#edf0f6;border-radius:9px;overflow:hidden}
+.lbar .tr2 i{display:block;height:100%;width:0;background:var(--blue);border-radius:9px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.lbar.top .tr2 i{background:linear-gradient(90deg,#1a4fd1,#7b2cbf)}
+.lbar b{text-align:right;font-variant-numeric:tabular-nums}
+.q{font-style:italic;color:#24304d}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.src{display:grid;grid-template-columns:20px 1fr 86px;gap:8px;align-items:center;padding:3px 0;border-bottom:1px dashed var(--line);font-size:12.5px}
+.src:last-child{border-bottom:0}
+.src .ic{font-size:14px}
+.src small{color:var(--mut);font-size:11px;font-weight:400}
+.src>span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.src .sc{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:var(--ft)}
+.src .sc span{flex:1;height:5px;background:#edf0f6;border-radius:9px;overflow:hidden}
+.src .sc span i{display:block;height:100%;width:0;background:var(--ok);transition:width .8s ease}
+.chk{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:5px;font-size:12px;color:#2d6b48;font-weight:700}
+.esc{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:3px 10px;font-size:12.5px}
+.esc span{color:var(--mut)}
+.esc b.ref{font-family:Consolas,Menlo,monospace;color:var(--ft);letter-spacing:.03em}
+.hitl{margin-top:6px;display:flex;gap:8px;align-items:center;background:#f1e6fb;color:#5a1f91;border-radius:8px;padding:7px 10px;font-size:12px;font-weight:700}
+.sumr{margin:-2px 0 10px;display:none;gap:8px;flex-wrap:wrap;align-items:center;background:linear-gradient(90deg,#e3f6ec,#eef4ff);border-radius:10px;padding:7px 12px;font-size:12.5px;color:var(--ft);font-weight:700}
+.sumr.show{display:flex;animation:kf .4s ease both}
+.sumr .sep{width:4px;height:4px;border-radius:50%;background:#9fb0d0}
+.hint{margin-top:10px;font-size:12.5px;color:var(--mut);background:var(--bg);border-radius:10px;padding:9px 12px}
+
+/* ---------- Impact ---------- */
+.impact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.imp{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:18px 20px;display:flex;gap:14px;align-items:center;border-left:5px solid var(--pink)}
+.imp:nth-child(2){border-left-color:var(--blue)}.imp:nth-child(3){border-left-color:var(--ok)}
+.imp b{font-size:30px;font-weight:900;color:var(--ft);line-height:1;white-space:nowrap}
+.imp p{font-size:13px;color:var(--mut)}
+.imp p strong{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+
+.k-btn[disabled]{opacity:.85;cursor:default}
+
+@media(max-width:1100px){.stage{grid-template-columns:1fr}.phone-col{order:0}}
+@media(max-width:800px){.impact{grid-template-columns:1fr}}
+@media(max-width:480px){
+  .vw{padding:12px 10px}
+  .phone{width:100%;border-width:7px;border-radius:30px;height:640px}
+  .phone:before{width:70px;height:16px;top:3px}
+  .scr{border-radius:23px}
+  .pipe{padding:16px 12px}
+  .st{padding:8px 8px;column-gap:9px;grid-template-columns:32px 1fr auto}
+  .st .n{width:28px;height:28px;font-size:13px}
+  .steps:before{left:22px}
+  .lbar{grid-template-columns:92px 1fr 36px}
+  .src{grid-template-columns:18px 1fr 64px}
+  .src small{display:none}
+  .esc{grid-template-columns:auto 1fr}
+  .intro p{font-size:14px}
+  .k-hd{padding:12px 14px}.k-bar{padding:0 12px}
+  .k-demo{right:10px;bottom:10px}.k-demo .k-btn{padding:10px 14px;font-size:13px}
+}
+</style></head><body>
+<div class="k-bar"><a href="index.html">‹ Semua demo</a><span class="k-proto">PROTOTAIP – BUKAN SISTEM RASMI</span></div>
+<div class="k-hd"><div class="k-crest"></div><div><small>KEMENTERIAN SUMBER MANUSIA</small><b>KESUMA AI</b></div><div class="k-title"><small>Demo 01</small><b>Pembantu Suara Pelbagai Bahasa</b></div></div>
+
+<main class="k-wrap vw">
+  <div class="intro">
+    <p><span class="k-ai">AI</span>&nbsp; Naik taraf chatbot FAQ: KESUMA AI <b>faham suara &amp; teks dalam 7 bahasa</b>, menjawab dalam bahasa pengguna <b>berserta rujukan</b>, dan merujuk kes berisiko kepada pegawai — di portal dan WhatsApp.</p>
+    <div class="chan" role="tablist" aria-label="Saluran">
+      <button class="on" data-ch="wa">💬 WhatsApp</button>
+      <button data-ch="portal">🌐 Portal KESUMA</button>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="phone-col">
+      <div class="phone" id="phone"><div class="scr">
+        <div class="sbar"><span>9:41</span><span id="sbarR">▂▄▆ 5G &nbsp;🔋</span></div>
+        <div class="chd">
+          <span class="back">‹</span>
+          <div class="av">AI</div>
+          <div class="who"><b>KESUMA AI <span class="ver">✓ rasmi</span></b><small id="presence">dalam talian</small></div>
+          <span class="ico">📞 ⋮</span>
+        </div>
+        <div class="langs" id="langs"></div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+        <div class="chips" id="chips"></div>
+        <div class="inp">
+          <div class="field" id="field">
+            <input id="txt" placeholder="Taip mesej…" autocomplete="off" aria-label="Mesej">
+            <div class="rec"><i class="dot"></i><span>Merakam</span><span class="wv" id="recwv"></span><b id="rect">0:00</b></div>
+          </div>
+          <button class="mic" id="mic" aria-label="Rakam nota suara" title="Rakam nota suara"></button>
+        </div>
+      </div></div>
+      <div class="phone-cap">Tekan 🎤 untuk hantar nota suara (demo) · Pilih bahasa di atas</div>
+    </div>
+
+    <section class="k-card pipe" aria-label="AI di sebalik tabir">
+      <div class="ph">
+        <h2>AI di sebalik tabir</h2><span class="k-ai">AI · masa nyata</span>
+        <span class="k-chip st-chip" id="pstat">Sedia</span>
+        <span class="tm" id="ptime">⏱ 0.0 s</span>
+      </div>
+      <p class="k-sub">Setiap mesej melalui 6 langkah — dari suara ke jawapan bersumber, dengan pegawai manusia untuk kes berisiko.</p>
+      <div class="sumr" id="sumr"></div>
+      <div class="steps" id="steps"></div>
+      <div class="hint" id="hint">💡 Tekan <b>▶ Main Demo</b>, butang 🎤 dalam telefon, atau salah satu soalan cadangan untuk melihat saluran AI berjalan.</div>
+    </section>
+  </div>
+
+  <div class="impact">
+    <div class="imp"><b>7 bahasa</b><p><strong>Suara &amp; teks</strong>BM · English · 中文 · தமிழ் · বাংলা · नेपाली · မြန်မာ</p></div>
+    <div class="imp"><b>24/7</b><p><strong>Portal &amp; WhatsApp</strong>Tiada waktu menunggu; kes berisiko terus ke pegawai.</p></div>
+    <div class="imp"><b>100%</b><p><strong>Jawapan bersumber</strong>Setiap jawapan disertakan rujukan akta, garis panduan atau halaman rasmi.</p></div>
+  </div>
+</main>
+<div class="k-foot">Mock-up cadangan · Data rekaan · Bukan laman rasmi Kementerian Sumber Manusia</div>
+
+<div class="k-demo"><button class="k-btn ghost" id="reset">↺ Set semula</button><button class="k-btn pink" id="play">▶ Main Demo</button></div>
+
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s);
+const chat=$('#chat'),stepsEl=$('#steps'),langsEl=$('#langs'),chipsEl=$('#chips');
+const MIC='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 0-7 0v6A3.5 3.5 0 0 0 12 15Zm6-3.6a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V20H8.5a1 1 0 1 0 0 2h7a1 1 0 1 0 0-2H13v-2.7a6 6 0 0 0 5-5.9Z"/></svg>';
+const SEND='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>';
+
+/* ---------- Language data ---------- */
+const L={
+ bm:{pill:'BM',name:'Bahasa Melayu',greet:'Selamat datang ke KESUMA AI 👋 Tanya apa sahaja tentang hak pekerjaan anda — taip, atau tekan 🎤 untuk bercakap dalam bahasa anda.',
+   wage:'Gaji minimum?',ot:'Kadar lebih masa?',
+   wageA:'Gaji minimum ialah <b>RM1,700 sebulan</b> (berkuat kuasa 1 Feb 2025). Majikan dengan kurang daripada 5 pekerja perlu mematuhinya mulai 1 Ogos 2025.',
+   otA:'Kerja lebih masa pada hari biasa dibayar sekurang-kurangnya <b>1.5 kali</b> kadar gaji sejam. Waktu kerja biasa maksimum <b>45 jam seminggu</b>.'},
+ en:{pill:'EN',name:'English',greet:'Welcome to KESUMA AI 👋 Ask anything about your employment rights — type, or tap 🎤 to speak in your own language.',
+   wage:'Minimum wage?',ot:'Overtime rate?',
+   wageA:'The minimum wage is <b>RM1,700 per month</b> (effective 1 Feb 2025). Employers with fewer than 5 workers must comply from 1 Aug 2025.',
+   otA:'Overtime on a normal working day is paid at least <b>1.5×</b> your hourly rate. Normal working hours are capped at <b>45 hours a week</b>.'},
+ zh:{pill:'中文',name:'中文 (Mandarin)',greet:'欢迎使用 KESUMA AI 👋 有关劳工权益的任何问题都可以问我——输入文字，或按 🎤 用您的语言说话。',
+   wage:'最低工资？',ot:'加班费怎么算？',
+   wageA:'最低工资为每月 <b>RM1,700</b>（自2025年2月1日起生效）。员工少于5人的雇主须自2025年8月1日起遵守。',
+   otA:'平日加班费至少为每小时工资的 <b>1.5倍</b>。正常工作时间每周最多 <b>45小时</b>。'},
+ ta:{pill:'தமிழ்',name:'தமிழ் (Tamil)',greet:'KESUMA AI-க்கு வரவேற்கிறோம் 👋 உங்கள் வேலை உரிமைகள் பற்றி எதையும் கேளுங்கள் — தட்டச்சு செய்யுங்கள் அல்லது 🎤 அழுத்தி உங்கள் மொழியில் பேசுங்கள்.',
+   wage:'குறைந்தபட்ச ஊதியம்?',ot:'கூடுதல் நேர ஊதியம்?',
+   wageA:'குறைந்தபட்ச ஊதியம் மாதத்திற்கு <b>RM1,700</b> (1 பிப்ரவரி 2025 முதல் அமல்). 5-க்கும் குறைவான தொழிலாளர்களைக் கொண்ட முதலாளிகள் 1 ஆகஸ்ட் 2025 முதல் பின்பற்ற வேண்டும்.',
+   otA:'சாதாரண வேலை நாளில் கூடுதல் நேர வேலைக்கு மணிநேர ஊதியத்தின் குறைந்தது <b>1.5 மடங்கு</b> வழங்கப்பட வேண்டும். சாதாரண வேலை நேரம் வாரத்திற்கு அதிகபட்சம் <b>45 மணிநேரம்</b>.'},
+ bn:{pill:'বাংলা',name:'বাংলা (Bengali)',greet:'KESUMA AI-তে স্বাগতম 👋 আপনার কাজের অধিকার সম্পর্কে যেকোনো প্রশ্ন করুন — লিখুন, অথবা 🎤 চেপে নিজের ভাষায় বলুন।',
+   wage:'ন্যূনতম মজুরি?',ot:'ওভারটাইম রেট?',
+   wageA:'ন্যূনতম মজুরি মাসে <b>RM1,700</b> (১ ফেব্রুয়ারি ২০২৫ থেকে কার্যকর)। ৫ জনের কম কর্মী থাকা মালিকদের ১ আগস্ট ২০২৫ থেকে এটি মানতে হবে।',
+   otA:'সাধারণ কর্মদিবসে ওভারটাইমের জন্য ঘণ্টাপ্রতি মজুরির কমপক্ষে <b>১.৫ গুণ</b> দিতে হবে। সাধারণ কর্মঘণ্টা সপ্তাহে সর্বোচ্চ <b>৪৫ ঘণ্টা</b>।'},
+ ne:{pill:'नेपाली',name:'नेपाली (Nepali)',greet:'KESUMA AI मा स्वागत छ 👋 तपाईंको रोजगारी अधिकारबारे जे पनि सोध्नुहोस् — टाइप गर्नुहोस्, वा 🎤 थिचेर आफ्नै भाषामा बोल्नुहोस्।',
+   wage:'न्यूनतम तलब?',ot:'ओभरटाइम दर?',
+   wageA:'न्यूनतम तलब मासिक <b>RM1,700</b> हो (१ फेब्रुअरी २०२५ देखि लागू)। ५ जनाभन्दा कम कामदार भएका रोजगारदाताले १ अगस्ट २०२५ देखि पालना गर्नुपर्छ।',
+   otA:'सामान्य कार्यदिनमा ओभरटाइमको लागि प्रतिघण्टा तलबको कम्तीमा <b>१.५ गुणा</b> भुक्तानी गर्नुपर्छ। सामान्य कार्य समय हप्तामा बढीमा <b>४५ घण्टा</b> हो।'},
+ my:{pill:'မြန်မာ',name:'မြန်မာ (Burmese)',greet:'KESUMA AI မှ ကြိုဆိုပါတယ် 👋 သင့်အလုပ်အကိုင်အခွင့်အရေးများအကြောင်း မေးနိုင်ပါတယ် — စာရိုက်ပါ၊ သို့မဟုတ် 🎤 ကိုနှိပ်ပြီး သင့်ဘာသာစကားဖြင့် ပြောပါ။',
+   wage:'အနည်းဆုံးလုပ်ခ?',ot:'အချိန်ပိုလုပ်ခ?',
+   wageA:'အနည်းဆုံးလုပ်ခသည် တစ်လလျှင် <b>RM1,700</b> ဖြစ်သည် (၂၀၂၅ ဖေဖော်ဝါရီ ၁ ရက်မှ စတင်အကျိုးသက်ရောက်သည်)။ အလုပ်သမား ၅ ဦးအောက်ရှိသော အလုပ်ရှင်များသည် ၂၀၂၅ ဩဂုတ် ၁ ရက်မှစ၍ လိုက်နာရမည်။',
+   otA:'ပုံမှန်အလုပ်ရက်တွင် အချိန်ပိုလုပ်ခကို တစ်နာရီလုပ်ခ၏ အနည်းဆုံး <b>၁.၅ ဆ</b> ပေးရမည်။ ပုံမှန်အလုပ်ချိန်မှာ တစ်ပတ်လျှင် အများဆုံး <b>၄၅ နာရီ</b> ဖြစ်သည်။'}
+};
+const ORDER=['bm','en','zh','ta','bn','ne','my'];
+const LANGATTR={bm:'ms',en:'en',zh:'zh',ta:'ta',bn:'bn',ne:'ne',my:'my'};
+const TOPIC={
+ wage:{q:'Berapakah gaji minimum?',intent:'Gaji minimum – maklumat am',src:[
+   ['⚖️','Akta Majlis Perundingan Gaji Negara 2011','Asas perundangan gaji minimum',.95],
+   ['📜','Perintah Gaji Minimum (terkini)','Kadar & tarikh kuat kuasa',.93],
+   ['🌐','Portal KESUMA – Soalan Lazim Gaji','Halaman maklumat awam',.81]],
+   ruj:'Akta Majlis Perundingan Gaji Negara 2011; Perintah Gaji Minimum (terkini)'},
+ ot:{q:'Berapakah kadar bayaran kerja lebih masa?',intent:'Kerja lebih masa – maklumat am',src:[
+   ['⚖️','Akta Kerja 1955 – Seksyen 60A','Waktu kerja & kerja lebih masa',.96],
+   ['📘','Panduan Akta Kerja (Pindaan 2022)','Had 45 jam seminggu',.88],
+   ['🌐','Portal KESUMA – Soalan Lazim Waktu Kerja','Halaman maklumat awam',.79]],
+   ruj:'Akta Kerja 1955 (Seksyen 60A); Panduan Pindaan Akta Kerja 2022'}
+};
+
+/* Scripted voice-note scenario */
+const V={
+ tr:'আমার মালিক আমার পাসপোর্ট রেখে দিয়েছে, ফেরত দিচ্ছে না। আমি কী করব?',
+ trBM:'Majikan saya simpan pasport saya dan tidak mahu pulangkan. Apa saya patut buat?',
+ intro:'রহিম ভাই, আপনার কথা বুঝেছি। মালয়েশিয়ার আইন অনুযায়ী, আপনার সম্মতি ছাড়া মালিকের আপনার পাসপোর্ট রেখে দেওয়া একটি অপরাধ। নিজের পাসপোর্ট নিজের কাছে রাখার অধিকার আপনার আছে।',
+ steps:['ভয় পাবেন না। প্রমাণ সংরক্ষণ করুন — ছবি, মেসেজ, কাগজপত্র।',
+        'JTKSM অফিস বা হেল্পলাইনে যোগাযোগ করুন।',
+        'আমরা আপনার জন্য একটি কেস খুলেছি — একজন কর্মকর্তা আপনাকে ফোন করবেন।'],
+ bm:'Rahim, saya faham situasi anda. Mengikut undang-undang Malaysia, majikan menyimpan pasport anda tanpa persetujuan anda adalah satu kesalahan. Anda berhak menyimpan pasport anda sendiri.<ol><li>Jangan panik. Simpan bukti — gambar, mesej, dokumen.</li><li>Hubungi pejabat JTKSM atau talian bantuan.</li><li>Kami telah membuka kes untuk anda — seorang pegawai akan menelefon anda.</li></ol>',
+ ruj:'Akta Pasport 1966; Akta Antipemerdagangan Orang dan Antipenyeludupan Migran 2007 (ATIPSOM); Garis panduan JTKSM – penyimpanan pasport pekerja',
+ ref:'KSM-2026-04817'
+};
+const WAVE=[6,10,14,9,18,24,16,11,20,26,22,14,8,12,19,25,17,10,7,13,21,15,9,12,18,10,6,8];
+
+const STEPS=[
+ ['🎙️','Ucapan → teks','Pengecaman pertuturan + pengesanan bahasa'],
+ ['🌐','Terjemahan ke BM','Diseragamkan untuk pemprosesan & audit'],
+ ['🎯','Niat dikesan','Klasifikasi isu + penilaian risiko'],
+ ['📚','Carian pangkalan pengetahuan','Akta, peraturan & garis panduan rasmi sahaja'],
+ ['✍️','Jawapan dijana dalam bahasa pengguna','Dengan rujukan & semakan keselamatan'],
+ ['🧑‍⚖️','Eskalasi kepada pegawai','Manusia dalam gelung untuk kes berisiko']
+];
+
+/* ---------- Run control ---------- */
+let run=0,busy=false,lang='bm',timers=new Set(),clock=null,t0=0;
+const CANCEL={};
+function sleep(ms,id){return new Promise((res,rej)=>{const t=setTimeout(()=>{timers.delete(t);id===run?res():rej(CANCEL)},ms);timers.add(t)})}
+function every(fn,ms){const t=setInterval(fn,ms);timers.add(t);return t}
+function clearAll(){timers.forEach(t=>{clearTimeout(t);clearInterval(t)});timers.clear();clock=null}
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function now(){const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function scrollChat(){chat.scrollTo({top:chat.scrollHeight,behavior:'smooth'})}
+function glow(el){if(!el)return;el.classList.remove('k-glow');void el.offsetWidth;el.classList.add('k-glow')}
+
+/* ---------- Chat rendering ---------- */
+function add(html,cls){const d=document.createElement('div');d.className=cls+' k-fade';d.innerHTML=html;chat.appendChild(d);scrollChat();return d}
+function botMsg(inner,l){return add(inner+'<div class="meta">'+now()+'</div>','msg bot'+(l?'':''))}
+function typingBubble(){return add('<span class="k-typing"><i></i><i></i><i></i></span>','msg bot typing-b')}
+async function typeWords(el,text,id,ms){const parts=text.split(/(\s+)/);el.textContent='';for(let i=0;i<parts.length;i++){el.textContent+=parts[i];if(parts[i].trim()){scrollChat();await sleep(ms,id)}}}
+
+function renderLangs(){langsEl.innerHTML=ORDER.map(k=>'<button data-l="'+k+'" lang="'+LANGATTR[k]+'" class="'+(k===lang?'on':'')+'">'+L[k].pill+'</button>').join('')}
+function renderChips(){const d=L[lang];chipsEl.innerHTML='<button data-q="wage" lang="'+LANGATTR[lang]+'">'+d.wage+'</button><button data-q="ot" lang="'+LANGATTR[lang]+'">'+d.ot+'</button><button data-q="voice">🎤 Pasport ditahan</button>'}
+function setLang(k,silent){lang=k;renderLangs();renderChips();$('#txt').placeholder={bm:'Taip mesej…',en:'Type a message…',zh:'输入消息…',ta:'செய்தியை தட்டச்சு செய்க…',bn:'বার্তা লিখুন…',ne:'सन्देश लेख्नुहोस्…',my:'မက်ဆေ့ချ် ရိုက်ပါ…'}[k];
+  if(!silent){const g=chat.querySelector('.greet');if(g){g.setAttribute('lang',LANGATTR[k]);g.querySelector('.gt').innerHTML=L[k].greet;glow(g)}}}
+
+/* ---------- Pipeline rendering ---------- */
+function renderSteps(){stepsEl.innerHTML=STEPS.map((s,i)=>'<div class="st idle" id="s'+i+'"><div class="n">'+s[0]+'</div><h3><span class="tt">'+(i+1)+'. '+s[1]+'</span><small>'+s[2]+'</small></h3><div class="ms"></div><div class="d"></div></div>').join('')}
+const S=i=>$('#s'+i);
+function stepAct(i){const e=S(i);e.className='st act';e.querySelector('.ms').innerHTML='<span class="k-typing"><i></i><i></i><i></i></span>'}
+function stepDone(i,ms,alert){const e=S(i);e.className='st done'+(alert?' alert':'');e.querySelector('.n').textContent=alert?'!':'✓';e.querySelector('.ms').textContent=ms}
+function stepSkip(i,txt){const e=S(i);e.className='st skip';e.querySelector('.n').textContent='–';e.querySelector('.ms').textContent='dilangkau';stepD(i,'<div class="box">'+txt+'</div>')}
+function stepD(i,html){const d=S(i).querySelector('.d');d.innerHTML=html;return d}
+function stepAppend(i,html){const d=S(i).querySelector('.d');const w=document.createElement('div');w.innerHTML=html;const el=w.firstElementChild;d.appendChild(el);return el}
+function setStatus(txt,cls){const p=$('#pstat');p.textContent=txt;p.className='k-chip st-chip '+(cls||'')}
+function startClock(){t0=performance.now();clock=every(()=>{$('#ptime').textContent='⏱ '+((performance.now()-t0)/1000).toFixed(1)+' s'},100)}
+function stopClock(){if(clock){clearInterval(clock);timers.delete(clock);clock=null}}
+function lbar(name,pct,top){return '<div class="lbar'+(top?' top':'')+'"><span>'+name+'</span><span class="tr2"><i data-w="'+pct+'"></i></span><b>'+pct+'%</b></div>'}
+function fillBars(root){requestAnimationFrame(()=>requestAnimationFrame(()=>root.querySelectorAll('[data-w]').forEach(i=>i.style.width=i.dataset.w+'%')))}
+function srcRow(s){return '<div class="src"><span class="ic">'+s[0]+'</span><span><b>'+s[1]+'</b> <small>— '+s[2]+'</small></span><span class="sc"><span><i data-w="'+Math.round(s[3]*100)+'"></i></span>'+s[3].toFixed(2)+'</span></div>'}
+function resetPipe(){renderSteps();setStatus('Sedia');$('#ptime').textContent='⏱ 0.0 s';$('#sumr').className='sumr';$('#sumr').innerHTML='';$('.pipe .k-sub').style.display='';$('#hint').style.display=''}
+function beginPipe(){resetPipe();$('#hint').style.display='none';setStatus('Memproses…','warn');startClock()}
+function endPipe(parts){stopClock();setStatus('Selesai','ok');const s=$('#sumr');s.innerHTML=parts.map(p=>'<span>'+p+'</span>').join('<i class="sep"></i>');s.className='sumr show';$('.pipe .k-sub').style.display='none'}
+
+/* ---------- Busy / buttons ---------- */
+function setBusy(b,fromPlay){busy=b;const p=$('#play');if(b&&fromPlay){p.disabled=true;p.innerHTML='● Demo sedang berjalan…'}if(!b){p.disabled=false;p.innerHTML='▶ Main Demo'}}
+
+/* ---------- Initial state ---------- */
+function initChat(){chat.innerHTML='';add('HARI INI','day');
+  const g=botMsg('<span class="k-ai">AI</span><div class="gt">'+L[lang].greet+'</div>');g.classList.add('greet');g.setAttribute('lang',LANGATTR[lang])}
+function resetAll(){run++;clearAll();setBusy(false);lang='bm';renderLangs();renderChips();setLang('bm',true);initChat();resetPipe();
+  $('#field').classList.remove('recording');const m=$('#mic');m.classList.remove('rec');m.innerHTML=MIC;$('#txt').value='';$('#presence').textContent='dalam talian';setChannel('wa')}
+
+function setChannel(ch){$('#phone').classList.toggle('portal',ch==='portal');document.querySelectorAll('.chan button').forEach(b=>b.classList.toggle('on',b.dataset.ch===ch));$('#sbarR').innerHTML=ch==='portal'?'🔒 Portal KESUMA &nbsp;🔋':'▂▄▆ 5G &nbsp;🔋'}
+
+/* ---------- Scenario: voice note (passport) ---------- */
+async function voiceFlow(id,auto){
+  // 1. Recording
+  const field=$('#field'),mic=$('#mic');
+  $('#recwv').innerHTML=Array.from({length:18},(_,i)=>'<i style="animation-delay:'+(i%6)*.07+'s"></i>').join('');
+  field.classList.add('recording');mic.classList.add('rec');let sec=0;$('#rect').textContent='0:00';
+  const rt=every(()=>{sec=Math.min(7,sec+1);$('#rect').textContent='0:0'+sec},330);
+  await sleep(2450,id);clearInterval(rt);timers.delete(rt);$('#rect').textContent='0:07';
+  field.classList.remove('recording');mic.classList.remove('rec');
+
+  // 2. Voice-note bubble
+  const vn=add('<div class="from">Rahim (pekerja asing)</div><div class="vn"><span class="vav">R</span><button class="pl" aria-label="Main">▶</button><span class="wave">'+WAVE.map(h=>'<i style="height:'+h+'px"></i>').join('')+'</span><span class="dur">0:07</span></div><div class="tx"></div><div class="meta">'+now()+' <span class="tk">✓✓</span></div>','msg me');
+  beginPipe();
+  await sleep(500,id);
+  stepAct(0);
+  const bars=vn.querySelectorAll('.wave i');vn.querySelector('.vn').classList.add('playing');
+  stepD(0,'<div class="box">Menukar 7 saat audio kepada teks…</div>');
+  for(let i=0;i<bars.length;i++){bars[i].classList.add('p');await sleep(55,id)}
+  vn.querySelector('.vn').classList.remove('playing');
+  const det=stepD(0,'<div class="box">'+lbar('Bahasa dikesan: <b>বাংলা (Bengali)</b>',98,1)+'<div class="alt">Calon lain: हिन्दी 1% · Lain-lain 1% · Audio 0:07 · kualiti baik</div></div>');fillBars(det);
+  await sleep(700,id);
+  // transcript in bubble
+  const tx=vn.querySelector('.tx');tx.innerHTML='<div class="tr"><div class="lab"><span class="k-ai">AI</span> Transkrip · বাংলা</div><div class="bn" lang="bn"></div><button class="tgl" data-t="trbm">🌐 Lihat terjemahan BM</button><div class="bm" id="trbm">'+V.trBM+'</div></div>';
+  await typeWords(tx.querySelector('.bn'),V.tr,id,110);
+  stepDone(0,'0.8 s');
+  // auto-switch UI language
+  await sleep(500,id);
+  setLang('bn',true);glow(langsEl.querySelector('[data-l="bn"]'));
+  add('🌐 Bahasa antara muka ditukar ke <b>বাংলা</b> secara automatik','sys');
+  await sleep(700,id);
+
+  // 3. Translation
+  stepAct(1);await sleep(800,id);
+  stepD(1,'<div class="box"><span class="k-chip" style="font-size:11px">বাংলা → BM</span> <span class="q">“'+V.trBM+'”</span></div>');
+  const tg=tx.querySelector('.tgl');glow(tg);await sleep(500,id);toggleT(tg,true);
+  stepDone(1,'0.4 s');await sleep(600,id);
+
+  // 4. Intent
+  stepAct(2);$('#presence').textContent='sedang menaip…';const tb=typingBubble();
+  await sleep(1000,id);
+  stepD(2,'<div class="box"><div class="tags" style="margin-top:0;align-items:center"><b>Penahanan pasport – petunjuk buruh paksa</b><span class="k-chip bad">RISIKO TINGGI</span><span class="k-chip">Keyakinan 0.96</span><span class="k-chip warn">ILO: penahanan dokumen</span></div></div>');
+  stepDone(2,'0.3 s',true);await sleep(700,id);
+
+  // 5. Knowledge search
+  stepAct(3);const sd=stepD(3,'<div class="box"></div>').firstElementChild;
+  const srcs=[['⚖️','Akta Pasport 1966','Pasport ialah dokumen milik pemegang',.94],['⚖️','Akta ATIPSOM 2007','Antipemerdagangan Orang & Antipenyeludupan Migran',.91],['📘','Garis panduan JTKSM','Penyimpanan pasport pekerja asing',.88]];
+  for(const s of srcs){await sleep(450,id);const w=document.createElement('div');w.innerHTML=srcRow(s);const r=w.firstElementChild;r.classList.add('k-fade');sd.appendChild(r);fillBars(r)}
+  await sleep(400,id);stepDone(3,'0.5 s');await sleep(400,id);
+
+  // 6. Generate answer in Bengali
+  stepAct(4);S(4).querySelector('.tt').textContent='5. Jawapan dijana dalam বাংলা';
+  stepD(4,'<div class="box">Menjana jawapan dalam <b>বাংলা</b> berdasarkan 3 rujukan…</div>');
+  await sleep(600,id);tb.remove();
+  const rep=botMsg('<span class="k-ai">AI · বাংলা</span><div class="bn" lang="bn"><p class="p0"></p><ol><li></li><li></li><li></li></ol></div><div class="post" style="display:none"><div class="acts"><button data-a="listen">🔊 Dengar jawapan</button><button data-a="trans">🌐 Lihat terjemahan BM</button></div><div class="bm">'+V.bm+'</div><div class="k-ruj">'+V.ruj+'</div></div>');
+  await typeWords(rep.querySelector('.p0'),V.intro,id,70);
+  const lis=rep.querySelectorAll('li');for(let i=0;i<3;i++){await typeWords(lis[i],V.steps[i],id,65)}
+  rep.querySelector('.post').style.display='';rep.querySelector('.post').classList.add('k-fade');scrollChat();
+  $('#presence').textContent='dalam talian';
+  stepD(4,'<div class="box"><div class="chk" style="margin-top:0"><span style="color:var(--ink)">Bahasa: <b>বাংলা</b> · 3 langkah tindakan</span><span>✓ Bersumber</span><span>✓ Nada empati</span><span>✓ Tiada data peribadi</span></div></div>');
+  stepDone(4,'1.2 s');
+  await sleep(900,id);
+  const tbtn=rep.querySelector('[data-a="trans"]');glow(tbtn);await sleep(500,id);toggleT(tbtn,true);scrollChat();
+  await sleep(900,id);
+
+  // 7. Escalation
+  stepAct(5);await sleep(900,id);
+  const ed=stepD(5,'<div class="box"><div class="esc"><span>No. kes</span><b class="ref">'+V.ref+'</b><span>Keutamaan</span><b style="color:var(--bad)">Tinggi · petunjuk buruh paksa</b><span>Dihala ke</span><b>Pegawai JTKSM bertugas</b><span>Sasaran</span><b>Dihubungi dalam 24 jam</b></div><div class="hitl">🧑‍⚖️ Manusia dalam gelung: pegawai menyemak kes sebelum sebarang tindakan penguatkuasaan.</div></div>');
+  stepDone(5,'0.2 s');glow(ed.firstElementChild);
+  await sleep(500,id);
+  const tb2=typingBubble();await sleep(900,id);tb2.remove();
+  const cc=add('<div class="top"><small>✓ KES DIREKOD · আপনার কেস নথিভুক্ত হয়েছে</small><b>Kes anda telah direkod</b></div><div class="bd"><div>No. rujukan</div><div class="ref">'+V.ref+'</div><div class="row">⏱ Pegawai akan menghubungi dalam <b>24 jam</b></div><div class="row">🔒 Maklumat anda dirahsiakan</div></div><div class="btns"><button data-a="loc">📍 Kongsi lokasi pejabat JTK terdekat</button><button data-a="call">📞 Hubungi sekarang</button></div><div class="meta">'+now()+'</div>','msg bot case');
+  glow(cc);
+  endPipe(['6 langkah','3.4 s masa pemprosesan','3 rujukan','1 kes dirujuk kepada pegawai']);
+}
+
+/* ---------- Scenario: quick chip (canned FAQ) ---------- */
+async function faqFlow(id,key){
+  const d=L[lang],T=TOPIC[key],la=LANGATTR[lang];
+  add('<div lang="'+la+'">'+esc(key==='wage'?d.wage:d.ot)+'</div><div class="meta">'+now()+' <span class="tk">✓✓</span></div>','msg me');
+  beginPipe();await sleep(400,id);
+  stepAct(0);S(0).querySelector('h3 small').textContent='Input teks — tiada audio';await sleep(600,id);
+  const det=stepD(0,'<div class="box">'+lbar('Bahasa dikesan: <b>'+d.name+'</b>',99,1)+'</div>');fillBars(det);stepDone(0,'0.1 s');await sleep(500,id);
+  stepAct(1);await sleep(500,id);
+  if(lang==='bm'){stepSkip(1,'Tidak perlu — soalan sudah dalam BM.')}else{stepD(1,'<div class="box"><span class="k-chip" style="font-size:11px">'+d.pill+' → BM</span> <span class="q">“'+T.q+'”</span></div>');stepDone(1,'0.2 s')}
+  await sleep(500,id);
+  stepAct(2);$('#presence').textContent='sedang menaip…';const tb=typingBubble();await sleep(700,id);
+  stepD(2,'<div class="box"><div class="tags" style="margin-top:0;align-items:center"><b>'+T.intent+'</b><span class="k-chip ok">RISIKO RENDAH</span><span class="k-chip">Keyakinan 0.98</span></div></div>');stepDone(2,'0.2 s');await sleep(500,id);
+  stepAct(3);const sd=stepD(3,'<div class="box"></div>').firstElementChild;
+  for(const s of T.src){await sleep(320,id);const w=document.createElement('div');w.innerHTML=srcRow(s);const r=w.firstElementChild;r.classList.add('k-fade');sd.appendChild(r);fillBars(r)}
+  stepDone(3,'0.4 s');await sleep(400,id);
+  stepAct(4);S(4).querySelector('.tt').textContent='5. Jawapan dijana dalam '+d.pill;await sleep(600,id);tb.remove();
+  botMsg('<span class="k-ai">AI · '+d.pill+'</span><div lang="'+la+'" class="'+(lang==='bn'?'bn':'')+'">'+(key==='wage'?d.wageA:d.otA)+'</div><div class="k-ruj">'+T.ruj+'</div>');
+  $('#presence').textContent='dalam talian';
+  stepD(4,'<div class="box"><div class="chk" style="margin-top:0"><span style="color:var(--ink)">Bahasa: <b>'+d.name+'</b></span><span>✓ Bersumber</span><span>✓ Selaras dengan rujukan</span><span>✓ Ringkas</span></div></div>');stepDone(4,'0.6 s');
+  await sleep(500,id);
+  stepSkip(5,'Tiada eskalasi — risiko rendah, maklumat am. Pengguna boleh minta pegawai pada bila-bila masa.');
+  endPipe(['5 langkah','1.5 s masa pemprosesan','3 rujukan','Tiada eskalasi']);
+}
+
+async function start(fn,fromPlay){
+  if(busy)return;setBusy(true,fromPlay);const id=run;
+  try{await fn(id)}catch(e){if(e!==CANCEL)console.error(e)}
+  if(id===run)setBusy(false);
+}
+
+/* ---------- Small interactions ---------- */
+function toggleT(btn,force){
+  const box=btn.parentElement.classList.contains('acts')?btn.closest('.post').querySelector('.bm'):btn.nextElementSibling;
+  const show=force===undefined?!box.classList.contains('show'):force;
+  box.classList.toggle('show',show);
+  if(btn.dataset.a==='trans'){btn.classList.toggle('on',show);btn.innerHTML=show?'🌐 Sembunyi terjemahan':'🌐 Lihat terjemahan BM'}
+  else btn.innerHTML=show?'🌐 Sembunyi terjemahan BM':'🌐 Lihat terjemahan BM';
+  scrollChat();
+}
+function listen(btn){
+  if(btn.classList.contains('on'))return;const id=run;btn.classList.add('on');let s=0;
+  const draw=()=>{btn.innerHTML='<span class="eq"><i></i><i></i><i></i></span> Memainkan… 0:'+String(s).padStart(2,'0')+' / 0:18'};draw();
+  const t=every(()=>{s++;if(s>18||id!==run){clearInterval(t);timers.delete(t);btn.classList.remove('on');btn.innerHTML='🔊 Dengar jawapan';return}draw()},250);
+}
+function sendTyped(){
+  const v=$('#txt').value.trim();if(!v||busy)return;$('#txt').value='';updMic();
+  const lw=v.toLowerCase();
+  if(/gaji|wage|minimum|工资|ஊதிய|মজুরি|तलब|လုပ်ခ/.test(lw)&&!/lebih masa|overtime|加班/.test(lw)){$('#txt').blur();start(id=>faqFlow(id,'wage'));return}
+  if(/lebih masa|overtime|加班|ओभरटाइम|ওভারটাইম/.test(lw)){start(id=>faqFlow(id,'ot'));return}
+  add('<div>'+esc(v)+'</div><div class="meta">'+now()+' <span class="tk">✓✓</span></div>','msg me');
+  start(async id=>{const tb=typingBubble();await sleep(900,id);tb.remove();
+    botMsg('<span class="k-ai">AI</span><div>Dalam prototaip ini, cuba soalan cadangan di bawah atau tekan 🎤 untuk menghantar nota suara.</div>')});
+}
+function updMic(){const has=$('#txt').value.trim().length>0;$('#mic').innerHTML=has?SEND:MIC;$('#mic').setAttribute('aria-label',has?'Hantar':'Rakam nota suara')}
+
+/* ---------- Events ---------- */
+langsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||busy)return;setLang(b.dataset.l)});
+chipsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||busy)return;
+  if(b.dataset.q==='voice')start(id=>voiceFlow(id));else start(id=>faqFlow(id,b.dataset.q))});
+$('#mic').addEventListener('click',()=>{if($('#txt').value.trim())sendTyped();else start(id=>voiceFlow(id))});
+$('#txt').addEventListener('input',updMic);
+$('#txt').addEventListener('keydown',e=>{if(e.key==='Enter')sendTyped()});
+document.querySelectorAll('.chan button').forEach(b=>b.addEventListener('click',()=>setChannel(b.dataset.ch)));
+chat.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.classList.contains('tgl')||b.dataset.a==='trans')return toggleT(b);
+  if(b.dataset.a==='listen')return listen(b);
+  if(b.classList.contains('pl')){const vn=b.closest('.vn');if(vn.classList.contains('playing'))return;vn.classList.add('playing');const t=setTimeout(()=>{vn.classList.remove('playing');timers.delete(t)},2300);timers.add(t);return}
+  if(busy)return;
+  if(b.dataset.a==='loc')start(async id=>{add('<div>📍 Lokasi semasa dikongsi</div><div class="meta">'+now()+' <span class="tk">✓✓</span></div>','msg me');const tb=typingBubble();await sleep(1000,id);tb.remove();
+    botMsg('<div class="office"><span class="k-ai">AI</span><div class="map"></div><b>Pejabat JTK terdekat (contoh)</b><div style="font-size:12px;color:#5d6b67">± 2.4 km · Isnin–Jumaat, 8:00 pg – 5:00 ptg</div><div class="acts"><button>🧭 Arah ke sana</button></div><div class="k-ruj">Direktori Pejabat JTKSM (data contoh)</div></div>')});
+  if(b.dataset.a==='call')start(async id=>{const tb=typingBubble();await sleep(900,id);tb.remove();
+    botMsg('<span class="k-ai">AI</span><div>📞 Menyambung anda kepada <b>pegawai JTKSM bertugas</b>… Penterjemah বাংলা akan disertakan. No. kes <b>'+V.ref+'</b> dikongsi secara automatik.</div>')});
+});
+$('#play').addEventListener('click',()=>{if(busy)return;resetAll();if(window.innerWidth<1100)$('.phone').scrollIntoView({behavior:'smooth',block:'center'});start(id=>voiceFlow(id,true),true)});
+$('#reset').addEventListener('click',resetAll);
+
+resetAll();
+})();
+</script>
+</body></html>

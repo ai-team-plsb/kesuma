@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ms"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Career Copilot – KESUMA AI (Prototaip)</title>
+<link rel="stylesheet" href="assets/kesuma.css">
+<style>
+.k-wrap{max-width:1260px;padding:18px 24px 90px}
+/* Intro */
+.intro{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+.intro .k-h1{font-size:24px;line-height:1.15}
+.intro .k-sub{margin-top:3px;max-width:640px}
+.chain{margin-left:auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap;background:#fff;border-radius:999px;padding:6px 8px 6px 14px;box-shadow:var(--sh);font-size:12px}
+.chain>span{font-weight:700;color:var(--mut);margin-right:4px}
+.chain i{font-style:normal;color:#b6bfd6;font-weight:700}
+.ag{padding:4px 10px;border-radius:999px;font-weight:800;font-size:12px;color:#fff;white-space:nowrap}
+.ag1{background:#1a4fd1}.ag2{background:#0e8a8a}.ag3{background:#7b2cbf}.ag4{background:#c77700}.ag5{background:#c8102e}
+/* Persona bar */
+.pbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;font-size:13px;color:var(--mut)}
+.pbtn{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px 5px 5px;font-size:13px;color:var(--ink);transition:.2s}
+.pbtn .av{width:28px;height:28px;font-size:12px}
+.pbtn.on{border-color:var(--blue);box-shadow:0 0 0 3px #1a4fd122;font-weight:700}
+.pbtn:hover{border-color:var(--blue)}
+.pbar .hint{margin-left:auto;font-size:12px}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;background:linear-gradient(135deg,#244080,#1a4fd1);flex:none}
+.av.n{background:linear-gradient(135deg,#c2185b,#e91e63)}
+/* Journey stepper */
+.journey{position:relative;display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:14px 8px 12px;margin-bottom:16px}
+.jtrack{position:absolute;left:10%;right:10%;top:33px;height:4px;background:var(--line);border-radius:4px}
+.jfill{height:100%;width:0;background:linear-gradient(90deg,var(--ok),#28b86e);border-radius:4px;transition:width .8s ease}
+.jstep{position:relative;z-index:1;background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 4px;color:var(--mut);text-align:center}
+.jdot{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:15px;background:#fff;border:3px solid var(--line);color:#9aa6c4;transition:.35s}
+.jt b{display:block;font-size:14px;color:var(--ink)}
+.jt small{display:block;font-size:11px;font-weight:700;letter-spacing:.02em}
+.jstep:hover .jdot{border-color:#b9c6ea}
+.jstep.done .jdot{background:var(--ok);border-color:var(--ok);color:#fff}
+.jstep.cur .jdot{background:var(--pink);border-color:var(--pink);color:#fff;box-shadow:0 0 0 6px #e91e6326;transform:scale(1.08)}
+.jstep.cur .jt b{color:var(--pink)}
+.jstep.busy .jdot{animation:pulse 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px #e91e6310}}
+/* Stage */
+#stage{min-height:470px}
+.panel{display:grid;gap:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.two.w{grid-template-columns:1.25fr 1fr}
+.sec-h{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ft);font-size:16px;margin-bottom:12px}
+.sec-h .k-ai{margin-left:auto;white-space:nowrap;flex:none}
+.ai-say{display:flex;gap:12px;align-items:flex-start;background:linear-gradient(90deg,#f6effd,#fff 70%);border:1px solid #e7d7f7;border-radius:12px;padding:12px 14px}
+.ai-say .k-ai{flex:none;margin-top:2px}
+.ai-say p{font-size:15px;color:#2a2350;min-height:22px}
+.ai-say p.typing:after{content:"▍";color:#7b2cbf;animation:blink .8s infinite}
+@keyframes blink{50%{opacity:0}}
+.anim .rv{opacity:0;transform:translateY(8px)}
+.anim .rv.in{opacity:1;transform:none;transition:opacity .45s ease,transform .45s ease}
+.foot-nav{display:flex;justify-content:flex-start;align-items:center;gap:14px;flex-wrap:wrap}
+.foot-nav .k-sub{font-size:12px}
+.foot-nav .next{order:-1}
+.next.press{animation:kg 0.7s ease 1;filter:brightness(1.12)}
+
+/* Step 1: CV */
+.dz{border:2.5px dashed #b9c6ea;border-radius:14px;min-height:230px;display:grid;place-items:center;text-align:center;padding:22px;position:relative;cursor:pointer;background:#fafbff;transition:.25s;overflow:hidden}
+.dz:hover{border-color:var(--blue);background:#f3f6ff}
+.dz.drag{border-color:var(--pink);background:#fff3f7}
+.dz.has{cursor:default;border-style:solid;border-color:#cde9d8;background:#f6fcf8}
+.dz .ico{font-size:40px;line-height:1}
+.dz-idle b{display:block;font-size:17px;color:var(--ft);margin:8px 0 2px}
+.dz-idle .k-sub{font-size:13px;margin-bottom:12px}
+.dz-file{display:none;width:100%;max-width:380px;text-align:left}
+.dz.has .dz-idle{display:none}.dz.has .dz-file{display:block}
+.frow{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.pdf{width:38px;height:46px;border-radius:6px;background:#fde6e6;color:var(--bad);display:grid;place-items:center;font-weight:900;font-size:11px;flex:none;position:relative}
+.pdf:before{content:"";position:absolute;right:0;top:0;border-width:0 10px 10px 0;border-style:solid;border-color:#fff #fff #f3b8b8 #f3b8b8}
+.frow b{font-size:14px;display:block}.frow small{color:var(--mut);font-size:12px}
+.prog{height:6px;background:var(--line);border-radius:6px;margin-top:6px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--ok);border-radius:6px;transition:width .9s ease}
+.upok{margin-top:10px;font-size:13px;color:var(--ok);font-weight:700}
+.fly{position:absolute;left:50%;top:50%;width:64px;height:80px;margin:-40px 0 0 -32px;background:#fff;border-radius:8px;box-shadow:0 10px 30px #12306b40;display:grid;place-items:center;font-size:10px;font-weight:900;color:var(--bad);animation:fly 1s cubic-bezier(.2,.8,.3,1) both;border-top:14px solid #d93636}
+@keyframes fly{0%{transform:translate(-260px,-180px) rotate(-22deg) scale(.7);opacity:0}60%{opacity:1}100%{transform:none}}
+.privacy{margin-top:12px;font-size:12px;color:var(--mut)}
+.read{display:flex;gap:18px;align-items:flex-start}
+.cvt{width:150px;height:200px;flex:none;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px #12306b1c;padding:12px 11px;position:relative;overflow:hidden;transition:.4s}
+.cvt.idle{opacity:.35;filter:grayscale(1)}
+.cvt .h1{height:9px;width:70%;background:var(--ft);border-radius:2px}
+.cvt .h2{height:5px;width:45%;background:#9aa6c4;border-radius:2px;margin:5px 0 10px}
+.cvt .sh{height:5px;width:38%;background:var(--pink);border-radius:2px;margin:9px 0 5px}
+.cvt .l{height:4px;background:#dfe4ef;border-radius:2px;margin:4px 0}
+.cvt .l.hl{background:#d9c4f3}
+.scan{position:absolute;left:0;right:0;height:34px;top:-34px;background:linear-gradient(180deg,transparent,#7b2cbf33 70%,#7b2cbf);opacity:0}
+.cvt.on .scan{opacity:1;animation:scan 1.5s linear infinite}
+@keyframes scan{from{top:-34px}to{top:200px}}
+.cvt .badge{position:absolute;inset:auto 8px 8px 8px;background:var(--ok);color:#fff;font-size:11px;font-weight:800;text-align:center;border-radius:6px;padding:4px;opacity:0;transform:translateY(6px);transition:.4s}
+.cvt.done .badge{opacity:1;transform:none}
+.log{list-style:none;flex:1;display:grid;gap:9px;font-size:14px}
+.log li{display:flex;gap:10px;align-items:center}
+.log .st{width:20px;height:20px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:11px;color:#fff;background:var(--line)}
+.log li.run .st{border:3px solid #d9c4f3;border-top-color:#7b2cbf;background:none;animation:spin .7s linear infinite}
+.log li.ok .st{background:var(--ok)}
+.log li.ok .st:after{content:"✓"}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wait{color:var(--mut);font-size:14px;padding-top:8px}
+
+/* Step 2: profile */
+.who{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.who b{font-size:17px;color:var(--ft)}.who small{display:block;color:var(--mut);font-size:13px}
+.who .k-chip{margin-left:auto}
+.fld{display:grid;grid-template-columns:150px 1fr;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.fld>span{color:var(--mut);font-size:13px}
+.fld>b{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips .k-chip{font-size:12.5px}
+.masco{display:flex;gap:16px;align-items:center}
+.masco .code{font-size:13px;color:var(--mut);font-weight:700}
+.masco .nm{font-size:19px;font-weight:800;color:var(--ft);line-height:1.2;margin:2px 0 6px}
+.alt{margin-top:10px;font-size:12.5px;color:var(--mut)}
+.alt div{display:flex;justify-content:space-between;padding:3px 0}
+.ring{position:relative;flex:none}
+.ring svg{display:block;transform:rotate(-90deg)}
+.ring .bg{fill:none;stroke:#edf0f7}
+.ring .rg{fill:none;stroke-linecap:round;transition:stroke-dashoffset 1.3s cubic-bezier(.3,.8,.3,1)}
+.ring.no-tr .rg{transition:none}
+.ring .v{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:900;color:var(--ft);line-height:1}
+.ring .v small{display:block;font-size:9px;color:var(--mut);font-weight:700;margin-top:2px}
+.banner{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(100deg,#fff4e0,#fffaf1);border:1px solid #f6d79a;border-left:5px solid var(--warn);border-radius:12px;padding:14px 16px}
+.banner .bi{font-size:26px;line-height:1}
+.banner b{display:block;color:#6b4300;font-size:15px}
+.banner p{font-size:13px;color:#7a5a20;margin-top:3px}
+.banner .lnk{display:inline-block;margin-top:8px;font-weight:800;color:var(--blue);font-size:13px}
+.banner .k-ruj{border-color:#f3dfb4}
+
+/* Step 3: jobs */
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.job{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:16px;display:flex;flex-direction:column;gap:10px;border-top:4px solid #b9c6ea;position:relative}
+.job.top{border-top-color:var(--ok)}
+.job .tag{position:absolute;top:-12px;left:14px;background:var(--ok);color:#fff;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px}
+.jh{display:flex;gap:12px;align-items:flex-start}
+.jh b{display:block;font-size:16px;color:var(--ft);line-height:1.25}
+.jh small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
+.sal{font-weight:800;color:var(--ink);font-size:14px}
+.sal span{font-weight:400;color:var(--mut);font-size:12px}
+.why{font-size:13px}
+.why>span{font-weight:800;color:var(--mut);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+.why ul{list-style:none;margin-top:4px;display:grid;gap:3px}
+.why li:before{content:"✓ ";color:var(--ok);font-weight:900}
+.job .jb{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.k-chip.warn.big{font-size:12.5px;border:1px solid #f6d79a}
+
+/* Step 4: gap */
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mut);margin-bottom:6px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.gapsvg{width:100%;height:auto;display:block}
+.gapsvg text{font-family:Arial,Helvetica,sans-serif}
+.gapsvg .bar{transform-box:fill-box;transform-origin:left center;transition:transform 1s cubic-bezier(.3,.8,.3,1)}
+.anim .gapsvg .bar{transform:scaleX(0)}
+.anim .gapsvg.go .bar{transform:scaleX(1)}
+.gapsvg .gaprow{opacity:0;transition:opacity .5s}
+.gapsvg.hl .gaprow{opacity:1}
+.course{border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px;background:#fff}
+.course+.course{margin-top:12px}
+.course .ch{display:flex;gap:12px;align-items:flex-start}
+.course .ci{width:42px;height:42px;border-radius:10px;background:#f3e9fd;display:grid;place-items:center;font-size:21px;flex:none}
+.course b{font-size:15px;color:var(--ft);display:block;line-height:1.25}
+.course small{color:var(--mut);font-size:12.5px;display:block}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--ink)}
+.meta span{white-space:nowrap}
+.cf{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cf .k-btn{padding:8px 16px;font-size:13px;margin-left:auto}
+.cf .k-btn.okd{background:var(--ok)}
+.fund{background:#e3f6ec;color:var(--ok)}
+.closes{font-size:12px;color:#7b2cbf;font-weight:700}
+
+/* Step 5: plan */
+.tl{position:relative;padding-left:30px;display:grid;gap:10px}
+.tl:before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--blue),var(--pink));border-radius:3px}
+.ms{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 14px}
+.ms:before{content:"";position:absolute;left:-26px;top:14px;width:16px;height:16px;border-radius:50%;background:#fff;border:4px solid var(--blue)}
+.ms.goal:before{border-color:var(--pink);background:var(--pink)}
+.ms .wk{font-size:11px;font-weight:900;color:var(--pink);letter-spacing:.06em;text-transform:uppercase}
+.ms b{display:block;font-size:15px;color:var(--ft);margin:1px 0}
+.ms p{font-size:13px;color:var(--mut)}
+.ms .ag{font-size:10.5px;padding:2px 8px;margin-top:4px;display:inline-block}
+.proj{text-align:center}
+.proj .nums{display:flex;align-items:center;justify-content:center;gap:16px;margin:10px 0 6px}
+.proj .n1,.proj .n2{font-size:40px;font-weight:900;line-height:1}
+.proj .n1{color:#9aa6c4}.proj .n2{color:var(--ok)}
+.proj .arr{font-size:26px;color:var(--pink)}
+.pbar2{height:12px;border-radius:12px;background:var(--line);position:relative;overflow:hidden;margin:10px 0 4px}
+.pbar2 i{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+.pbar2 .a{background:#9fb4ea}.pbar2 .b{background:var(--ok);transition:width 1.4s ease .2s}
+.acts{display:grid;gap:8px;margin-top:14px}
+.acts .k-btn{justify-content:center}
+.acts .k-btn.ghost{background:#fff}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.sum div{background:var(--bg);border-radius:10px;padding:8px;text-align:center;font-size:11.5px;color:var(--mut)}
+.sum b{display:block;font-size:17px;color:var(--ft)}
+
+/* Toast */
+.toast{width:max-content;max-width:calc(100vw - 24px);text-align:center;position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:#0f2a5e;color:#fff;padding:12px 20px;border-radius:12px;font-size:14px;font-weight:700;box-shadow:0 10px 30px #0006;opacity:0;transition:.35s;z-index:200;max-width:90vw;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:1000px){
+ .jobs{grid-template-columns:1fr}
+ .two,.two.w{grid-template-columns:1fr}
+ .chain{margin-left:0}
+}
+@media(max-width:640px){
+ .k-wrap{padding:12px 12px 90px}
+ .k-card{padding:14px}
+ .intro .k-h1{font-size:20px}
+ .journey{padding:12px 2px 10px}
+ .jdot{width:32px;height:32px;font-size:13px}
+ .jtrack{top:27px}
+ .jt b{font-size:11px;line-height:1.2}
+ .jt small{display:none}
+ .read{flex-direction:column;align-items:center}
+ .log{width:100%}
+ .fld{grid-template-columns:1fr;gap:2px}
+ .pbar .hint{display:none}
+ .masco .nm{font-size:16px}
+ .k-demo{right:10px;bottom:10px}
+ .k-demo .k-btn{padding:9px 14px;font-size:13px}
+ .proj .n1,.proj .n2{font-size:32px}
+ .toast{bottom:70px}
+}
+</style></head><body>
+<div class="k-bar"><a href="index.html">‹ Semua demo</a><span class="k-proto">PROTOTAIP – BUKAN SISTEM RASMI</span></div>
+<div class="k-hd"><div class="k-crest"></div><div><small>KEMENTERIAN SUMBER MANUSIA</small><b>KESUMA AI</b></div><div class="k-title"><small>Demo 04</small><b>Career Copilot</b></div></div>
+
+<main class="k-wrap">
+ <section class="intro">
+  <div>
+   <h1 class="k-h1">Career Copilot: CV → Kerja → Kursus</h1>
+   <p class="k-sub">Muat naik CV — AI membaca pengalaman anda, memadankan kerja, mengenal pasti jurang kemahiran dan membina pelan peribadi dalam beberapa saat.</p>
+  </div>
+  <div class="chain" aria-label="Agensi terlibat"><span>Satu perjalanan:</span><b class="ag ag1">MyFutureJobs</b><i>·</i><b class="ag ag2">e-MASCO</b><i>·</i><b class="ag ag3">JTM</b><i>·</i><b class="ag ag4">PTPK</b><i>·</i><b class="ag ag5">SIP PERKESO</b></div>
+ </section>
+
+ <div class="pbar" id="pbar">
+  <span>Persona demo:</span>
+  <button class="pbtn on" data-p="kumar"><span class="av">KR</span>Kumar, 41 · Prai</button>
+  <button class="pbtn" data-p="nurul"><span class="av n">NA</span>Cuba CV lain: Nurul, 22 · Kota Bharu</button>
+  <span class="hint">Klik mana-mana langkah di bawah untuk lompat terus.</span>
+ </div>
+
+ <nav class="journey" id="journey">
+  <div class="jtrack"><div class="jfill" id="jfill"></div></div>
+  <button class="jstep" data-s="0"><span class="jdot">1</span><span class="jt"><b>CV</b><small>Muat naik</small></span></button>
+  <button class="jstep" data-s="1"><span class="jdot">2</span><span class="jt"><b>Profil AI</b><small>e-MASCO</small></span></button>
+  <button class="jstep" data-s="2"><span class="jdot">3</span><span class="jt"><b>Padanan Kerja</b><small>MyFutureJobs</small></span></button>
+  <button class="jstep" data-s="3"><span class="jdot">4</span><span class="jt"><b>Jurang Kemahiran</b><small>JTM · PTPK</small></span></button>
+  <button class="jstep" data-s="4"><span class="jdot">5</span><span class="jt"><b>Pelan Saya</b><small>SIP PERKESO</small></span></button>
+ </nav>
+
+ <section id="stage"></section>
+</main>
+<div class="k-foot">Mock-up cadangan · Data rekaan · Bukan laman rasmi Kementerian Sumber Manusia</div>
+<div class="k-demo"><button class="k-btn ghost" id="reset">↺ Set semula</button><button class="k-btn pink" id="play">▶ Main Demo</button></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+/* ---------- Demo data (fictional) ---------- */
+var P = {
+ kumar:{
+  ini:"KR", cls:"", name:"Kumar a/l Rajan", meta:"41 tahun · Prai, Pulau Pinang", status:"Diberhentikan Nov 2026", statusCls:"warn",
+  file:"CV_Kumar_Rajan.pdf", size:"186 KB · 2 halaman",
+  log:["Mengekstrak teks daripada PDF (2 halaman)","Mengenal pasti 3 majikan · 16 tahun pengalaman","Mengesan 12 kemahiran teknikal","Memetakan ke klasifikasi e-MASCO","Menyemak kelayakan SIP PERKESO"],
+  readDone:"CV dibaca dalam 3.2 saat. Saya sedang membina profil kerjaya anda…",
+  sumProfile:"Kumar, anda mempunyai 16 tahun pengalaman di lantai pengeluaran elektronik, termasuk menyelia pasukan syif. Profil anda paling hampir dengan Penyelia Pengeluaran Pembuatan.",
+  fields:[["Pengalaman","16 tahun"],["Jawatan terakhir","Juruteknik Pengeluaran (Elektronik)"],["Majikan terakhir","Contoh Elektronik Prai Sdn Bhd (2010–2026)"],["Kelayakan","Sijil Kemahiran Malaysia (SKM) Tahap 3 – Elektronik"]],
+  skills:["Penyelenggaraan mesin","SMT line","Kawalan kualiti","Keselamatan kilang","Penyeliaan pasukan"],
+  langs:["Bahasa Melayu","English","Tamil"],
+  masco:{code:"MASCO 3122 (ilustrasi)",name:"Penyelia Pengeluaran Pembuatan",conf:92,alt:[["MASCO 7421 – Juruteknik Elektronik (ilustrasi)","74%"],["MASCO 3113 – Juruteknik Kejuruteraan Elektrik (ilustrasi)","68%"]]},
+  banner:{icon:"🛡️",t:"Anda mungkin layak untuk Elaun Mencari Pekerjaan di bawah SIP PERKESO",p:"Anda diberhentikan pada Nov 2026 dan mempunyai rekod caruman PERKESO. AI telah menyediakan maklumat untuk permohonan anda — mohon secepat mungkin.",lnk:"Semak kelayakan & mohon →",ruj:"SIP PERKESO (Sistem Insurans Pekerjaan)"},
+  sumJobs:"Saya menyaring 1,284 kekosongan di Pulau Pinang dan Kedah. Ini 3 padanan terbaik — jawatan teratas hanya kurang satu kemahiran.",
+  jobs:[
+   {t:"Juruteknik Automasi",c:"Contoh Precision Sdn Bhd",loc:"Bayan Lepas, Pulau Pinang · 14 km",sal:"RM3,800 – RM4,800",m:91,why:["16 tahun penyelenggaraan mesin pengeluaran","Pengalaman SMT line elektronik","Penyeliaan pasukan syif (8 orang)"],miss:"PLC programming"},
+   {t:"Penyelia Pengeluaran",c:"Contoh Mikro Teknik Sdn Bhd",loc:"Kawasan Perindustrian Prai · 3 km",sal:"RM3,500 – RM4,200",m:86,why:["Kod MASCO sepadan terus","Kawalan kualiti & keselamatan kilang","Lokasi berhampiran rumah"]},
+   {t:"Juruteknik Penyelenggaraan",c:"Contoh Industri Kulim Bhd",loc:"Kulim Hi-Tech Park, Kedah · 29 km",sal:"RM3,200 – RM3,900",m:78,why:["Penyelenggaraan pencegahan mesin","Rekod keselamatan kilang yang baik","Biasa dengan syif berputar"]}
+  ],
+  jobRuj:"MyFutureJobs (iklan jawatan aktif, Dis 2026) · Portal e-MASCO",
+  gapTarget:"Juruteknik Automasi – Contoh Precision Sdn Bhd",
+  sumGap:"Untuk jawatan Juruteknik Automasi, anda sudah melepasi keperluan dalam 4 daripada 6 kemahiran. Dua jurang utama: PLC programming dan Industrial IoT asas.",
+  gap:[["Penyelenggaraan mesin",90,80],["SMT line",85,70],["Kawalan kualiti",80,70],["Keselamatan kilang",85,75],["PLC programming",25,80,1],["Industrial IoT asas",15,60,1]],
+  courses:[
+   {i:"⚙️",t:"Pengaturcaraan PLC Asas",w:"ADTEC / ILP (JTM), Prai",when:"Mula 12 Jan 2027",dur:"6 minggu",dist:"📍 8 km dari anda",seats:"Tinggal 7 tempat",cl:"Menutup jurang: PLC programming"},
+   {i:"📡",t:"Industrial IoT untuk Juruteknik",w:"Kursus dalam talian · JTM",when:"Mula 5 Jan 2027",dur:"4 minggu · separuh masa",dist:"💻 Dalam talian",seats:"Tinggal 23 tempat",cl:"Menutup jurang: Industrial IoT asas"}
+  ],
+  courseRuj:"JTM (jadual kursus ADTEC/ILP) · PTPK (skim pembiayaan latihan)",
+  sumPlan:"Ini pelan 9 minggu anda. Selepas kursus PLC, padanan anda untuk Juruteknik Automasi dijangka naik daripada 91% ke 98%.",
+  plan:[
+   {w:"Minggu 1",t:"Mohon Elaun Mencari Pekerjaan (SIP)",p:"Borang dipra-isi oleh AI daripada CV anda — sahkan & hantar.",ag:["ag5","SIP PERKESO"]},
+   {w:"Minggu 2",t:"Daftar kursus Pengaturcaraan PLC Asas",p:"ADTEC / ILP Prai · mula 12 Jan 2027 · yuran dibiayai PTPK.",ag:["ag3","JTM · PTPK"]},
+   {w:"Minggu 8",t:"Terima sijil PLC",p:"Profil MyFutureJobs dikemas kini secara automatik dengan kemahiran baharu.",ag:["ag3","JTM"]},
+   {w:"Minggu 9",t:"Mohon jawatan Juruteknik Automasi",p:"Contoh Precision Sdn Bhd, Bayan Lepas · RM3,800 – RM4,800.",ag:["ag1","MyFutureJobs"],goal:1}
+  ],
+  proj:{a:91,b:98,job:"Juruteknik Automasi"},
+  stats:[["3","jawatan sepadan"],["2","kursus PTPK"],["9","minggu ke kerja"]],
+  counsel:"Kaunselor Kerjaya JobsMalaysia Pulau Pinang"
+ },
+ nurul:{
+  ini:"NA", cls:"n", name:"Nurul Aisyah binti Zakaria", meta:"22 tahun · Kota Bharu, Kelantan", status:"Lepasan SPM", statusCls:"",
+  file:"CV_Nurul_Aisyah.pdf", size:"94 KB · 1 halaman",
+  log:["Mengekstrak teks daripada PDF (1 halaman)","Mengenal pasti SPM 2022 · 2 kerja sambilan","Mengesan 7 kemahiran boleh pindah","Memetakan ke klasifikasi e-MASCO","Menyemak laluan TVET & program belia"],
+  readDone:"CV dibaca dalam 2.1 saat. Saya sedang membina profil kerjaya anda…",
+  sumProfile:"Nurul, walaupun pengalaman anda sambilan, anda ada kemahiran khidmat pelanggan dan pengurusan tunai yang dicari majikan. Ini permulaan yang baik!",
+  fields:[["Pengalaman","2 tahun (sambilan)"],["Jawatan terakhir","Pembantu Jualan Sambilan (Runcit)"],["Majikan terakhir","Contoh Mart Kota Bharu (2023–2026)"],["Kelayakan","SPM 2022 – 5 kredit termasuk Matematik"]],
+  skills:["Khidmat pelanggan","Pengendalian juruwang","Microsoft Excel asas","Media sosial","Kerja berpasukan"],
+  langs:["Bahasa Melayu","English (asas)"],
+  masco:{code:"MASCO 5223 (ilustrasi)",name:"Pembantu Jualan Kedai",conf:88,alt:[["MASCO 4311 – Kerani Perakaunan (ilustrasi)","63%"],["MASCO 4222 – Pegawai Khidmat Pelanggan (ilustrasi)","61%"]]},
+  banner:{icon:"🎓",t:"Anda boleh meneroka laluan TVET dengan pembiayaan PTPK",p:"Sebagai lepasan SPM, anda boleh memohon Diploma Kemahiran Malaysia (DKM) di institusi latihan JTM — laluan kepada kerja berkemahiran dan gaji lebih tinggi.",lnk:"Lihat program TVET berdekatan →",ruj:"JTM · PTPK"},
+  sumJobs:"Saya menyaring 312 kekosongan peringkat permulaan di Kelantan. Ini 3 padanan terbaik untuk kerja pertama sepenuh masa anda.",
+  jobs:[
+   {t:"Pembantu Akaun Junior",c:"Contoh Niaga Kelantan Sdn Bhd",loc:"Kota Bharu · 5 km",sal:"RM1,800 – RM2,200",m:84,why:["Pengalaman mengendalikan tunai","Microsoft Excel asas","Kredit Matematik SPM"],miss:"Perisian perakaunan"},
+   {t:"Eksekutif Khidmat Pelanggan",c:"Contoh Hubung Sdn Bhd",loc:"Kota Bharu · 3 km",sal:"RM1,900 – RM2,400",m:80,why:["2 tahun berurusan dengan pelanggan","Komunikasi BM yang baik","Biasa dengan media sosial"]},
+   {t:"Pembantu Pemasaran Digital",c:"Contoh Kraf Timur Enterprise",loc:"Pengkalan Chepa · 9 km",sal:"RM1,700 – RM2,100",m:72,why:["Mengurus media sosial kedai","Kemahiran jualan","Kerja berpasukan"]}
+  ],
+  jobRuj:"MyFutureJobs (iklan jawatan aktif, Dis 2026) · Portal e-MASCO",
+  gapTarget:"Pembantu Akaun Junior – Contoh Niaga Kelantan Sdn Bhd",
+  sumGap:"Untuk Pembantu Akaun Junior, anda kuat dalam khidmat pelanggan dan kerja berpasukan. Jurang utama: perakaunan asas dan perisian perakaunan.",
+  gap:[["Khidmat pelanggan",85,50],["Kerja berpasukan",85,60],["Komunikasi",80,65],["Microsoft Excel",45,70],["Perakaunan asas",20,70,1],["Perisian perakaunan",10,65,1]],
+  courses:[
+   {i:"🧾",t:"Perakaunan Berkomputer Asas",w:"ILP Kota Bharu (JTM)",when:"Mula 19 Jan 2027",dur:"5 minggu",dist:"📍 6 km dari anda",seats:"Tinggal 11 tempat",cl:"Menutup jurang: perakaunan & perisian"},
+   {i:"🎓",t:"Diploma Kemahiran Malaysia (DKM) – Perakaunan",w:"Institut latihan JTM, Kelantan · laluan TVET",when:"Pengambilan Jun 2027",dur:"2.5 tahun",dist:"📍 9 km dari anda",seats:"Permohonan dibuka",cl:"Laluan jangka panjang: kerjaya berkemahiran"}
+  ],
+  courseRuj:"JTM (jadual kursus ILP & program DKM) · PTPK (skim pembiayaan latihan)",
+  sumPlan:"Ini pelan anda: kerja pertama dalam 7 minggu, dan laluan TVET untuk kerjaya jangka panjang.",
+  plan:[
+   {w:"Minggu 1",t:"Lengkapkan profil MyFutureJobs",p:"AI telah mengisi profil daripada CV anda — semak & terbitkan.",ag:["ag1","MyFutureJobs"]},
+   {w:"Minggu 2",t:"Daftar kursus Perakaunan Berkomputer Asas",p:"ILP Kota Bharu · mula 19 Jan 2027 · yuran dibiayai PTPK.",ag:["ag3","JTM · PTPK"]},
+   {w:"Minggu 7",t:"Mohon jawatan Pembantu Akaun Junior",p:"Contoh Niaga Kelantan Sdn Bhd · RM1,800 – RM2,200.",ag:["ag1","MyFutureJobs"],goal:1},
+   {w:"Mac 2027",t:"Mohon DKM Perakaunan (laluan TVET)",p:"Pengambilan Jun 2027 · pembiayaan PTPK · boleh belajar sambil bekerja.",ag:["ag4","JTM · PTPK"]}
+  ],
+  proj:{a:84,b:95,job:"Pembantu Akaun Junior"},
+  stats:[["3","jawatan sepadan"],["2","laluan latihan"],["7","minggu ke kerja"]],
+  counsel:"Kaunselor Kerjaya JobsMalaysia Kelantan"
+ }
+};
+
+/* ---------- State ---------- */
+var regd={}, per="kumar", cur=0, reached=-1, busy=false, tok=0, playing=false;
+var CANCEL={};
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var stage=$("#stage");
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+function w(ctx,ms){
+ if(ctx.t!==tok) return Promise.reject(CANCEL);
+ if(!ctx.anim) return Promise.resolve();
+ return new Promise(function(res,rej){setTimeout(function(){ctx.t===tok?res():rej(CANCEL)},ms)});
+}
+function show(ctx,el,ms){ if(el) el.classList.add("in"); return w(ctx,ms||0); }
+async function type(ctx,el,text){
+ if(!el) return;
+ if(!ctx.anim){el.textContent=text;return}
+ el.innerHTML='<span class="k-typing"><i></i><i></i><i></i></span>';
+ await w(ctx,600);
+ el.textContent="";el.classList.add("typing");
+ for(var i=0;i<text.length;i+=3){el.textContent=text.slice(0,i+3);await w(ctx,22)}
+ el.classList.remove("typing");
+}
+function ringHTML(p,size,stroke,color,label){
+ var r=50-stroke/2-1, C=2*Math.PI*r;
+ return '<div class="ring" style="width:'+size+'px;height:'+size+'px" data-p="'+p+'"><svg viewBox="0 0 100 100" width="'+size+'" height="'+size+'"><circle class="bg" cx="50" cy="50" r="'+r+'" stroke-width="'+stroke+'"/><circle class="rg" cx="50" cy="50" r="'+r+'" stroke-width="'+stroke+'" stroke="'+color+'" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+C.toFixed(1)+'"/></svg><div class="v"><div><span class="num" style="font-size:'+Math.round(size*0.27)+'px">0</span><span style="font-size:'+Math.round(size*0.15)+'px">%</span>'+(label?'<small>'+label+'</small>':'')+'</div></div></div>';
+}
+function runRing(ctx,ring){
+ var p=+ring.dataset.p, c=$(".rg",ring), C=parseFloat(c.getAttribute("stroke-dasharray")), num=$(".num",ring);
+ if(!ctx.anim){ring.classList.add("no-tr");c.style.strokeDashoffset=C*(1-p/100);num.textContent=p;return}
+ requestAnimationFrame(function(){requestAnimationFrame(function(){c.style.strokeDashoffset=C*(1-p/100)})});
+ var t0=performance.now(),t=ctx.t;
+ (function f(now){ if(t!==tok) return; var k=Math.min(1,(now-t0)/1300); k=1-Math.pow(1-k,3); num.textContent=Math.round(p*k); if(k<1) requestAnimationFrame(f)})(t0);
+}
+function aiSay(id){return '<div class="ai-say rv"><span class="k-ai">AI</span><p id="'+id+'"></p></div>'}
+function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(function(){t.classList.remove("show")},2600)}
+
+/* ---------- Stepper ---------- */
+function setStepper(){
+ $$(".jstep").forEach(function(b){
+  var s=+b.dataset.s;
+  b.classList.toggle("done",s<=reached && s!==cur);
+  b.classList.toggle("cur",s===cur && (reached>=0||cur>0||busy));
+  b.classList.toggle("busy",s===cur && busy);
+  $(".jdot",b).textContent=(s<=reached && s!==cur)?"✓":(s+1);
+ });
+ var f=Math.max(0,Math.min(4,Math.max(reached,cur)));
+ $("#jfill").style.width=(f/4*100)+"%";
+}
+function scrollToJourney(){
+ var j=$("#journey"), r=stage.getBoundingClientRect();
+ if(r.bottom>innerHeight+40 || j.getBoundingClientRect().top<0){
+  window.scrollTo({top:j.getBoundingClientRect().top+scrollY-8,behavior:"smooth"});
+ }
+}
+function mount(html,ctx){
+ stage.innerHTML='<div class="panel'+(ctx.anim?" anim":"")+' k-fade">'+html+'</div>';
+}
+
+/* ---------- Step 1: CV ---------- */
+function html0(p,mode){
+ var cv='<div class="h1"></div><div class="h2"></div><div class="sh"></div><div class="l"></div><div class="l hl" style="width:85%"></div><div class="l" style="width:70%"></div><div class="sh"></div><div class="l hl"></div><div class="l" style="width:90%"></div><div class="l hl" style="width:60%"></div><div class="l" style="width:80%"></div><div class="sh"></div><div class="l" style="width:75%"></div><div class="l hl" style="width:50%"></div><div class="scan"></div><div class="badge">✓ Selesai dibaca</div>';
+ var log=p.log.map(function(l){return '<li class="rv'+(mode==="done"?" ok":"")+'"><span class="st"></span>'+esc(l)+'</li>'}).join("");
+ return '<div class="two">'+
+  '<div class="k-card"><div class="sec-h">📄 Muat naik CV anda</div>'+
+   '<div class="dz'+(mode==="idle"?"":" has")+'" id="dz" role="button" tabindex="0">'+
+    '<div class="dz-idle"><div class="ico">⬆️</div><b>Seret & lepas CV anda di sini</b><p class="k-sub">PDF, Word atau gambar · maks. 10 MB</p><span class="k-btn" id="sample">Guna CV contoh: '+esc(p.file)+'</span></div>'+
+    '<div class="dz-file"><div class="frow"><div class="pdf">PDF</div><div style="flex:1"><b>'+esc(p.file)+'</b><small>'+esc(p.size)+'</small><div class="prog"><i id="prog"'+(mode==="done"?' style="width:100%"':'')+'></i></div></div></div>'+
+    '<div class="upok rv'+(mode==="done"?" in":"")+'" id="upok">✓ Dimuat naik dengan selamat</div></div>'+
+   '</div>'+
+   '<p class="privacy">🔒 CV diproses dalam persekitaran kerajaan (MyGovCloud) · anda mengawal data anda di bawah PDPA 2010</p>'+
+  '</div>'+
+  '<div class="k-card"><div class="sec-h">AI membaca CV anda <span class="k-ai">AI</span></div>'+
+   '<div class="read"><div class="cvt '+(mode==="idle"?"idle":mode==="done"?"done":"")+'" id="cvt">'+cv+'</div>'+
+   (mode==="idle"?'<p class="wait">Menunggu CV… AI akan mengekstrak pengalaman, kemahiran dan bahasa, kemudian memetakan profil anda ke klasifikasi pekerjaan <b>e-MASCO</b>.</p>':'<ul class="log" id="log">'+log+'</ul>')+
+   '</div>'+
+   (mode==="idle"?'':'<div style="margin-top:14px">'+aiSay("say0")+'</div>')+
+  '</div>'+
+ '</div>';
+}
+function renderIdle(){
+ cur=0;reached=-1;
+ stage.innerHTML='<div class="panel k-fade">'+html0(P[per],"idle")+'</div>';
+ setStepper();
+ var dz=$("#dz");
+ dz.addEventListener("click",function(){ if(!busy) manual([0,1]); });
+ dz.addEventListener("keydown",function(e){ if(e.key==="Enter"&&!busy) manual([0,1]); });
+ dz.addEventListener("dragover",function(e){e.preventDefault();dz.classList.add("drag")});
+ dz.addEventListener("dragleave",function(){dz.classList.remove("drag")});
+ dz.addEventListener("drop",function(e){e.preventDefault();dz.classList.remove("drag");if(!busy) manual([0,1])});
+}
+async function build0(ctx){
+ var p=P[per];
+ if(!ctx.anim){mount(html0(p,"done"),ctx);$("#say0").textContent=p.readDone;return}
+ // start from idle markup, then animate the drop
+ if(!$("#dz")||$("#dz").classList.contains("has")) renderIdle();
+ var dz=$("#dz"); stage.firstChild.classList.add("anim");
+ dz.classList.add("drag");
+ var fly=document.createElement("div");fly.className="fly";fly.textContent="PDF";dz.appendChild(fly);
+ await w(ctx,900);
+ fly.remove();dz.classList.remove("drag");
+ // swap to loaded state
+ stage.innerHTML='<div class="panel anim">'+html0(p,"upload")+'</div>';
+ await w(ctx,60);$("#prog").style.width="100%";
+ await w(ctx,800);await show(ctx,$("#upok"),250);
+ var cvt=$("#cvt");cvt.classList.add("on");
+ var items=$$("#log li");
+ for(var i=0;i<items.length;i++){
+  items[i].classList.add("in","run");await w(ctx,430);
+  items[i].classList.remove("run");items[i].classList.add("ok");
+ }
+ cvt.classList.remove("on");cvt.classList.add("done");
+ await show(ctx,$(".ai-say"),150);
+ await type(ctx,$("#say0"),p.readDone);
+ await w(ctx,500);
+}
+
+/* ---------- Step 2: Profile ---------- */
+async function build1(ctx){
+ var p=P[per];
+ var f=p.fields.map(function(x){return '<div class="fld rv"><span>'+esc(x[0])+'</span><b>'+esc(x[1])+'</b></div>'}).join("");
+ var sk=p.skills.map(function(s){return '<span class="k-chip rv sk">'+esc(s)+'</span>'}).join("");
+ var lg=p.langs.map(function(s){return '<span class="k-chip ok">'+esc(s)+'</span>'}).join("");
+ mount(aiSay("say1")+
+  '<div class="two w">'+
+   '<div class="k-card"><div class="sec-h">👤 Profil kerjaya <span class="k-ai">AI diekstrak</span></div>'+
+    '<div class="who rv"><span class="av '+p.cls+'">'+p.ini+'</span><div><b>'+esc(p.name)+'</b><small>'+esc(p.meta)+'</small></div><span class="k-chip '+p.statusCls+'">'+esc(p.status)+'</span></div>'+
+    f+
+    '<div class="fld rv" style="border:0"><span>Kemahiran dikesan</span><div class="chips">'+sk+'</div></div>'+
+    '<div class="fld rv" style="border:0;padding-top:0"><span>Bahasa</span><div class="chips">'+lg+'</div></div>'+
+   '</div>'+
+   '<div style="display:grid;gap:16px">'+
+    '<div class="k-card rv" id="mcard"><div class="sec-h">🏷️ Klasifikasi pekerjaan <span class="k-ai">AI dipetakan</span></div>'+
+     '<div class="masco">'+ringHTML(p.masco.conf,96,10,"#7b2cbf","yakin")+'<div><div class="code">'+esc(p.masco.code)+'</div><div class="nm">'+esc(p.masco.name)+'</div><span class="k-chip">Tahap keyakinan '+p.masco.conf+'%</span></div></div>'+
+     '<div class="alt"><b style="color:var(--ink)">Padanan alternatif:</b>'+p.masco.alt.map(function(a){return '<div><span>'+esc(a[0])+'</span><b>'+a[1]+'</b></div>'}).join("")+'</div>'+
+     '<div class="k-ruj">Portal e-MASCO (Klasifikasi Piawaian Pekerjaan Malaysia)</div></div>'+
+    '<div class="banner rv" id="ban"><div class="bi">'+p.banner.icon+'</div><div><b>'+esc(p.banner.t)+'</b><p>'+esc(p.banner.p)+'</p><a href="#" class="lnk" data-toast="Membuka semakan kelayakan (demo) — maklumat CV telah dipra-isi.">'+esc(p.banner.lnk)+'</a><div class="k-ruj">'+esc(p.banner.ruj)+'</div></div></div>'+
+   '</div>'+
+  '</div>'+
+  '<div class="foot-nav rv"><span class="k-sub">Betul? Anda boleh sunting mana-mana medan sebelum meneruskan.</span><button class="k-btn next" data-go="2">Lihat padanan kerja →</button></div>',ctx);
+ var A=ctx.anim;
+ await show(ctx,$(".ai-say"),100);
+ var tp=type(ctx,$("#say1"),p.sumProfile);
+ if(A) await w(ctx,500);
+ await show(ctx,$(".who"),250);
+ var fl=$$(".fld");
+ for(var i=0;i<fl.length;i++){ await show(ctx,fl[i],i===4?120:170);
+  if(i===4){ var sks=$$(".sk"); for(var j=0;j<sks.length;j++) await show(ctx,sks[j],100); } }
+ await show(ctx,$("#mcard"),200);
+ runRing(ctx,$("#mcard .ring"));
+ await w(ctx,1000);
+ await tp;
+ await show(ctx,$("#ban"),300);
+ if(A) $("#ban").classList.add("k-glow");
+ await w(ctx,600);
+ await show(ctx,$(".foot-nav"),300);
+}
+
+/* ---------- Step 3: Jobs ---------- */
+async function build2(ctx){
+ var p=P[per];
+ var cards=p.jobs.map(function(j,i){
+  var col=j.m>=90?"#1e9e5b":j.m>=80?"#1a4fd1":"#5a6a90";
+  return '<article class="job rv'+(i===0?" top":"")+'">'+(i===0?'<span class="tag">Padanan terbaik</span>':'')+
+   '<div class="jh">'+ringHTML(j.m,70,9,col,"padanan")+'<div><b>'+esc(j.t)+'</b><small>'+esc(j.c)+'</small><small>📍 '+esc(j.loc)+'</small></div></div>'+
+   '<div class="sal">'+esc(j.sal)+' <span>/ bulan</span></div>'+
+   '<div class="why"><span>✦ Mengapa sepadan</span><ul>'+j.why.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></div>'+
+   '<div class="jb">'+(j.miss?'<span class="k-chip warn big miss">⚠ Kemahiran kurang: '+esc(j.miss)+'</span>':'<span class="k-chip ok">Tiada jurang utama</span>')+'</div>'+
+  '</article>';
+ }).join("");
+ mount(aiSay("say2")+'<div class="jobs">'+cards+'</div><div class="k-ruj rv" id="jr">'+esc(p.jobRuj)+'</div>'+
+  '<div class="foot-nav rv"><span class="k-sub">Gaji dan majikan adalah data rekaan untuk demo.</span><button class="k-btn next" data-go="3">Tutup jurang kemahiran →</button></div>',ctx);
+ await show(ctx,$(".ai-say"),100);
+ await type(ctx,$("#say2"),p.sumJobs);
+ var js=$$(".job");
+ for(var i=0;i<js.length;i++){ await show(ctx,js[i],120); runRing(ctx,$(".ring",js[i])); await w(ctx,300); }
+ await w(ctx,500);
+ var m=$(".miss"); if(m&&ctx.anim){m.classList.add("k-glow")}
+ await show(ctx,$("#jr"),600);
+ await show(ctx,$(".foot-nav"),300);
+}
+
+/* ---------- Step 4: Gap ---------- */
+function gapSVG(p){
+ var nar=innerWidth<640;
+ var rowH=nar?52:46, top=6, W=nar?340:560, lx=nar?0:178, bw=W-lx-44, H=top+p.gap.length*rowH+20;
+ var by=nar?20:5; /* bar offset inside row */
+ var s='<svg class="gapsvg" id="gsvg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Perbandingan kemahiran">';
+ p.gap.forEach(function(g,i){
+  var y=top+i*rowH;
+  if(g[3]) s+='<rect class="gaprow" x="'+(nar?-4:0)+'" y="'+(y-3)+'" width="'+(W+(nar?8:0))+'" height="'+(rowH-2)+'" rx="8" fill="#fff3dc"/>';
+  s+='<text x="'+(nar?2:10)+'" y="'+(nar?y+12:y+21)+'" font-size="13.5" font-weight="700" fill="'+(g[3]?"#a76a00":"#1d2433")+'">'+(g[3]?"⚠ ":"")+esc(g[0])+'</text>';
+  s+='<rect x="'+lx+'" y="'+(y+by)+'" width="'+bw+'" height="13" rx="6" fill="#eef1f8"/>';
+  s+='<rect class="bar" x="'+lx+'" y="'+(y+by)+'" width="'+(bw*g[1]/100)+'" height="13" rx="6" fill="'+(g[3]?"#f0a020":"#1a4fd1")+'"/>';
+  s+='<rect x="'+lx+'" y="'+(y+by+17)+'" width="'+bw+'" height="8" rx="4" fill="#eef1f8"/>';
+  s+='<rect class="bar" x="'+lx+'" y="'+(y+by+17)+'" width="'+(bw*g[2]/100)+'" height="8" rx="4" fill="#9aa6c4"/>';
+  s+='<text x="'+(W-6)+'" y="'+(y+by+11)+'" font-size="12" text-anchor="end" font-weight="800" fill="'+(g[3]?"#a76a00":"#1a4fd1")+'">'+g[1]+'</text>';
+  s+='<text x="'+(W-6)+'" y="'+(y+by+26)+'" font-size="11" text-anchor="end" fill="#5a6a90">'+g[2]+'</text>';
+ });
+ if(!nar) s+='<line x1="'+lx+'" x2="'+lx+'" y1="0" y2="'+(H-14)+'" stroke="#d5dbe8"/>';
+ [0,50,100].forEach(function(v){s+='<text x="'+(lx+bw*v/100)+'" y="'+(H-2)+'" font-size="10.5" text-anchor="'+(v===0?"start":"middle")+'" fill="#9aa6c4">'+v+'</text>'});
+ return s+'</svg>';
+}
+async function build3(ctx){
+ var p=P[per];
+ var cs=p.courses.map(function(c,i){
+  return '<div class="course rv"><div class="ch"><div class="ci">'+c.i+'</div><div><b>'+esc(c.t)+'</b><small>'+esc(c.w)+'</small></div></div>'+
+   '<div class="meta"><span>🗓️ '+esc(c.when)+'</span><span>⏱️ '+esc(c.dur)+'</span><span>'+esc(c.dist)+'</span><span>🪑 '+esc(c.seats)+'</span></div>'+
+   '<div class="cf"><span class="k-chip fund">✓ Dibiayai PTPK</span><span class="closes">✦ '+esc(c.cl)+'</span>'+(regd[per+i]?'<button class="k-btn dm okd" data-i="'+i+'">✓ Minat didaftar</button>':'<button class="k-btn ghost dm" data-i="'+i+'">Daftar minat</button>')+'</div></div>';
+ }).join("");
+ mount(aiSay("say3")+
+  '<div class="two">'+
+   '<div class="k-card rv" id="gcard"><div class="sec-h">📊 Kemahiran anda vs keperluan jawatan <span class="k-ai">AI dianalisis</span></div>'+
+    '<p class="k-sub" style="margin:-6px 0 8px;font-size:13px">Sasaran: <b style="color:var(--ft)">'+esc(p.gapTarget)+'</b></p>'+
+    '<div class="legend"><span><i style="background:#1a4fd1"></i>Tahap anda (dari CV)</span><span><i style="background:#9aa6c4"></i>Keperluan majikan</span><span><i style="background:#f0a020"></i>Jurang kemahiran</span></div>'+
+    gapSVG(p)+'<div class="k-ruj">MyFutureJobs (keperluan iklan jawatan) · analisis CV oleh AI</div></div>'+
+   '<div class="k-card rv" id="ccard"><div class="sec-h">🎯 Kursus disyorkan berdekatan <span class="k-ai">AI disyorkan</span></div>'+cs+'<div class="k-ruj">'+esc(p.courseRuj)+'</div></div>'+
+  '</div>'+
+  '<div class="foot-nav rv"><span class="k-sub">Tarikh kursus & tempat kosong adalah data rekaan.</span><button class="k-btn next" data-go="4">Bina pelan saya →</button></div>',ctx);
+ await show(ctx,$(".ai-say"),100);
+ var tp=type(ctx,$("#say3"),p.sumGap);
+ await show(ctx,$("#gcard"),250);
+ $("#gsvg").classList.add("go");
+ await w(ctx,1100);
+ $("#gsvg").classList.add("hl");
+ await tp;
+ await w(ctx,400);
+ await show(ctx,$("#ccard"),200);
+ var c=$$(".course");
+ for(var i=0;i<c.length;i++) await show(ctx,c[i],400);
+ if(ctx.anim){ var b=$(".dm"); b.classList.add("k-glow"); await w(ctx,700); dmClick(b); await w(ctx,600); }
+ await show(ctx,$(".foot-nav"),300);
+}
+function dmClick(b){
+ if(b.classList.contains("okd")) return;
+ regd[per+b.dataset.i]=1;
+ b.classList.remove("ghost");b.classList.add("okd");b.textContent="✓ Minat didaftar";
+ toast("✓ Minat didaftar — pusat latihan akan menghubungi anda (demo)");
+}
+
+/* ---------- Step 5: Plan ---------- */
+async function build4(ctx){
+ var p=P[per];
+ var ms=p.plan.map(function(m){return '<div class="ms rv'+(m.goal?" goal":"")+'"><div class="wk">'+esc(m.w)+'</div><b>'+esc(m.t)+'</b><p>'+esc(m.p)+'</p><span class="ag '+m.ag[0]+'">'+esc(m.ag[1])+'</span></div>'}).join("");
+ var st=p.stats.map(function(s){return '<div><b>'+s[0]+'</b>'+esc(s[1])+'</div>'}).join("");
+ mount(aiSay("say4")+
+  '<div class="two w">'+
+   '<div class="k-card"><div class="sec-h">🗺️ Pelan kerjaya peribadi <span class="k-ai">AI dibina</span></div><div class="tl">'+ms+'</div></div>'+
+   '<div style="display:grid;gap:16px">'+
+    '<div class="k-card proj rv" id="proj"><div class="sec-h" style="justify-content:center;margin-bottom:0">📈 Padanan dijangka</div>'+
+     '<p class="k-sub" style="font-size:13px">'+esc(p.proj.job)+' · selepas kursus</p>'+
+     '<div class="nums"><span class="n1">'+p.proj.a+'%</span><span class="arr">➜</span><span class="n2" id="n2">'+p.proj.a+'%</span></div>'+
+     '<div class="pbar2"><i class="b" id="pb" style="width:'+(ctx.anim?p.proj.a:p.proj.b)+'%"></i><i class="a" style="width:'+p.proj.a+'%"></i></div>'+
+     '<div class="sum">'+st+'</div></div>'+
+    '<div class="k-card rv" id="acts"><div class="sec-h" style="margin-bottom:4px">Langkah seterusnya</div>'+
+     '<div class="acts"><button class="k-btn" data-toast="✓ Pelan disimpan ke akaun MyFutureJobs anda (demo)" id="save">💾 Simpan ke MyFutureJobs</button>'+
+     '<button class="k-btn ghost" data-toast="✓ Pelan dihantar ke e-mel anda dalam format PDF (demo)">✉️ Hantar ke e-mel</button>'+
+     '<button class="k-btn pink" data-toast="📞 Temu janji dengan '+esc(p.counsel)+' — slot terawal esok, 10:00 pagi (demo)">💬 Bercakap dengan Kaunselor Kerjaya</button></div>'+
+     '<div class="k-ruj">MyFutureJobs · JTM · PTPK · SIP PERKESO — satu pelan, lima agensi</div></div>'+
+   '</div>'+
+  '</div>',ctx);
+ if(!ctx.anim) $("#n2").textContent=p.proj.b+"%";
+ await show(ctx,$(".ai-say"),100);
+ var tp=type(ctx,$("#say4"),p.sumPlan);
+ var m=$$(".ms");
+ for(var i=0;i<m.length;i++) await show(ctx,m[i],380);
+ await show(ctx,$("#proj"),400);
+ if(ctx.anim){
+  $("#pb").style.width=p.proj.b+"%";
+  var n2=$("#n2"),t0=performance.now(),t=ctx.t;
+  (function f(now){ if(t!==tok) return; var k=Math.min(1,(now-t0)/1500); n2.textContent=Math.round(p.proj.a+(p.proj.b-p.proj.a)*k)+"%"; if(k<1) requestAnimationFrame(f)})(t0);
+  await w(ctx,1500);
+ }
+ await tp;
+ await show(ctx,$("#acts"),300);
+ if(ctx.anim){ var s=$("#save"); s.classList.add("k-glow"); await w(ctx,1200); toast(s.dataset.toast); await w(ctx,600); }
+}
+
+var builders=[build0,build1,build2,build3,build4];
+
+/* ---------- Flow control ---------- */
+async function runStep(n,anim,t){
+ cur=n; setStepper();
+ if(anim) scrollToJourney();
+ await builders[n]({anim:anim,t:t});
+ reached=Math.max(reached,n);
+}
+async function manual(seq){
+ if(busy) return;
+ busy=true; var t=tok;
+ try{ for(var i=0;i<seq.length;i++){ setStepper(); await runStep(seq[i],true,t); } }
+ catch(e){ if(e!==CANCEL) console.error(e); }
+ finally{ if(t===tok){busy=false;setStepper();} }
+}
+async function play(){
+ if(busy) return;
+ tok++; playing=true; renderIdle(); busy=true; setStepper();
+ var t=tok, pb=$("#play"); pb.textContent="● Demo berjalan…";
+ try{
+  window.scrollTo({top:0,behavior:"smooth"});
+  await w({anim:true,t:t},700);
+  for(var n=0;n<5;n++){
+   await runStep(n,true,t);
+   setStepper();
+   if(n>=1 && n<4){ var b=$(".next"); if(b){ b.classList.add("press"); await w({anim:true,t:t},600); } }
+  }
+  await w({anim:true,t:t},1300);
+  toast(per==="kumar"?"✓ Demo selesai — Kumar kini ada pelan lengkap: SIP → kursus PLC → kerja baharu":"✓ Demo selesai — Nurul kini ada pelan: kursus → kerja pertama → laluan TVET");
+ }catch(e){ if(e!==CANCEL) console.error(e); }
+ finally{ if(t===tok){busy=false;playing=false;pb.textContent="▶ Main Demo";setStepper();} }
+}
+function reset(){
+ tok++; regd={}; busy=false; playing=false;
+ $("#play").textContent="▶ Main Demo";
+ $("#toast").classList.remove("show");
+ renderIdle(); window.scrollTo({top:0,behavior:"smooth"});
+}
+function jump(n){
+ if(busy) return;
+ if(n===0 && reached<0){ renderIdle(); return; }
+ var t=tok;
+ cur=n; builders[n]({anim:false,t:t}).catch(function(){});
+ reached=Math.max(reached,n); setStepper();
+}
+
+/* ---------- Events ---------- */
+$("#play").addEventListener("click",function(){ if(!busy) play(); });
+$("#reset").addEventListener("click",reset);
+$$(".jstep").forEach(function(b){ b.addEventListener("click",function(){ jump(+b.dataset.s) }) });
+$$(".pbtn").forEach(function(b){ b.addEventListener("click",function(){
+ if(per===b.dataset.p && reached<0) return;
+ per=b.dataset.p; $$(".pbtn").forEach(function(x){x.classList.toggle("on",x===b)}); reset();
+ if(per==="nurul") toast("Persona ditukar: Nurul, 22, lepasan SPM · Kota Bharu");
+})});
+stage.addEventListener("click",function(e){
+ var nx=e.target.closest(".next"); if(nx){ if(!busy) manual([+nx.dataset.go]); return; }
+ var dm=e.target.closest(".dm"); if(dm){ if(!busy) dmClick(dm); return; }
+ var tt=e.target.closest("[data-toast]"); if(tt){ e.preventDefault(); toast(tt.dataset.toast); }
+});
+renderIdle();
+})();
+</script>
+</body></html>

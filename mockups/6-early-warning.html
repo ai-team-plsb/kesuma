@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="ms"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KESUMA AI – Papan Amaran Awal (Prototaip)</title>
+<link rel="stylesheet" href="assets/kesuma.css">
+<style>
+body{background:#061033}
+.ew{max-width:1440px;margin:0 auto;padding:14px 20px 96px;color:#e6ecff}
+.ew .k-ruj{color:#8fa2d4;border-top-color:#1d3577}
+.ew-intro{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;font-size:14px;color:#b9c6ea;margin-bottom:14px}
+.ew-intro p{flex:1;min-width:260px}
+.ew-intro p b{color:#fff}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.04em;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.pill.int{background:#ffd23f1a;border:1px solid #ffd23f;color:#ffd23f}
+.pill.live{background:#3dd6c61a;border:1px solid #3dd6c6aa;color:#7af0e3}
+.pill.live i{width:8px;height:8px;border-radius:50%;background:#3dd6c6;animation:blink 1.6s infinite}
+.pill.fic{background:#ffffff10;border:1px solid #ffffff30;color:#cfd8f5}
+@keyframes blink{50%{opacity:.25}}
+.pn{background:linear-gradient(180deg,#0e2160,#0a1849);border:1px solid #1d3577;border-radius:14px;box-shadow:0 10px 30px #00000040}
+.ph{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px 10px}
+.ph h3{font-size:15px;font-weight:800;color:#fff;letter-spacing:.01em}
+.ph .sp{flex:1}
+.muted{color:#8fa2d4;font-size:12px}
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:14px}
+.kpi{padding:12px 16px;display:flex;align-items:flex-end;gap:10px;position:relative;overflow:hidden}
+.kpi .l{font-size:11px;font-weight:800;color:#9fb0d8;letter-spacing:.06em;text-transform:uppercase}
+.kpi .v{font-size:30px;font-weight:800;color:#fff;line-height:1.1;margin-top:4px;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:12px;font-weight:700;margin-top:2px}
+.kpi .d.up{color:#ff8a8a}.kpi .d.nt{color:#9fb0d8}
+.kpi svg{margin-left:auto;flex:none}
+.kpi.bump{animation:kbump 1.4s ease}
+@keyframes kbump{0%{box-shadow:0 0 0 0 #ff3b5c00}30%{box-shadow:0 0 0 3px #ff3b5caa}100%{box-shadow:0 0 0 0 #ff3b5c00}}
+/* Main grid */
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:14px;margin-bottom:14px}
+.side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.dchip{background:#14296b;color:#cfe0ff;border:1px solid #27428c;padding:6px 12px;border-radius:999px;font-weight:700;font-size:12px;transition:background .2s}
+.dchip:hover{background:#1c3580}
+.dchip.on{background:var(--pink);border-color:var(--pink);color:#fff}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.tsl{display:flex;align-items:center;gap:8px;font-size:12px;color:#9fb0d8;font-weight:700}
+.tsl input{width:110px;accent-color:#e91e63}
+.tsl output{color:#fff;min-width:52px}
+.mapp{display:flex;flex-direction:column}
+.mapbox{position:relative;flex:1;min-height:380px;margin:0 12px;border-radius:10px;overflow:hidden;background:#071440;border:1px solid #17306e}
+#map{display:block;position:absolute;inset:0;width:100%;height:100%}
+#map .land{fill:#1b3a8a;stroke:#4a74db;stroke-width:1.2;vector-effect:non-scaling-stroke}
+#map .ctx{fill:#0f2160;stroke:#1a3170;stroke-width:1;vector-effect:non-scaling-stroke}
+#map .rl{fill:#8fa8e8;font-weight:800;letter-spacing:.14em;opacity:.55;pointer-events:none}
+#map .sl{fill:#4e68ad;font-style:italic;pointer-events:none}
+#map .hs{cursor:pointer}
+#map .hs .ring{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out infinite;fill:none;stroke-width:2;vector-effect:non-scaling-stroke}
+#map .hs.krit .ring{animation-duration:1.15s;stroke-width:3}
+#map .hs .core{fill-opacity:.55;stroke-width:1.5;vector-effect:non-scaling-stroke;transition:fill .5s,stroke .5s}
+#map .hs:hover .core{fill-opacity:.85}
+#map .hs .lbl{fill:#fff;font-weight:700;paint-order:stroke;stroke:#071440;stroke-width:3px;pointer-events:none}
+#map .hs.off{display:none}
+#map .cl{opacity:0;transition:opacity .6s;pointer-events:none}
+#map .cl.on{opacity:1}
+#map .cl line{stroke:#ff3b5c;stroke-width:1.5;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}
+#map .cl circle{fill:#071440;stroke:#ffd23f;stroke-width:2;vector-effect:non-scaling-stroke}
+#map .cl text{fill:#ffd23f;font-weight:800;text-anchor:middle;dominant-baseline:central}
+#map .cl text.cap{fill:#fff;font-weight:700;text-anchor:start;paint-order:stroke;stroke:#071440;stroke-width:3px}
+#sweep{animation:sweep 7s linear infinite;pointer-events:none}
+@keyframes sweep{from{transform:translateX(-160px)}to{transform:translateX(1100px)}}
+@keyframes pulse{0%{transform:scale(1);opacity:.85}100%{transform:scale(2.7);opacity:0}}
+.mapov{position:absolute;left:12px;top:12px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;pointer-events:none}
+.scan{background:#071440e6;border:1px solid #7b2cbf;color:#e9d8ff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;display:none;align-items:center;gap:8px}
+.scan.on{display:inline-flex;animation:kf .4s ease both}
+.scan.red{border-color:#ff3b5c;color:#ffd0d8}
+.zbtn{position:absolute;right:12px;top:12px;background:#071440e6;border:1px solid #3d63c9;color:#cfe0ff;font-size:12px;font-weight:700;border-radius:999px;padding:6px 12px;display:none}
+.zbtn.on{display:block}
+.tip{position:absolute;pointer-events:none;background:#fff;color:#1d2433;border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 8px 20px #0007;display:none;max-width:220px;z-index:5}
+.tip b{display:block;color:#12306b}
+.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding:10px 16px 12px;font-size:12px;color:#9fb0d8}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+/* severity */
+.sev{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:999px}
+.sev.krit{background:#ff3b5c;color:#fff}
+.sev.ting{background:#ff8a3d26;color:#ffb07a;border:1px solid #ff8a3d88}
+.sev.sed{background:#ffd23f1f;color:#ffe27a;border:1px solid #ffd23f77}
+.sev.ren{background:#3dd6c61c;color:#7af0e3;border:1px solid #3dd6c677}
+/* feed */
+.feed{padding:0 12px 12px;display:flex;flex-direction:column;gap:9px;max-height:300px;overflow-y:auto}
+.fd{background:#0b1a4d;border:1px solid #1f3a80;border-left:4px solid #3dd6c6;border-radius:10px;padding:10px 12px;cursor:pointer;transition:background .2s,transform .2s}
+.fd:hover{background:#10235f}
+.fd.krit{border-left-color:#ff3b5c;background:linear-gradient(90deg,#3a0f2a,#0b1a4d 70%)}
+.fd.ting{border-left-color:#ff8a3d}.fd.sed{border-left-color:#ffd23f}
+.fd-top{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#9fb0d8}
+.fd-top .t{margin-left:auto}
+.fd-tx{font-size:13.5px;color:#fff;margin-top:6px;font-weight:600;line-height:1.35}
+.fd .k-ruj{font-size:11.5px;margin-top:6px}
+.fd .st{display:inline-block;margin-top:6px;font-size:11px;font-weight:800;color:#7af0e3}
+.fd.new{animation:slideIn .7s cubic-bezier(.2,.9,.3,1.2) both, kg2 1.3s ease .7s 2}
+@keyframes slideIn{from{opacity:0;transform:translateX(60px) scale(.96);max-height:0}to{opacity:1;transform:none;max-height:240px}}
+@keyframes kg2{50%{box-shadow:0 0 0 3px #ff3b5c88}}
+/* sentiment */
+.sent{padding:0 16px 14px}
+.srow{margin-top:9px}
+.srow .n{display:flex;justify-content:space-between;font-size:12.5px;color:#e6ecff;font-weight:700;margin-bottom:4px}
+.srow .n small{color:#8fa2d4;font-weight:600}
+.sbar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:#14296b}
+.sbar i{display:block;height:100%;transition:width 1s}
+.skey{display:flex;gap:12px;font-size:11px;color:#9fb0d8;margin-top:10px}
+.skey span{display:inline-flex;align-items:center;gap:5px}.skey i{width:9px;height:9px;border-radius:2px;display:inline-block}
+/* table */
+.tw{overflow-x:auto;padding:0 6px 6px}
+table.pt{width:100%;border-collapse:collapse;min-width:1060px;font-size:13px}
+.pt th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8fa2d4;font-weight:800;padding:8px 10px;border-bottom:1px solid #1d3577}
+.pt td{padding:10px;border-bottom:1px solid #16306f;vertical-align:middle;color:#e6ecff}
+.pt tbody tr{cursor:pointer;transition:background .3s}
+.pt tbody tr:hover{background:#12286a}
+.pt tr.hl{background:#3a0f2a;box-shadow:inset 4px 0 0 #ff3b5c}
+.pt tr.hl:hover{background:#4a1335}
+.pt .rk{font-size:18px;font-weight:800;color:#fff;width:40px;text-align:center}
+.pt td b{color:#fff}
+.pt td small{display:block;color:#8fa2d4;font-size:11.5px}
+.sc{display:flex;align-items:center;gap:8px}
+.scb{width:90px;height:8px;border-radius:4px;background:#14296b;overflow:hidden}
+.scb i{display:block;height:100%;border-radius:4px;transition:width .9s,background .9s}
+.sc b{font-variant-numeric:tabular-nums;min-width:22px}
+.fc{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:#1a3274;color:#cfe0ff;margin:2px 3px 2px 0;white-space:nowrap}
+.fc.r{background:#ff3b5c2a;color:#ffb3c0}
+.ag{font-weight:800;font-size:12px;color:#9fc2ff}
+.stc{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.stc.baru{background:#ffd23f22;color:#ffe27a}.stc.sias{background:#ff8a3d22;color:#ffb07a}.stc.jad{background:#6ea8ff22;color:#a9cbff}.stc.pan{background:#ffffff14;color:#b9c6ea}.stc.tug{background:#1e9e5b;color:#fff}
+.tb{border:1px solid #3d63c9;background:#14296b;color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:6px 12px;white-space:nowrap}
+.tb:hover{background:var(--blue)}
+.tb[disabled]{background:#1e9e5b33;border-color:#1e9e5b;color:#7be0a6;cursor:default}
+.tfoot{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;padding:8px 16px 14px;font-size:12px;color:#8fa2d4}
+.gov{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:#ffd23f}
+/* drawer */
+.dwb{position:fixed;inset:0;background:#02082199;opacity:0;pointer-events:none;transition:opacity .35s;z-index:150}
+.dwb.on{opacity:1;pointer-events:auto}
+.dw{position:fixed;top:0;right:0;bottom:0;width:min(660px,100vw);background:#0a1849;border-left:1px solid #2a4590;box-shadow:-20px 0 60px #0009;transform:translateX(105%);transition:transform .5s cubic-bezier(.2,.8,.2,1);z-index:160;overflow-y:auto;color:#e6ecff;padding:0 0 30px}
+.dw.on{transform:none}
+.dwh{position:sticky;top:0;z-index:3;background:linear-gradient(180deg,#3a0f2a,#1a1450);padding:16px 22px 14px;border-bottom:1px solid #2a4590}
+.dwh.nk{background:linear-gradient(180deg,#14296b,#0e2160)}
+.dwh .x{position:absolute;right:14px;top:12px;background:#ffffff14;border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:16px}
+.dwh h2{font-size:19px;line-height:1.3;color:#fff;margin:8px 34px 6px 0}
+.dwh .meta{font-size:12px;color:#b9c6ea;display:flex;gap:6px 14px;flex-wrap:wrap}
+.sec{margin:16px 22px 0;background:#0e2160;border:1px solid #1d3577;border-radius:12px;padding:14px 16px}
+.pend{display:none!important}
+.sec.show{animation:kf .5s ease both}
+.sec h4{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#cfe0ff;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.sec h4 .k-ai{margin-left:auto}
+.srcs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.src{background:#0a1849;border:1px solid #1d3577;border-radius:10px;padding:10px;text-align:center}
+.src b{display:block;font-size:22px;color:#fff}
+.src span{font-size:11px;color:#9fb0d8;font-weight:700}
+.thinking{margin:14px 22px 0;display:flex;align-items:center;gap:10px;font-size:12.5px;color:#b9a3e8}
+.thinking.off{display:none}
+#net{width:100%;height:auto;display:block}
+#net .e{fill:none;stroke-width:2.5}
+#net .e.anim{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+#net .nd{opacity:1}
+#net .nd.anim{opacity:0;animation:kf .4s ease forwards}
+.nlg{display:flex;gap:12px;flex-wrap:wrap;font-size:11.5px;color:#9fb0d8;margin-top:6px}
+.nlg i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+#tl{width:100%;height:auto;display:block}
+#tl rect.b{transform-box:fill-box;transform-origin:bottom}
+#tl rect.b.anim{transform:scaleY(0);animation:grow .5s ease forwards}
+@keyframes grow{to{transform:scaleY(1)}}
+.ilo{list-style:none;display:grid;gap:7px}
+.ilo li{display:flex;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:#0a1849;border:1px solid #1d3577;font-size:13px;transition:background .4s,border-color .4s}
+.ilo li .bx{flex:none;width:22px;height:22px;border-radius:6px;border:2px solid #3d5596;display:grid;place-items:center;font-size:13px;font-weight:900;color:#fff;transition:all .3s}
+.ilo li .tx b{display:block;color:#fff;font-size:13px}
+.ilo li .tx small{color:#9fb0d8;font-size:12px}
+.ilo li.yes{background:#3a0f2a;border-color:#ff3b5c88}
+.ilo li.yes .bx{background:#ff3b5c;border-color:#ff3b5c}
+.ilo li.no{opacity:.6}
+.ilo li.no .bx{color:#6f80b0}
+.ilo li.wait .bx{border-style:dashed}
+.ilosum{margin-top:10px;font-size:12.5px;color:#ffd0d8;font-weight:700}
+.xp{display:grid;grid-template-columns:1fr 120px;gap:16px;align-items:center}
+.fac{display:grid;gap:7px}
+.fac div{display:grid;grid-template-columns:1fr 120px 36px;gap:8px;align-items:center;font-size:12.5px}
+.fac .bar{height:8px;border-radius:4px;background:#14296b;overflow:hidden}
+.fac .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7b2cbf,#e91e63);transition:width .9s ease}
+.fac b{text-align:right;color:#fff;font-variant-numeric:tabular-nums}
+.conf{text-align:center}
+.conf svg{width:110px;height:110px}
+.conf small{display:block;font-size:11px;color:#9fb0d8;font-weight:700}
+.lim{margin-top:10px;font-size:12px;color:#9fb0d8;background:#0a1849;border-radius:8px;padding:8px 10px;border:1px dashed #2a4590}
+.rec{background:linear-gradient(135deg,#123a2e,#0e2160);border-color:#1e9e5b88}
+.rec .big{font-size:17px;font-weight:800;color:#fff}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.team div{background:#0a1849;border:1px solid #1d3577;border-radius:8px;padding:8px 10px;font-size:12.5px}
+.team div b{display:block;color:#fff}
+.team div small{color:#9fb0d8}
+.decide{margin:16px 22px 0;padding:14px 16px;border-radius:12px;background:#0e2160;border:2px solid #ffd23f66}
+.decide .gov{margin-bottom:10px}
+.obs{display:flex;gap:8px;flex-wrap:wrap}
+.ob{border:0;border-radius:999px;padding:11px 18px;font-weight:800;font-size:14px;color:#fff}
+.ob.ok{background:#1e9e5b}.ob.ed{background:#1c3580;border:1px solid #3d63c9}.ob.rj{background:transparent;border:1px solid #ff6b81;color:#ffb3c0}
+.ob:hover{filter:brightness(1.12)}
+.ob.glow{animation:obg 1s ease 2}
+@keyframes obg{50%{box-shadow:0 0 0 6px #1e9e5b66}}
+.subp{display:none;margin-top:12px;background:#0a1849;border:1px solid #1d3577;border-radius:10px;padding:12px;font-size:13px}
+.subp.on{display:block;animation:kf .3s ease both}
+.subp label{display:block;font-size:12px;color:#9fb0d8;font-weight:700;margin:6px 0 4px}
+.subp select,.subp textarea{width:100%;background:#071440;color:#fff;border:1px solid #2a4590;border-radius:8px;padding:8px;font:inherit;font-size:13px}
+.subp .chips{margin:6px 0}
+.subp .go{margin-top:10px}
+.audit{font-size:11.5px;color:#8fa2d4;margin-top:10px}
+/* toast + cursor */
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-220%);visibility:hidden;background:#fff;color:#12306b;border-radius:12px;padding:12px 18px;box-shadow:0 14px 40px #0008;font-size:14px;font-weight:700;z-index:300;transition:transform .45s cubic-bezier(.2,.9,.3,1.2);display:flex;gap:10px;align-items:center;border-left:6px solid #1e9e5b;max-width:calc(100vw - 24px)}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.toast.rj{border-left-color:#d93636}
+.toast .ic{width:26px;height:26px;border-radius:50%;background:#1e9e5b;color:#fff;display:grid;place-items:center;flex:none}
+.toast.rj .ic{background:#d93636}
+.toast small{display:block;font-weight:600;color:#5a6a90;font-size:12px}
+#cur{position:fixed;left:-60px;top:-60px;width:26px;height:26px;z-index:400;pointer-events:none;transition:left .8s cubic-bezier(.4,0,.2,1),top .8s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 3px 4px #0008)}
+#cur.click:after{content:"";position:absolute;left:-12px;top:-12px;width:24px;height:24px;border-radius:50%;border:3px solid #ffd23f;animation:rip .5s ease-out forwards}
+@keyframes rip{from{transform:scale(.3);opacity:1}to{transform:scale(1.8);opacity:0}}
+.k-foot{color:#7d8fc0}
+.k-demo .k-btn.busy{opacity:.7;cursor:progress}
+.k-demo .k-btn.ghost{background:#0e2160;color:#cfe0ff;border-color:#3d63c9}
+@media(max-width:1180px){.grid{grid-template-columns:1fr}.feed{max-height:none}.mapbox{min-height:0;flex:none;aspect-ratio:1040/420}}
+@media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.srcs{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+ .ew{padding:12px 10px 96px}
+ .kpi{flex-direction:column;align-items:flex-start;padding:10px 12px}.kpi svg{margin-left:0;width:100%}
+ .kpi .v{font-size:24px}
+ .ph{padding:10px 12px 8px}.mapbox{margin:0 8px}
+ .xp{grid-template-columns:1fr}.fac div{grid-template-columns:1fr 70px 34px}
+ .team{grid-template-columns:1fr}
+ .sec,.decide{margin-left:12px;margin-right:12px}.dwh{padding:14px}
+ .tsl input{width:90px}
+ .toast{left:12px;right:12px;transform:translateY(-220%)}.toast.on{transform:none}
+ #map .rl,#map .sl{display:none}
+}
+</style></head><body>
+<div class="k-bar"><a href="index.html">‹ Semua demo</a><span class="k-proto">PROTOTAIP – BUKAN SISTEM RASMI</span></div>
+<div class="k-hd"><div class="k-crest"></div><div><small>KEMENTERIAN SUMBER MANUSIA</small><b>KESUMA AI</b></div><div class="k-title"><small>Demo 06</small><b>Papan Amaran Awal</b></div></div>
+
+<main class="ew">
+ <div class="ew-intro">
+  <span class="pill int">🔒 DALAMAN – PEGAWAI SAHAJA</span>
+  <p><b>AI memantau aduan SISPAA, laporan JKKP, tuntutan PERKESO dan sentimen awam</b> untuk mengesan kelompok risiko dan petunjuk buruh paksa lebih awal — <b>AI menanda &amp; menyusun keutamaan; pegawai membuat keputusan.</b></p>
+  <span class="pill live"><i></i>LANGSUNG · <span id="clock">10:42</span></span>
+  <span class="pill fic">Data rekaan untuk demonstrasi</span>
+ </div>
+
+ <section class="kpis" id="kpis"></section>
+
+ <section class="grid">
+  <div class="pn mapp">
+   <div class="ph">
+    <h3>Peta Titik Panas Nasional</h3><span class="k-ai">AI</span>
+    <span class="sp"></span>
+    <div class="chips" id="filters">
+     <button class="dchip on" data-f="all">Semua</button>
+     <button class="dchip" data-f="gaji">Gaji</button>
+     <button class="dchip" data-f="kes">Keselamatan</button>
+     <button class="dchip" data-f="paksa">Buruh paksa</button>
+     <button class="dchip" data-f="gig">Pekerja gig</button>
+    </div>
+    <label class="tsl">Tempoh <input type="range" id="trange" min="0" max="2" step="1" value="1" aria-label="Tempoh masa"><output id="tout">14 hari</output></label>
+   </div>
+   <div class="mapbox" id="mapbox">
+    <svg id="map" viewBox="0 0 1040 420" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Peta Malaysia dengan titik panas aduan"></svg>
+    <div class="mapov"><div class="scan" id="scan"><span class="k-typing"><i></i><i></i><i></i></span><span id="scantx">AI mengimbas 4 sumber data…</span></div></div>
+    <button class="zbtn" id="zout">⤢ Paparan penuh</button>
+    <div class="tip" id="tip"></div>
+   </div>
+   <div class="legend">
+    <span><i style="background:#ff3b5c"></i>Kritikal</span><span><i style="background:#ff8a3d"></i>Tinggi</span><span><i style="background:#ffd23f"></i>Sederhana</span><span><i style="background:#3dd6c6"></i>Rendah</span>
+    <span style="margin-left:auto" id="hscount">17 titik panas</span><span>Saiz bulatan = jumlah isyarat</span>
+   </div>
+  </div>
+
+  <div class="side">
+   <div class="pn">
+    <div class="ph"><h3>Amaran AI</h3><span class="k-ai">AI</span><span class="sp"></span><span class="muted" id="feedn">4 amaran baharu hari ini</span></div>
+    <div class="feed" id="feed"></div>
+   </div>
+   <div class="pn">
+    <div class="ph"><h3>Sentimen Awam</h3><span class="k-ai">AI</span><span class="sp"></span><span class="muted">7 hari · ilustrasi</span></div>
+    <div class="sent" id="sent"></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="pn" id="ptable">
+  <div class="ph"><h3>Senarai Keutamaan Pemeriksaan</h3><span class="k-ai">Disusun oleh AI</span><span class="sp"></span><span class="gov">⚖ Keputusan akhir oleh pegawai</span></div>
+  <div class="tw"><table class="pt"><thead><tr><th>#</th><th>Majikan (dianonimkan)</th><th>Negeri</th><th>Sektor</th><th>Skor risiko</th><th>Faktor utama</th><th>Agensi</th><th>Status</th><th>Tindakan</th></tr></thead><tbody id="tbody"></tbody></table></div>
+  <div class="tfoot"><span>Skor 0–100 dikira daripada kekerapan aduan, keterukan, pautan entiti dan rekod pemeriksaan lepas. Senarai ini <b>cadangan</b> — tiada tindakan penguatkuasaan automatik.</span><span>Dikemas kini setiap 15 minit · Data rekaan untuk demonstrasi</span></div>
+ </section>
+</main>
+
+<div class="k-foot">Mock-up cadangan · Data rekaan · Bukan laman rasmi Kementerian Sumber Manusia</div>
+
+<div class="dwb" id="dwb"></div>
+<aside class="dw" id="dw" aria-label="Butiran amaran"></aside>
+<div class="toast" id="toast"></div>
+<div id="cur"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M3 2l7 19 2.6-7.4L20 11z" fill="#fff" stroke="#071440" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+
+<div class="k-demo"><button class="k-btn ghost" id="reset">↺ Set semula</button><button class="k-btn pink" id="play">▶ Main Demo</button></div>
+
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const NS='http://www.w3.org/2000/svg';
+const COL={krit:'#ff3b5c',ting:'#ff8a3d',sed:'#ffd23f',ren:'#3dd6c6'};
+const SEVTX={krit:'KRITIKAL',ting:'TINGGI',sed:'SEDERHANA',ren:'RENDAH'};
+const CATTX={gaji:'Gaji',kes:'Keselamatan',paksa:'Buruh paksa',gig:'Pekerja gig'};
+const FULL=[0,0,1040,420], JOHOR=[80,262,330,133];
+const P=(lon,lat,b)=>[((b?lon-3:lon)-99.6)*60,(7.6-lat)*60];
+const pts=(a,b)=>a.map(p=>P(p[0],p[1],b).map(v=>v.toFixed(1)).join(',')).join(' ');
+
+/* ---------- geography (simplified, stylised; Borneo shifted west for compactness) ---------- */
+const PEN=[[100.13,6.70],[100.37,6.55],[100.6,6.45],[101.0,6.2],[101.3,5.8],[101.6,5.85],[101.85,5.75],[102.1,6.2],[102.25,6.13],[102.6,5.85],[103.1,5.4],[103.45,4.8],[103.42,4.2],[103.38,3.8],[103.45,3.3],[103.5,2.8],[103.85,2.4],[104.1,1.95],[104.25,1.45],[103.95,1.40],[103.6,1.33],[103.45,1.28],[103.0,1.65],[102.6,1.95],[102.2,2.2],[101.85,2.55],[101.4,2.9],[101.1,3.4],[100.7,3.9],[100.6,4.3],[100.4,4.8],[100.35,5.3],[100.35,5.9],[100.15,6.3]];
+const SWK=[[109.65,2.05],[110.0,1.75],[110.35,1.7],[110.9,1.65],[111.15,2.0],[111.3,2.5],[111.75,2.85],[112.6,3.0],[113.05,3.2],[113.5,3.7],[113.95,4.35],[114.1,4.6],[114.6,4.95],[115.0,5.0],[115.3,4.95],[115.5,4.4],[115.65,4.15],[115.4,3.0],[114.6,1.5],[113.6,1.25],[112.5,1.5],[111.8,1.0],[111.0,1.0],[110.5,0.9],[109.9,1.5]];
+const SBH=[[115.3,4.95],[115.55,5.4],[115.9,5.75],[116.07,6.0],[116.4,6.4],[116.75,7.0],[116.9,6.85],[117.0,6.6],[117.3,6.9],[117.7,6.4],[117.9,6.0],[118.1,5.85],[118.5,5.6],[119.25,5.3],[119.25,5.0],[118.4,4.95],[118.6,4.5],[117.9,4.25],[117.6,4.18],[116.0,4.2],[115.65,4.15],[115.5,4.4]];
+const THA=[[99.6,9.6],[100.9,9.6],[101.0,6.9],[101.6,6.85],[102.1,6.2],[101.85,5.75],[101.6,5.85],[101.3,5.8],[101.0,6.2],[100.6,6.45],[100.37,6.55],[100.13,6.70],[99.9,6.95],[99.6,7.0]];
+const SUM=[[99.6,3.0],[100.4,2.2],[101.45,1.7],[102.3,1.15],[103.0,0.9],[103.6,0.6],[104.2,-1.5],[99.6,-1.5]];
+const KAL=[[109.0,-1.5],[109.0,1.5],[109.65,2.05],[109.9,1.5],[110.5,0.9],[111.0,1.0],[111.8,1.0],[112.5,1.5],[113.6,1.25],[114.6,1.5],[115.4,3.0],[115.65,4.15],[116.0,4.2],[117.6,4.18],[117.7,3.6],[117.6,2.8],[118.0,2.0],[118.6,1.0],[118.8,-1.5]];
+const BRN=[[114.1,4.62],[114.6,4.95],[114.95,5.0],[115.05,4.75],[114.85,4.3],[114.4,4.25]];
+const REG=[['KEDAH',100.72,6.0],['PERAK',101.05,5.1],['KELANTAN',102.0,5.35],['TERENGGANU',102.85,4.85],['PAHANG',102.55,3.65],['SELANGOR',101.3,3.55],['JOHOR',103.25,2.15],['SARAWAK',112.4,2.2,1],['SABAH',116.9,5.25,1]];
+
+/* ---------- data (all fictional) ---------- */
+const HS0=[
+ {id:'jhr',name:'Johor Bahru – Pasir Gudang',state:'Johor',lon:103.85,lat:1.52,cat:'gaji',count:8,risk:'sed',row:'r6'},
+ {id:'bph',name:'Batu Pahat',state:'Johor',lon:102.95,lat:1.84,cat:'kes',count:6,risk:'ren'},
+ {id:'mlk',name:'Melaka Tengah',state:'Melaka',lon:102.3,lat:2.3,cat:'gig',count:5,risk:'ren'},
+ {id:'srb',name:'Seremban',state:'Negeri Sembilan',lon:101.94,lat:2.72,cat:'gaji',count:7,risk:'sed'},
+ {id:'sha',name:'Shah Alam – Klang',state:'Selangor',lon:101.5,lat:3.05,cat:'kes',count:16,risk:'ting',row:'r2'},
+ {id:'kul',name:'Kuala Lumpur',state:'W.P. Kuala Lumpur',lon:101.76,lat:3.22,cat:'gig',count:19,risk:'sed',row:'r5'},
+ {id:'ktn',name:'Kuantan – Gebeng',state:'Pahang',lon:103.2,lat:3.8,cat:'kes',count:6,risk:'sed',row:'r7'},
+ {id:'kmn',name:'Kemaman',state:'Terengganu',lon:103.25,lat:4.35,cat:'kes',count:4,risk:'ren'},
+ {id:'iph',name:'Ipoh',state:'Perak',lon:101.08,lat:4.6,cat:'gaji',count:7,risk:'ren',row:'r8'},
+ {id:'pra',name:'Prai – Seberang Perai',state:'Pulau Pinang',lon:100.48,lat:5.38,cat:'kes',count:11,risk:'ting',row:'r3'},
+ {id:'kdh',name:'Sungai Petani',state:'Kedah',lon:100.55,lat:5.7,cat:'gaji',count:5,risk:'ren'},
+ {id:'kbr',name:'Kota Bharu',state:'Kelantan',lon:102.2,lat:6.0,cat:'gaji',count:3,risk:'ren'},
+ {id:'kch',name:'Kuching',state:'Sarawak',lon:110.35,lat:1.5,b:1,cat:'gaji',count:5,risk:'ren'},
+ {id:'btu',name:'Bintulu',state:'Sarawak',lon:113.2,lat:3.05,b:1,cat:'paksa',count:9,risk:'ting',row:'r4'},
+ {id:'sdk',name:'Sandakan',state:'Sabah',lon:117.95,lat:5.7,b:1,cat:'paksa',count:14,risk:'ting',row:'r1'},
+ {id:'twu',name:'Tawau',state:'Sabah',lon:117.85,lat:4.42,b:1,cat:'paksa',count:8,risk:'sed'},
+ {id:'kk',name:'Kota Kinabalu',state:'Sabah',lon:116.15,lat:5.92,b:1,cat:'gig',count:4,risk:'ren'}
+];
+const ROWS0=[
+ {id:'r1',hs:'sdk',n:'Majikan E – Syarikat Contoh Ladang Timur Sdn Bhd',sub:'2 ladang · 410 pekerja',st:'Sabah',sec:'Perladangan',sc:84,f:[['Buruh paksa',1],['Dokumen ditahan',1]],ag:'JTK',s:'sias'},
+ {id:'r2',hs:'sha',n:'Kontraktor Buruh F – Contoh Tenaga Bina Enterprise',sub:'5 tapak bina',st:'Selangor',sec:'Pembinaan',sc:79,f:[['2 kemalangan',1],['Keselamatan',0]],ag:'JKKP',s:'jad'},
+ {id:'r3',hs:'pra',n:'Majikan G – Contoh Kilang Logam Prai Sdn Bhd',sub:'1 kilang · 260 pekerja',st:'Pulau Pinang',sec:'Pembuatan',sc:74,f:[['Nyaris kemalangan',1],['Lebih masa',0]],ag:'JKKP',s:'baru'},
+ {id:'r4',hs:'btu',n:'Majikan H – Contoh Ladang Bintulu Sdn Bhd',sub:'3 estet',st:'Sarawak',sec:'Perladangan',sc:71,f:[['Buruh paksa',1],['Penginapan',0]],ag:'JTK',s:'baru'},
+ {id:'r5',hs:'kul',n:'Platform I – Contoh Penghantaran Kilat (gig)',sub:'~3,200 penghantar',st:'W.P. Kuala Lumpur',sec:'Gig / Penghantaran',sc:66,f:[['Pekerja gig',0],['Potongan bayaran',0]],ag:'JTK',s:'pan'},
+ {id:'r6',hs:'jhr',n:'Majikan A – Syarikat Contoh Logistik Selatan Sdn Bhd',sub:'Kelompok JHR-01 · 3 entiti berkaitan',st:'Johor',sec:'Logistik & pembuatan',sc:58,f:[['Gaji tertunggak',1]],ag:'JTK',s:'baru'},
+ {id:'r7',hs:'ktn',n:'Majikan J – Contoh Kuari Kuantan Sdn Bhd',sub:'1 kuari',st:'Pahang',sec:'Kuari',sc:55,f:[['Keselamatan',0]],ag:'JKKP',s:'pan'},
+ {id:'r8',hs:'iph',n:'Majikan K – Contoh Tekstil Ipoh Sdn Bhd',sub:'1 kilang · 140 pekerja',st:'Perak',sec:'Pembuatan',sc:49,f:[['Gaji lewat',0]],ag:'JTK',s:'pan'}
+];
+const STX={baru:'Baharu',sias:'Dalam siasatan',jad:'Dijadual',pan:'Pemantauan',tug:'Ditugaskan'};
+const FEED0=[
+ {hs:'sdk',sev:'ting',loc:'Sandakan, Sabah',t:'2 jam lalu',tx:'Kelompok 7 aduan penahanan pasport di 2 ladang kelapa sawit',ruj:'14 aduan SISPAA, 1 tuntutan PERKESO, 12 sebutan media sosial'},
+ {hs:'pra',sev:'sed',loc:'Prai, Pulau Pinang',t:'4 jam lalu',tx:'3 laporan nyaris kemalangan dalam 5 hari di kilang logam yang sama',ruj:'3 laporan JKKP, 8 aduan SISPAA'},
+ {hs:'kul',sev:'sed',loc:'Kuala Lumpur',t:'6 jam lalu',tx:'Sentimen negatif meningkat 38%: potongan bayaran penghantar gig',ruj:'1,240 hantaran awam, 11 aduan SISPAA'},
+ {hs:'iph',sev:'ren',loc:'Ipoh, Perak',t:'9 jam lalu',tx:'Aduan gaji lewat berulang terhadap majikan yang sama (3 bulan)',ruj:'7 aduan SISPAA'}
+];
+const KPI0=[
+ {l:'Aduan minggu ini',v:1284,d:'▲ 12% berbanding minggu lalu',dc:'up',c:'#6ea8ff',s:[140,152,149,160,171,165,180,176,188,184]},
+ {l:'Amaran aktif',v:37,d:'9 kritikal / tinggi',dc:'nt',c:'#ff8a3d',s:[28,30,29,31,33,32,34,35,36,37]},
+ {l:'Kelompok baharu dikesan',v:5,d:'3 Semenanjung · 2 Borneo',dc:'nt',c:'#3dd6c6',s:[2,1,3,2,2,3,4,3,4,5]},
+ {l:'Kes petunjuk buruh paksa',v:11,d:'▲ 3 dalam 30 hari',dc:'up',c:'#ff3b5c',s:[6,6,7,7,8,8,9,10,10,11]}
+];
+const EXTRA={
+ sdk:{title:'Kelompok 7 aduan penahanan pasport di 2 ladang kelapa sawit, Sandakan',src:[[14,'Aduan SISPAA'],[0,'Laporan JKKP'],[1,'Tuntutan PERKESO'],[12,'Media sosial']],fac:[['Sebutan "pasport" / "permit ditahan" (7)',.34],['Lonjakan aduan dalam 14 hari',.26],['Pekerja asing ≥ 90%',.14]],ilo:[1,0,1,0,0,0],conf:81,act:'Pemeriksaan JTK Sabah dalam 7 hari',team:'En. Jaimin (JTK Sandakan)',ops:'OPS-SBH-2026-044'},
+ sha:{title:'2 kemalangan tapak bina dalam 10 hari oleh kontraktor buruh yang sama',src:[[9,'Aduan SISPAA'],[2,'Laporan JKKP'],[3,'Tuntutan PERKESO'],[5,'Media sosial']],fac:[['Kemalangan berulang (2 laporan JKKP)',.38],['Tuntutan PERKESO kecederaan',.22],['Kontraktor sama di 5 tapak',.15]],ilo:null,conf:84,act:'Pemeriksaan keselamatan JKKP dalam 72 jam',team:'Ir. Hafiz (JKKP Selangor)',ops:'OPS-SEL-2026-112'},
+ pra:{title:'3 laporan nyaris kemalangan dalam 5 hari di kilang logam yang sama',src:[[8,'Aduan SISPAA'],[3,'Laporan JKKP'],[0,'Tuntutan PERKESO'],[2,'Media sosial']],fac:[['Laporan nyaris kemalangan berulang',.36],['Aduan lebih masa > 104 jam/bulan',.21],['Tiada audit KKP 18 bulan',.12]],ilo:null,conf:78,act:'Audit KKP JKKP Pulau Pinang dalam 7 hari',team:'Pn. Kavitha (JKKP P. Pinang)',ops:'OPS-PNG-2026-067'},
+ btu:{title:'Aduan keadaan penginapan dan permit ditahan di 3 estet, Bintulu',src:[[9,'Aduan SISPAA'],[0,'Laporan JKKP'],[0,'Tuntutan PERKESO'],[6,'Media sosial']],fac:[['Sebutan "permit ditahan" (4)',.29],['Aduan penginapan sesak',.24],['Lokasi terpencil · akses terhad',.11]],ilo:[1,0,1,0,0,1],conf:74,act:'Pemeriksaan JTK Sarawak dalam 7 hari',team:'En. Awang (JTK Bintulu)',ops:'OPS-SWK-2026-029'},
+ kul:{title:'Sentimen negatif meningkat 38%: potongan bayaran penghantar gig',src:[[11,'Aduan SISPAA'],[0,'Laporan JKKP'],[4,'Tuntutan PERKESO'],[1240,'Media sosial']],fac:[['Lonjakan sentimen negatif (+38%)',.33],['Aduan potongan bayaran',.27],['Tuntutan PERKESO kemalangan jalan raya',.14]],ilo:null,conf:69,act:'Libat urus platform + semakan pematuhan Akta Pekerja Gig',team:'Cik Nurul (JTK W.P. KL)',ops:'OPS-KUL-2026-090'},
+ iph:{title:'Aduan gaji lewat berulang terhadap majikan yang sama (3 bulan)',src:[[7,'Aduan SISPAA'],[0,'Laporan JKKP'],[0,'Tuntutan PERKESO'],[0,'Media sosial']],fac:[['Aduan berulang majikan sama',.31],['Corak gaji lewat > 7 hari',.22],['Saiz majikan sederhana',.06]],ilo:null,conf:72,act:'Semakan rekod gaji oleh JTK Perak dalam 14 hari',team:'En. Muthu (JTK Ipoh)',ops:'OPS-PRK-2026-018'},
+ ktn:{title:'Isyarat keselamatan di kuari: aduan habuk & letupan tanpa notis',src:[[5,'Aduan SISPAA'],[1,'Laporan JKKP'],[0,'Tuntutan PERKESO'],[3,'Media sosial']],fac:[['Aduan keselamatan berulang',.28],['1 laporan JKKP',.2],['Sentimen komuniti setempat',.09]],ilo:null,conf:66,act:'Pemeriksaan JKKP Pahang dalam 14 hari',team:'En. Azlan (JKKP Pahang)',ops:'OPS-PHG-2026-022'}
+};
+const ILO=[
+ ['Penahanan dokumen pengenalan','9 aduan menyebut "pasport" / "permit ditahan majikan"'],
+ ['Penahanan gaji','23 aduan gaji tertunggak 1–3 bulan'],
+ ['Keadaan hidup & kerja yang teruk','4 aduan penginapan sesak + 2 laporan media sosial'],
+ ['Ikatan hutang (debt bondage)','1 sebutan "hutang ejen" — di bawah ambang bukti'],
+ ['Lebih masa berlebihan','Tiada isyarat mencukupi'],
+ ['Sekatan pergerakan','Tiada isyarat mencukupi']
+];
+const JHR_FAC=[['Lonjakan aduan gaji (23 vs garis asas 4)',.31],['Pautan entiti: kontraktor & pengarah bersama',.24],['Sebutan "pasport" dalam aduan (9)',.17],['Alamat asrama sama + laporan media sosial',.12],['Tuntutan PERKESO meningkat (6)',.09],['Tiada pemeriksaan dalam 24 bulan',.07]];
+
+let HS,ROWS,FEED,KPI,view=FULL.slice(),filt='all',tsel=1,token=0,running=false,animId=0,jhrCrit=false,jhrDone=false;
+const MULT=[.55,1,1.9];
+
+/* ---------- map ---------- */
+const map=$('#map');
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+function buildMap(){
+ map.innerHTML='';
+ const d=el('defs',{},map);
+ const pt=el('pattern',{id:'dots',width:16,height:16,patternUnits:'userSpaceOnUse'},d);el('circle',{cx:2,cy:2,r:1,fill:'#1a3170'},pt);
+ const lg=el('linearGradient',{id:'sw',x1:0,x2:1},d);
+ el('stop',{offset:0,'stop-color':'#7b2cbf','stop-opacity':0},lg);el('stop',{offset:.85,'stop-color':'#9b5cff','stop-opacity':.07},lg);el('stop',{offset:1,'stop-color':'#c9a6ff','stop-opacity':.28},lg);
+ el('rect',{x:-200,y:-200,width:1500,height:900,fill:'url(#dots)'},map);
+ [THA,SUM].forEach(a=>el('polygon',{points:pts(a),class:'ctx'},map));
+ [KAL,BRN].forEach(a=>el('polygon',{points:pts(a,1),class:'ctx'},map));
+ el('polygon',{points:pts(PEN),class:'land'},map);
+ el('polygon',{points:pts(SWK,1),class:'land'},map);
+ el('polygon',{points:pts(SBH,1),class:'land'},map);
+ const c=P(115.22,5.3,1);el('circle',{cx:c[0],cy:c[1],r:1.6,class:'land'},map);
+ REG.forEach(r=>{const p=P(r[1],r[2],r[3]);const t=el('text',{class:'rl','text-anchor':'middle','data-mx':p[0],'data-my':p[1],'data-fpx':9.5},map);t.textContent=r[0];});
+ [['Selat Melaka',99.95,3.3,0],['Laut China Selatan',106.4,5.6,0],['Laut Sulu',119.0,6.9,1]].forEach(s=>{const p=P(s[1],s[2],s[3]);const t=el('text',{class:'sl','text-anchor':'middle','data-mx':p[0],'data-my':p[1],'data-fpx':11},map);t.textContent=s[0];});
+ const sw=el('rect',{id:'sweep',x:0,y:-200,width:110,height:900,fill:'url(#sw)'},map);
+ // Johor cluster (visible when zoomed)
+ const cl=el('g',{class:'cl',id:'cl'},map);
+ const hub=P(103.85,1.52);
+ const EMP=[['A',103.55,1.64],['B',104.12,1.5],['C',103.7,1.8],['D',104.03,1.76]];
+ EMP.forEach(e=>{const p=P(e[1],e[2]);el('line',{x1:hub[0],y1:hub[1],x2:p[0],y2:p[1]},cl);});
+ EMP.forEach(e=>{const p=P(e[1],e[2]);el('circle',{cx:p[0],cy:p[1],'data-rpx':11,'data-mx':p[0],'data-my':p[1]},cl);const t=el('text',{x:p[0],y:p[1],'data-mx':p[0],'data-my':p[1],'data-fpx':11},cl);t.textContent=e[0];});
+ const cp=P(103.15,2.05);const ct=el('text',{class:'cap','data-mx':cp[0],'data-my':cp[1],'data-fpx':12},cl);ct.textContent='Kelompok JHR-01 · 4 majikan berkaitan';
+ // hotspots
+ const g=el('g',{id:'hsg'},map);
+ HS.forEach(h=>{
+  const p=P(h.lon,h.lat,h.b);h.x=p[0];h.y=p[1];
+  const hg=el('g',{class:'hs '+h.risk,'data-id':h.id,tabindex:0},g);
+  el('circle',{class:'ring',cx:p[0],cy:p[1],r:5},hg);
+  el('circle',{class:'core',cx:p[0],cy:p[1],r:5},hg);
+  const t=el('text',{class:'lbl','data-mx':p[0],'data-my':p[1],'data-fpx':11},hg);t.textContent=h.name.split(' – ')[0];
+  h.g=hg;
+  hg.addEventListener('click',()=>{if(!running)openDetail(h.id,false);});
+  hg.addEventListener('keydown',e=>{if(e.key==='Enter'&&!running)openDetail(h.id,false);});
+  hg.addEventListener('mousemove',ev=>showTip(h,ev));
+  hg.addEventListener('mouseleave',()=>{$('#tip').style.display='none';});
+ });
+ styleHotspots();
+}
+function styleHotspots(){
+ let n=0;
+ HS.forEach(h=>{
+  const c=Math.round(h.count*MULT[tsel]);h.cur=c;
+  const vis=(filt==='all'||filt===h.cat)&&!(tsel===0&&c<3);
+  h.g.classList.toggle('off',!vis);if(vis)n++;
+  h.g.setAttribute('class','hs '+h.risk+(vis?'':' off'));
+  h.rpx=6+Math.sqrt(c)*2.3;
+  h.g.querySelectorAll('circle').forEach(ci=>{ci.style.fill=ci.classList.contains('core')?COL[h.risk]:'none';ci.style.stroke=COL[h.risk];});
+  h.g.querySelector('.lbl').style.display=(h.risk==='krit'||h.risk==='ting')?'':'none';
+ });
+ $('#hscount').textContent=n+' titik panas';
+ scaleMap();
+}
+function scaleMap(){
+ const r=map.getBoundingClientRect();if(!r.width)return;
+ const u=Math.max(view[2]/r.width,view[3]/r.height);
+ const z=1+0.55*(1-view[2]/1040);
+ const small=r.width<600;
+ HS.forEach(h=>{
+  const rr=h.rpx*u*z*(small?.6:1);
+  h.g.querySelectorAll('circle').forEach(c=>c.setAttribute('r',rr.toFixed(2)));
+  const t=h.g.querySelector('.lbl');if(h.id==='jhr'){t.setAttribute('text-anchor','middle');t.setAttribute('x',h.x.toFixed(1));t.setAttribute('y',(h.y+rr+14*u).toFixed(1));}else{t.setAttribute('x',(h.x+rr+4*u).toFixed(1));t.setAttribute('y',(h.y+4*u).toFixed(1));}t.setAttribute('font-size',(11*u).toFixed(2));
+  if(small&&view[2]>1000)t.style.display='none';else t.style.display=(h.risk==='krit'||h.risk==='ting')?'':'none';
+ });
+ map.querySelectorAll('[data-fpx]').forEach(t=>{if(t.classList.contains('lbl'))return;t.setAttribute('font-size',(t.dataset.fpx*u*(small?.85:1)).toFixed(2));t.setAttribute('x',t.dataset.mx);t.setAttribute('y',t.dataset.my);});
+ map.querySelectorAll('[data-rpx]').forEach(c=>c.setAttribute('r',(c.dataset.rpx*u).toFixed(2)));
+}
+function setView(v){view=v.slice();map.setAttribute('viewBox',view.map(n=>n.toFixed(2)).join(' '));scaleMap();
+ const zoomed=view[2]<1000;$('#zout').classList.toggle('on',zoomed);$('#cl').classList.toggle('on',zoomed&&jhrCrit);}
+function animateView(to,ms){
+ const id=++animId,from=view.slice(),t0=performance.now();
+ return new Promise(res=>{
+  function f(now){if(id!==animId)return res();let k=Math.min(1,(now-t0)/ms);k=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+   setView(from.map((v,i)=>v+(to[i]-v)*k));if(k<1)requestAnimationFrame(f);else res();}
+  requestAnimationFrame(f);
+ });
+}
+function showTip(h,ev){
+ const tip=$('#tip'),b=$('#mapbox').getBoundingClientRect();
+ tip.innerHTML=`<b>${h.name}</b>${h.state} · ${CATTX[h.cat]}<br>${h.cur} isyarat (${['7','14','30'][tsel]} hari) · <span style="color:${h.risk==='sed'?'#a76a00':COL[h.risk]};font-weight:800">${SEVTX[h.risk]}</span><br><small style="color:#5a6a90">Klik untuk butiran</small>`;
+ tip.style.display='block';
+ let x=ev.clientX-b.left+14,y=ev.clientY-b.top+10;if(x>b.width-230)x-=250;if(y>b.height-90)y-=100;
+ tip.style.left=x+'px';tip.style.top=y+'px';
+}
+
+/* ---------- KPI ---------- */
+function spark(s,c,w,h){
+ const mx=Math.max(...s),mn=Math.min(...s),sx=w/(s.length-1);
+ const p=s.map((v,i)=>[i*sx,h-3-(v-mn)/(mx-mn||1)*(h-8)]);
+ const d='M'+p.map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join(' L');
+ const gid='g'+c.slice(1);
+ return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><defs><linearGradient id="${gid}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".45"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs><path d="${d} L${w},${h} L0,${h}Z" fill="url(#${gid})"/><path d="${d}" fill="none" stroke="${c}" stroke-width="2"/><circle cx="${p[p.length-1][0]-2}" cy="${p[p.length-1][1]}" r="3" fill="${c}"/></svg>`;
+}
+function renderKPI(){
+ $('#kpis').innerHTML=KPI.map((k,i)=>`<div class="pn kpi" id="kpi${i}"><div><div class="l">${k.l}</div><div class="v">${k.v.toLocaleString('en-US')}</div><div class="d ${k.dc}">${k.d}</div></div>${spark(k.s,k.c,100,40)}</div>`).join('');
+}
+function bumpKPI(i,to,d){
+ const k=KPI[i];k.s=k.s.slice(1).concat([to]);k.v=to;if(d)k.d=d;
+ const box=$('#kpi'+i);box.outerHTML=`<div class="pn kpi bump" id="kpi${i}"><div><div class="l">${k.l}</div><div class="v">${k.v.toLocaleString('en-US')}</div><div class="d ${k.dc}">${k.d}</div></div>${spark(k.s,k.c,100,40)}</div>`;
+}
+
+/* ---------- feed ---------- */
+function feedCard(f,isNew){
+ const st=f.st?`<span class="st">✔ ${f.st}</span>`:'';
+ return `<div class="fd ${f.sev}${isNew?' new':''}" data-hs="${f.hs}"><div class="fd-top"><span class="sev ${f.sev}">${f.sev==='krit'?'⚠ ':''}${SEVTX[f.sev]}</span><span>${f.loc}</span><span class="t">${f.t}</span></div><div class="fd-tx">${f.tx}</div><div class="k-ruj">${f.ruj}</div>${st}</div>`;
+}
+function renderFeed(newFirst){
+ $('#feed').innerHTML=FEED.map((f,i)=>feedCard(f,newFirst&&i===0)).join('');
+ $('#feedn').textContent=FEED.length+' amaran baharu hari ini';
+ $$('#feed .fd').forEach(c=>c.addEventListener('click',()=>{if(!running)openDetail(c.dataset.hs,false);}));
+}
+/* ---------- sentiment ---------- */
+function renderSent(){
+ const T=[['Gaji minimum',34,28,38,'3,920 hantaran'],['Akta Pekerja Gig',41,35,24,'2,610 hantaran'],['Keselamatan tapak bina',12,30,58,'1,882 hantaran']];
+ $('#sent').innerHTML=T.map(t=>`<div class="srow"><div class="n">${t[0]}<small>${t[4]} · negatif ${t[3]}%</small></div><div class="sbar"><i style="width:${t[1]}%;background:#1e9e5b"></i><i style="width:${t[2]}%;background:#6f80b0"></i><i style="width:${t[3]}%;background:#ff3b5c"></i></div></div>`).join('')+
+ `<div class="skey"><span><i style="background:#1e9e5b"></i>Positif</span><span><i style="background:#6f80b0"></i>Neutral</span><span><i style="background:#ff3b5c"></i>Negatif</span></div><div class="k-ruj">8,412 hantaran awam tanpa nama (7 hari), dianalisis untuk trend topik sahaja — bukan individu</div>`;
+}
+/* ---------- table ---------- */
+const scCol=s=>s>=80?'#ff3b5c':s>=65?'#ff8a3d':s>=50?'#ffd23f':'#3dd6c6';
+function rowHTML(r,i){
+ return `<td class="rk">${i+1}</td><td><b>${r.n}</b><small>${r.sub}</small></td><td>${r.st}</td><td>${r.sec}</td><td><div class="sc"><div class="scb"><i style="width:${r.sc}%;background:${scCol(r.sc)}"></i></div><b>${r.sc}</b></div></td><td>${r.f.map(f=>`<span class="fc${f[1]?' r':''}">${f[0]}</span>`).join('')}</td><td class="ag">${r.ag}</td><td><span class="stc ${r.s}">${STX[r.s]}</span>${r.off?`<small>${r.off}</small>`:''}</td><td><button class="tb" ${r.s==='tug'?'disabled':''}>${r.s==='tug'?'✔ Ditugaskan':'Tugaskan pegawai'}</button></td>`;
+}
+function renderTable(flip,hl){
+ const tb=$('#tbody');
+ const before={};if(flip)$$('#tbody tr').forEach(tr=>before[tr.dataset.id]=tr.getBoundingClientRect().top);
+ ROWS.sort((a,b)=>b.sc-a.sc);
+ tb.innerHTML=ROWS.map((r,i)=>`<tr data-id="${r.id}" class="${r.id===hl?'hl':''}">${rowHTML(r,i)}</tr>`).join('');
+ $$('#tbody tr').forEach(tr=>{
+  tr.addEventListener('click',()=>{if(running)return;const r=ROWS.find(x=>x.id===tr.dataset.id);openDetail(r.hs,false);});
+  if(flip&&before[tr.dataset.id]!==undefined){const dy=before[tr.dataset.id]-tr.getBoundingClientRect().top;if(dy){tr.style.transform=`translateY(${dy}px)`;tr.style.transition='none';requestAnimationFrame(()=>requestAnimationFrame(()=>{tr.style.transition='transform .9s cubic-bezier(.2,.8,.2,1)';tr.style.transform='';}));}}
+ });
+}
+
+/* ---------- detail drawer ---------- */
+const dw=$('#dw'),dwb=$('#dwb');
+function closeDrawer(){dw.classList.remove('on');dwb.classList.remove('on');}
+dwb.addEventListener('click',()=>{if(!running)closeDrawer();});
+function srcTiles(a){return `<div class="srcs">${a.map(s=>`<div class="src"><b>${s[0].toLocaleString('en-US')}</b><span>${s[1]}</span></div>`).join('')}</div>`;}
+function facHTML(a){return `<div class="fac">${a.map(f=>`<div><span>${f[0]}</span><span class="bar"><i data-w="${Math.round(f[1]*100/0.4)}"></i></span><b>${f[1].toFixed(2)}</b></div>`).join('')}</div>`;}
+function confHTML(p){const C=2*Math.PI*44;return `<div class="conf"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="44" fill="none" stroke="#14296b" stroke-width="10"/><circle id="cring" cx="55" cy="55" r="44" fill="none" stroke="#e91e63" stroke-width="10" stroke-linecap="round" transform="rotate(-90 55 55)" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" data-p="${p}" style="transition:stroke-dashoffset 1.2s ease"/><text id="ctext" x="55" y="62" text-anchor="middle" fill="#fff" font-size="24" font-weight="800">0%</text></svg><small>Tahap keyakinan AI</small></div>`;}
+function decideHTML(id){
+ return `<div class="decide" id="sdec"><div class="gov">⚖ Keputusan akhir oleh pegawai — AI hanya mencadangkan</div>
+ <div class="obs"><button class="ob ok" id="bok">✔ Sahkan &amp; Tugaskan</button><button class="ob ed" id="bed">✎ Ubah</button><button class="ob rj" id="brj">✖ Tolak (beri sebab)</button></div>
+ <div class="subp" id="ped"><label>Tempoh tindakan</label><select id="selT"><option>dalam 72 jam</option><option>dalam 7 hari</option><option>dalam 14 hari</option></select><label>Ketua pasukan</label><select id="selL">${id==='jhr'?'<option>Pn. Siti (JTK Johor Bahru)</option><option>En. Ravi (JKKP Johor)</option>':'<option>'+(EXTRA[id]?EXTRA[id].team:'Pegawai bertugas (JTK negeri)')+'</option><option>Pegawai bertugas (ibu pejabat)</option>'}</select><button class="k-btn go" id="bsave" style="padding:8px 16px;font-size:13px">Simpan perubahan</button></div>
+ <div class="subp" id="prj"><label>Sebab penolakan (wajib)</label><div class="chips"><button class="dchip" data-r="Aduan bertindih / pendua">Aduan bertindih / pendua</button><button class="dchip" data-r="Telah diperiksa baru-baru ini">Telah diperiksa baru-baru ini</button><button class="dchip" data-r="Bukti tidak mencukupi">Bukti tidak mencukupi</button></div><textarea id="rjt" rows="2" placeholder="Catatan pegawai…"></textarea><button class="k-btn go" id="brjgo" style="padding:8px 16px;font-size:13px;background:#d93636" disabled>Hantar penolakan</button></div>
+ <div class="audit">Setiap keputusan direkod dalam log audit bersama penjelasan AI · Tiada tindakan penguatkuasaan automatik</div></div>`;
+}
+function openDetail(id,anim){
+ const h=HS.find(x=>x.id===id);if(!h)return;
+ if(id==='jhr')dw.innerHTML=jhrHTML(anim);else dw.innerHTML=shortHTML(h);
+ dw.scrollTop=0;dw.classList.add('on');dwb.classList.add('on');
+ $('#dwx').addEventListener('click',()=>{if(!running)closeDrawer();});
+ wireDecide(id);
+ if(!anim)setTimeout(()=>finishVisuals(),350);
+}
+function wireDecide(id){
+ const ped=$('#ped'),prj=$('#prj');
+ $('#bok').addEventListener('click',()=>{if(!running)confirmOp(id);});
+ $('#bed').addEventListener('click',()=>{prj.classList.remove('on');ped.classList.toggle('on');});
+ $('#brj').addEventListener('click',()=>{ped.classList.remove('on');prj.classList.toggle('on');});
+ $('#bsave').addEventListener('click',()=>{const t=$('#rtime');if(t)t.textContent=$('#selT').value;const l=$('#rlead');if(l)l.textContent=$('#selL').value;ped.classList.remove('on');toast('Cadangan dikemas kini oleh pegawai','Perubahan direkod dalam log audit');});
+ let reason='';
+ const upd=()=>{$('#brjgo').disabled=!(reason||$('#rjt').value.trim());};
+ prj.querySelectorAll('[data-r]').forEach(b=>b.addEventListener('click',()=>{prj.querySelectorAll('[data-r]').forEach(x=>x.classList.remove('on'));b.classList.add('on');reason=b.dataset.r;upd();}));
+ $('#rjt').addEventListener('input',upd);
+ $('#brjgo').addEventListener('click',()=>{closeDrawer();toast('Amaran ditolak · Sebab: '+(reason||$('#rjt').value.trim()),'Direkod untuk audit dan penambahbaikan model AI',true);});
+}
+function finishVisuals(){
+ dw.querySelectorAll('.fac .bar i').forEach(i=>i.style.width=Math.min(100,i.dataset.w)+'%');
+ const r=$('#cring');if(r){const C=2*Math.PI*44,p=+r.dataset.p;r.style.strokeDashoffset=(C*(1-p/100)).toFixed(1);countUp($('#ctext'),0,p,1200,'%');}
+}
+function countUp(e,a,b,ms,suf){const t0=performance.now();(function f(n){const k=Math.min(1,(n-t0)/ms);e.textContent=Math.round(a+(b-a)*(1-Math.pow(1-k,3)))+(suf||'');if(k<1)requestAnimationFrame(f);})(t0);}
+function shortHTML(h){
+ const x=EXTRA[h.id]||{title:`${h.cur} isyarat ${CATTX[h.cat].toLowerCase()} dikesan di ${h.name}`,src:[[Math.max(2,h.cur-1),'Aduan SISPAA'],[h.cat==='kes'?1:0,'Laporan JKKP'],[h.cat==='kes'?1:0,'Tuntutan PERKESO'],[Math.round(h.cur*1.5),'Media sosial']],fac:[['Kekerapan aduan berbanding garis asas',.27],['Keterukan kategori: '+CATTX[h.cat],.18],['Sentimen awam setempat',.08]],ilo:h.cat==='paksa'?[1,1,0,0,0,0]:null,conf:62,act:'Teruskan pemantauan · semak semula dalam 14 hari',team:'Pegawai bertugas (JTK '+h.state+')',ops:'OPS-'+h.state.slice(0,3).toUpperCase()+'-2026-0'+(40+h.count)};
+ const ilo=x.ilo?`<div class="sec"><h4>Petunjuk buruh paksa (ILO)<span class="k-ai">AI</span></h4><ul class="ilo">${ILO.map((it,i)=>`<li class="${x.ilo[i]?'yes':'no'}"><span class="bx">${x.ilo[i]?'✔':'–'}</span><span class="tx"><b>${it[0]}</b><small>${x.ilo[i]?'Isyarat dikesan dalam aduan':'Tidak dikesan'}</small></span></li>`).join('')}</ul><div class="ilosum">${x.ilo.filter(Boolean).length}/6 petunjuk dikesan</div></div>`:'';
+ const tot=x.src.reduce((a,s)=>a+s[0],0);
+ return `<div class="dwh nk"><button class="x" id="dwx" aria-label="Tutup">✕</button><span class="sev ${h.risk}">${SEVTX[h.risk]}</span> <span class="k-ai">AI</span><h2>${x.title}</h2><div class="meta"><span>${h.name}, ${h.state}</span><span>Kategori: ${CATTX[h.cat]}</span><span>${['7','14','30'][tsel]} hari</span></div></div>
+ <div class="sec"><h4>Sumber isyarat<span class="k-ai">AI</span></h4>${srcTiles(x.src)}<div class="k-ruj">${x.src.filter(s=>s[0]).map(s=>s[0].toLocaleString('en-US')+' '+s[1].toLowerCase().replace('aduan sispaa','aduan SISPAA').replace('laporan jkkp','laporan JKKP').replace('tuntutan perkeso','tuntutan PERKESO').replace('media sosial','sebutan media sosial')).join(', ')} · ${tot.toLocaleString('en-US')} isyarat</div></div>
+ ${ilo}
+ <div class="sec"><h4>Mengapa AI menandakan ini<span class="k-ai">Kebolehjelasan</span></h4><div class="xp">${facHTML(x.fac)}${confHTML(x.conf)}</div></div>
+ <div class="sec rec"><h4>Cadangan tindakan<span class="k-ai">AI</span></h4><div class="big" id="rtime">${x.act}</div><div class="muted" style="margin-top:6px">Pegawai dicadangkan: <b style="color:#fff" id="rlead">${x.team}</b></div></div>
+ ${decideHTML(h.id)}`;
+}
+function netSVG(anim){
+ const a=anim?' anim':'';
+ const N={P:[280,34],K:[280,126],H:[280,218],A:[86,72],B:[86,182],C:[474,72],D:[474,182]};
+ const E=[['A','K','#e91e63'],['B','K','#e91e63'],['C','K','#e91e63'],['D','K','#e91e63'],['A','P','#ffd23f'],['C','P','#ffd23f'],['D','P','#ffd23f'],['A','H','#3dd6c6'],['B','H','#3dd6c6'],['C','H','#3dd6c6']];
+ let s=`<svg id="net" viewBox="0 0 560 252">`;
+ E.forEach((e,i)=>{const p=N[e[0]],q=N[e[1]];const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2+(p[1]<q[1]?-10:10);s+=`<path class="e${a}" pathLength="1" d="M${p[0]},${p[1]} Q${mx},${my} ${q[0]},${q[1]}" stroke="${e[2]}" style="animation-delay:${(i*.12).toFixed(2)}s"/>`;});
+ const hub=(k,t,c,d)=>{const p=N[k];return `<g class="nd${a}" style="animation-delay:${d}s"><rect x="${p[0]-108}" y="${p[1]-17}" width="216" height="34" rx="17" fill="#071440" stroke="${c}" stroke-width="2"/><text x="${p[0]}" y="${p[1]+5}" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">${t}</text></g>`;};
+ s+=hub('P','Pengarah bersama (Individu P)','#ffd23f',.9)+hub('K','Kontraktor Buruh B','#e91e63',.6)+hub('H','Asrama bersama · Pasir Gudang','#3dd6c6',1.2);
+ [['A','Contoh Logistik Selatan',9],['B','Contoh Pembungkusan Tebrau',6],['C','Contoh Elektronik Senai',5],['D','Contoh Perabot Kulai',3]].forEach((m,i)=>{const p=N[m[0]];
+  s+=`<g class="nd${a}" style="animation-delay:${(.1+i*.12).toFixed(2)}s"><circle cx="${p[0]}" cy="${p[1]}" r="24" fill="#3a0f2a" stroke="#ff3b5c" stroke-width="2.5"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" fill="#fff" font-size="17" font-weight="800">${m[0]}</text><text x="${p[0]}" y="${p[1]+42}" text-anchor="middle" fill="#cfe0ff" font-size="11.5" font-weight="700">${m[1]}</text><text x="${p[0]}" y="${p[1]+56}" text-anchor="middle" fill="#ff9fb0" font-size="11">${m[2]} aduan</text></g>`;});
+ return s+`</svg>`;
+}
+function tlSVG(anim){
+ const d=[0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,2,1,2,3,1,2,3,2,1,2,2];
+ const W=560,H=120,bw=14,gap=(W-40-bw*30)/29;let s=`<svg id="tl" viewBox="0 0 ${W} ${H}">`;
+ s+=`<rect x="${20+16*(bw+gap)-4}" y="6" width="${14*(bw+gap)+4}" height="${H-30}" rx="6" fill="#ff3b5c14" stroke="#ff3b5c55" stroke-dasharray="4 3"/>`;
+ s+=`<text x="${W-20}" y="20" text-anchor="end" fill="#ff9fb0" font-size="11.5" font-weight="700">14 hari terakhir: 23 aduan (+475%)</text>`;
+ d.forEach((v,i)=>{const h=Math.max(2,v*24),x=20+i*(bw+gap);s+=`<rect class="b${anim?' anim':''}" x="${x.toFixed(1)}" y="${H-24-h}" width="${bw}" height="${h}" rx="3" fill="${i>=16?'#ff3b5c':'#4a74db'}" style="animation-delay:${(i*.035).toFixed(2)}s"/>`;});
+ const by=H-24-0.3*24;s+=`<line x1="20" x2="${W-20}" y1="${by}" y2="${by}" stroke="#ffd23f" stroke-dasharray="5 4" stroke-width="1.5"/><line x1="22" x2="42" y1="16" y2="16" stroke="#ffd23f" stroke-dasharray="5 4" stroke-width="1.5"/><text x="48" y="20" fill="#ffe27a" font-size="11">Garis asas: purata 0.3 aduan/hari</text>`;
+ s+=`<text x="20" y="${H-6}" fill="#8fa2d4" font-size="11">7 Nov</text><text x="${W/2}" y="${H-6}" fill="#8fa2d4" font-size="11" text-anchor="middle">23 Nov</text><text x="${W-20}" y="${H-6}" fill="#8fa2d4" font-size="11" text-anchor="end">Hari ini</text>`;
+ return s+`</svg>`;
+}
+function jhrHTML(anim){
+ const pend=anim?' pend':'';
+ const ilo=ILO.map((it,i)=>{const y=i<3;return `<li class="${anim?'wait':(y?'yes':'no')}" data-y="${y?1:0}"><span class="bx">${anim?'':(y?'✔':'–')}</span><span class="tx"><b>${it[0]}</b><small>${it[1]}</small></span></li>`;}).join('');
+ return `<div class="dwh"><button class="x" id="dwx" aria-label="Tutup">✕</button><span class="sev krit">⚠ KRITIKAL</span> <span class="k-ai">AI</span> <span class="sev sed" style="margin-left:4px">AMR-2026-1187</span>
+ <h2>23 aduan gaji tertunggak terhadap 4 majikan berkaitan di Johor dalam 14 hari</h2>
+ <div class="meta"><span>Johor Bahru – Pasir Gudang, Johor</span><span>Kelompok JHR-01</span><span>Dikesan 10:41 hari ini</span></div></div>
+ <div class="sec${pend}" id="s1"><h4>Sumber isyarat digabungkan<span class="k-ai">AI</span></h4>${srcTiles([[23,'Aduan SISPAA'],[2,'Laporan JKKP'],[6,'Tuntutan PERKESO'],[41,'Media sosial']])}<div class="k-ruj">23 aduan SISPAA, 2 laporan JKKP, 6 tuntutan PERKESO, 41 sebutan media sosial (identiti pengadu dilindungi)</div></div>
+ <div class="sec${pend}" id="s2"><h4>Rangkaian entiti berkaitan<span class="k-ai">AI</span></h4>${netSVG(anim)}<div class="nlg"><span><i style="background:#e91e63"></i>Kontraktor buruh sama</span><span><i style="background:#ffd23f"></i>Pengarah sama (SSM)</span><span><i style="background:#3dd6c6"></i>Alamat asrama sama</span></div><div class="k-ruj">Padanan rekod syarikat (rekaan), alamat dalam aduan SISPAA dan daftar kontraktor buruh</div></div>
+ <div class="sec${pend}" id="s3"><h4>Garis masa aduan (30 hari)<span class="k-ai">AI</span></h4>${tlSVG(anim)}</div>
+ <div class="sec${pend}" id="s4"><h4>Petunjuk buruh paksa dikesan (ILO)<span class="k-ai">AI</span></h4><ul class="ilo" id="ilo">${ilo}</ul><div class="ilosum" id="ilosum" style="${anim?'visibility:hidden':''}">3/6 petunjuk dikesan · Ambang siasatan bersepadu: ≥ 2 petunjuk</div><div class="k-ruj">Analisis teks aduan (BM, English, বাংলা, नेपाली) dipadankan dengan 11 petunjuk ILO; 6 dipaparkan</div></div>
+ <div class="sec${pend}" id="s5"><h4>Mengapa AI menandakan ini<span class="k-ai">Kebolehjelasan</span></h4><div class="xp">${facHTML(JHR_FAC)}${confHTML(87)}</div><div class="lim"><b style="color:#fff">Had analisis:</b> sebahagian aduan mungkin bertindih; pautan pengarah adalah padanan nama + alamat dan perlu disahkan. Pengesahan lapangan diperlukan sebelum sebarang tindakan.</div></div>
+ <div class="sec rec${pend}" id="s6"><h4>Cadangan tindakan<span class="k-ai">AI</span></h4><div class="big">Operasi bersepadu JTK + JKKP + JTKSM <span id="rtime">dalam 72 jam</span></div>
+ <div class="team"><div><b id="rlead">Pn. Siti (JTK Johor Bahru)</b><small>Ketua operasi · Gaji &amp; dokumen</small></div><div><b>En. Ravi (JKKP Johor)</b><small>Keselamatan asrama &amp; tempat kerja</small></div><div><b>Pn. Mei Ling (JTKSM)</b><small>Petunjuk buruh paksa · temu bual pekerja</small></div><div><b>Jurubahasa (Bengali / Nepali)</b><small>Disyorkan · 71% pengadu bukan penutur BM</small></div></div>
+ <div class="k-ruj">Templat operasi bersepadu (rekaan) · beban kerja semasa pegawai JTK Johor Bahru</div></div>
+ <div class="${anim?'pend':''}" id="s7">${decideHTML('jhr')}</div>
+ <div class="thinking${anim?'':' off'}" id="think"><span class="k-typing"><i></i><i></i><i></i></span><span id="thtx">AI sedang menganalisis…</span></div>`;
+}
+
+/* ---------- confirm ---------- */
+let toastT;
+function toast(msg,sub,rej){
+ const t=$('#toast');t.className='toast'+(rej?' rj':'');t.innerHTML=`<span class="ic">${rej?'✖':'✔'}</span><span>${msg}${sub?`<small>${sub}</small>`:''}</span>`;
+ requestAnimationFrame(()=>t.classList.add('on'));clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),5200);
+}
+async function confirmOp(id,w){
+ w=w||(ms=>new Promise(r=>setTimeout(r,ms)));
+ const h=HS.find(x=>x.id===id);
+ if(id==='jhr'){
+  const lead=($('#rlead')&&$('#rlead').textContent)||'Pn. Siti (JTK Johor Bahru)';
+  toast(`Operasi OPS-JHR-2026-031 dicipta · Pegawai: ${lead}`,'Disahkan oleh pegawai · direkod dalam log audit');
+  closeDrawer();jhrDone=true;
+  const f=FEED.find(x=>x.hs==='jhr'&&x.sev==='krit');if(f){f.st='Ditugaskan · OPS-JHR-2026-031';renderFeed(false);}
+  animateView(FULL,1200);
+  await w(600);
+  $('#ptable').scrollIntoView({behavior:'smooth',block:'start'});
+  await w(1100);
+  const r=ROWS.find(x=>x.id==='r6');
+  r.sc=91;r.f=[['Gaji tertunggak',1],['Dokumen ditahan',1],['Kontraktor bersama',0],['Penginapan',0]];r.ag='JTK + JKKP';r.s='tug';r.off=lead;r.sub='Kelompok JHR-01 · +3 majikan berkaitan';
+  renderTable(true,'r6');
+  const tr=$('#tbody tr[data-id="r6"]');if(tr){const b=tr.querySelector('.sc b');countUp(b,58,91,900);}
+ }else{
+  const x=EXTRA[id];const lead=($('#rlead')&&$('#rlead').textContent)||(x?x.team:'Pegawai bertugas');
+  toast(`Tugasan ${x?x.ops:'OPS-2026-0'+(50+h.count)} dicipta · Pegawai: ${lead}`,'Disahkan oleh pegawai · direkod dalam log audit');
+  closeDrawer();
+  if(h.row){const r=ROWS.find(x=>x.id===h.row);r.s='tug';r.off=lead;renderTable(false,h.row);}
+ }
+}
+
+/* ---------- controls ---------- */
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('.dchip');if(!b)return;$$('#filters .dchip').forEach(x=>x.classList.remove('on'));b.classList.add('on');filt=b.dataset.f;styleHotspots();});
+$('#trange').addEventListener('input',e=>{tsel=+e.target.value;$('#tout').textContent=['7 hari','14 hari','30 hari'][tsel];styleHotspots();});
+$('#zout').addEventListener('click',()=>animateView(FULL,900));
+window.addEventListener('resize',scaleMap);
+(function clock(){const d=new Date();$('#clock').textContent=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');setTimeout(clock,30000);})();
+
+function init(){
+ HS=HS0.map(h=>Object.assign({},h));ROWS=ROWS0.map(r=>Object.assign({},r,{f:r.f.slice()}));FEED=FEED0.map(f=>Object.assign({},f));KPI=KPI0.map(k=>Object.assign({},k,{s:k.s.slice()}));
+ jhrCrit=false;jhrDone=false;filt='all';tsel=1;$('#trange').value=1;$('#tout').textContent='14 hari';
+ $$('#filters .dchip').forEach(x=>x.classList.toggle('on',x.dataset.f==='all'));
+ buildMap();setView(FULL);renderKPI();renderFeed(false);renderSent();renderTable(false);
+ $('#scan').className='scan';closeDrawer();$('#toast').classList.remove('on');
+ const c=$('#cur');c.style.transition='none';c.style.left='-60px';c.style.top='-60px';
+}
+function reset(){token++;animId++;running=false;$('#play').classList.remove('busy');init();window.scrollTo({top:0});}
+$('#reset').addEventListener('click',reset);
+
+/* ---------- scripted demo ---------- */
+const cur=$('#cur');
+function moveCur(target,dx,dy){const r=target.getBoundingClientRect();cur.style.transition='';cur.style.left=(r.left+(dx!=null?dx:r.width/2))+'px';cur.style.top=(r.top+(dy!=null?dy:r.height/2))+'px';}
+function clickCur(){cur.classList.remove('click');void cur.offsetWidth;cur.classList.add('click');}
+function makeHot(){
+ const h=HS.find(x=>x.id==='jhr');h.risk='krit';h.count=23;h.cat='paksa';jhrCrit=true;
+ if(filt!=='all'&&filt!=='paksa'&&filt!=='gaji'){filt='all';$$('#filters .dchip').forEach(x=>x.classList.toggle('on',x.dataset.f==='all'));}
+ h.cat='gaji';styleHotspots();
+ h.g.parentNode.appendChild(h.g);
+}
+async function play(){
+ if(running)return;
+ reset();running=true;$('#play').classList.add('busy');
+ const t=token;
+ const w=ms=>new Promise((res,rej)=>setTimeout(()=>t===token?res():rej('cancel'),ms));
+ try{
+  const sc=$('#scan'),stx=$('#scantx');
+  cur.style.transition='none';cur.style.left=(innerWidth*0.55)+'px';cur.style.top=(innerHeight+40)+'px';
+  await w(900);
+  stx.textContent='AI mengimbas SISPAA · JKKP · PERKESO · media sosial…';sc.className='scan on';
+  await w(1800);
+  stx.textContent='Corak luar biasa dikesan — Johor';sc.className='scan on red';
+  makeHot();
+  FEED.unshift({hs:'jhr',sev:'krit',loc:'Johor Bahru, Johor',t:'baru sahaja',tx:'23 aduan gaji tertunggak terhadap 4 majikan berkaitan di Johor dalam 14 hari',ruj:'23 aduan SISPAA, 2 laporan JKKP, 41 sebutan media sosial'});
+  renderFeed(true);$('#feed').scrollTop=0;
+  bumpKPI(1,38,'10 kritikal / tinggi');await w(250);bumpKPI(2,6,'4 Semenanjung · 2 Borneo');await w(250);bumpKPI(3,12,'▲ 4 dalam 30 hari');
+  await w(900);
+  stx.textContent='Zum ke kelompok JHR-01…';
+  await animateView(JOHOR,1800);
+  if(t!==token)throw 'cancel';
+  stx.textContent='4 majikan dipautkan oleh AI';
+  await w(1000);
+  const card=$('#feed .fd.krit');
+  moveCur(card,card.offsetWidth*0.4,card.offsetHeight*0.5);await w(950);
+  clickCur();await w(250);
+  openDetail('jhr',true);sc.className='scan';
+  await w(700);
+  const th=$('#think'),thtx=$('#thtx');
+  const reveal=async(id,label,pause)=>{thtx.textContent=label;th.classList.remove('off');await w(pause||650);th.classList.add('off');const s=$('#'+id);s.classList.remove('pend');s.classList.add('show');
+   const top=s.offsetTop-dw.querySelector('.dwh').offsetHeight-10;if(top>dw.scrollTop)dw.scrollTo({top,behavior:'smooth'});};
+  await reveal('s1','AI menggabungkan isyarat daripada 4 sumber…',600);
+  await w(1100);
+  await reveal('s2','AI memadankan entiti: pengarah, kontraktor, alamat…',800);
+  await w(1900);
+  await reveal('s3','AI membina garis masa aduan…',500);
+  await w(1300);
+  await reveal('s4','AI menyemak petunjuk buruh paksa ILO…',600);
+  await w(400);
+  for(const li of $$('#ilo li')){const y=li.dataset.y==='1';li.className=y?'yes':'no';li.querySelector('.bx').textContent=y?'✔':'–';await w(y?600:300);}
+  $('#ilosum').style.visibility='visible';
+  await w(1000);
+  await reveal('s5','AI menjana penjelasan…',600);
+  await w(300);finishVisuals();
+  await w(2000);
+  await reveal('s6','AI mencadangkan tindakan…',600);
+  await w(1200);
+  th.classList.add('off');const s7=$('#s7');s7.classList.remove('pend');s7.classList.add('show');
+  dw.scrollTo({top:dw.scrollHeight,behavior:'smooth'});
+  await w(900);
+  const bok=$('#bok');moveCur(bok);bok.classList.add('glow');
+  await w(1500);
+  clickCur();await w(200);
+  await confirmOp('jhr',w);
+  await w(1800);
+  cur.style.left=(innerWidth+60)+'px';
+ }catch(e){if(e!=='cancel')console.error(e);}
+ finally{if(t===token){running=false;$('#play').classList.remove('busy');}}
+}
+$('#play').addEventListener('click',play);
+
+init();
+})();
+</script>
+</body></html>
