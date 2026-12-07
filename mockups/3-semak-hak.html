@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ms"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semak Hak Saya – KESUMA AI (Prototaip)</title>
+<link rel="stylesheet" href="assets/kesuma.css">
+<style>
+body{padding-bottom:70px}
+.intro{background:linear-gradient(120deg,#0d1f5c,#244080 60%,#2f5fd0);color:#fff}
+.intro .k-wrap{padding-top:16px;padding-bottom:16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.intro p{font-size:15px;opacity:.95;flex:1;min-width:260px}
+.intro .k-ai{background:#ffffff22;color:#fff}
+.intro .trust{display:flex;gap:8px;flex-wrap:wrap}
+.intro .trust span{font-size:12px;font-weight:700;background:#ffffff1a;border:1px solid #ffffff33;padding:4px 10px;border-radius:999px}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;align-items:start}
+#side{position:sticky;top:16px}
+
+/* Wizard */
+#wizard{padding:0;overflow:hidden;min-height:520px;display:flex;flex-direction:column}
+.wz-top{padding:18px 24px 14px;border-bottom:1px solid var(--line);background:#fbfcff}
+.wz-steps{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:13px;color:var(--mut);font-weight:700}
+.wz-steps b{color:var(--ft)}
+.bar{height:8px;background:#e8ecf6;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--pink));border-radius:99px;transition:width .5s cubic-bezier(.4,.1,.2,1)}
+.dots{display:flex;gap:6px;margin-top:10px}
+.dots span{flex:1;font-size:11px;color:#9aa6c4;font-weight:700;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dots span.on{color:var(--blue)}.dots span.done{color:var(--ok)}
+.wz-body{padding:26px 24px 22px;flex:1;display:flex;flex-direction:column}
+.qn{font-size:12px;font-weight:800;color:var(--pink);letter-spacing:.08em;text-transform:uppercase}
+.qt{font-size:26px;font-weight:800;color:var(--ft);margin:4px 0 4px;line-height:1.2}
+.qh{color:var(--mut);font-size:14px;margin-bottom:18px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.opts.two{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.opt{position:relative;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:12px;align-items:center;transition:border-color .15s,transform .12s,box-shadow .15s,background .15s;min-height:78px}
+.opt:hover{border-color:#a9bcf0;transform:translateY(-2px);box-shadow:0 8px 20px #12306b14}
+.opt .ic{width:46px;height:46px;flex:none;border-radius:12px;background:#eef2fc;display:grid;place-items:center;font-size:24px}
+.opt b{display:block;font-size:15.5px;color:var(--ft)}
+.opt small{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
+.opt.sel{border-color:var(--blue);background:#f1f5ff;box-shadow:0 0 0 3px #1a4fd122}
+.opt.sel .ic{background:var(--blue);filter:none}
+.opt:after{content:"✓";position:absolute;top:8px;right:10px;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center;transform:scale(0);transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.opt.sel:after{transform:scale(1)}
+.opt.press{animation:press .35s ease}
+@keyframes press{40%{transform:scale(.96)}}
+.multi .opt:after{border-radius:6px}
+.wz-nav{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.back{background:none;border:0;color:var(--mut);font-weight:700;font-size:14px;padding:8px 4px}
+.back:hover{color:var(--ft)}
+.k-btn[disabled]{opacity:.45;cursor:not-allowed;filter:none}
+.hint{font-size:12.5px;color:var(--mut)}
+
+/* Intro screen */
+.start-hero h2{font-size:28px;color:var(--ft);font-weight:800;line-height:1.2}
+.start-hero p{color:var(--mut);margin:6px 0 20px;font-size:15px}
+.paths{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;align-items:start}
+.path{border:2px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;background:#fff}
+.path h3{font-size:18px;color:var(--ft)}
+.path p{font-size:13.5px;color:var(--mut)}
+.path .big{font-size:34px}
+.path.main{background:linear-gradient(160deg,#f3f6ff,#fff);border-color:#c9d6f7}
+.path textarea{width:100%;min-height:96px;resize:vertical;border:1.5px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:14px;color:var(--ink);background:#fbfcff}
+.path textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px #1a4fd122}
+.linkbtn{background:none;border:0;color:var(--blue);font-weight:700;font-size:13px;padding:0}
+.parse{margin-top:4px;border-radius:12px;background:#f7f1fd;border:1px solid #e6d5f7;padding:12px;font-size:13.5px}
+.parse .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.parse .chips span{background:#fff;border:1px solid #e0cff5;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:700;color:#4a2a7a;animation:kf .35s ease both}
+.parse .chips span.miss{color:var(--mut);border-style:dashed;font-weight:400}
+
+/* Generating */
+.gen{max-width:520px;margin:20px auto;text-align:center;width:100%}
+.orb{width:84px;height:84px;margin:0 auto 16px;border-radius:50%;background:conic-gradient(from 0deg,#7b2cbf,#1a4fd1,#e91e63,#7b2cbf);animation:spin 1.6s linear infinite;display:grid;place-items:center}
+.orb:after{content:"✦";width:66px;height:66px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:28px;color:#7b2cbf;animation:spin 1.6s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.gen h3{font-size:22px;color:var(--ft)}
+.gen ul{list-style:none;text-align:left;margin:18px 0 0;display:flex;flex-direction:column;gap:8px}
+.gen li{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:10px;background:#f6f8fc;color:#9aa6c4;font-size:14px;font-weight:700;transition:all .3s}
+.gen li i{width:22px;height:22px;flex:none;border-radius:50%;border:2px solid #cdd5e6;display:grid;place-items:center;font-style:normal;font-size:12px}
+.gen li.on{color:var(--ft);background:#eef3ff}
+.gen li.on i{border-color:var(--blue);border-top-color:transparent;animation:spin .8s linear infinite}
+.gen li.done{color:var(--ok);background:#eaf7f0}
+.gen li.done i{border-color:var(--ok);background:var(--ok);color:#fff;animation:none}
+
+/* Side profile */
+.prof{padding:0;overflow:hidden}
+.prof-hd{background:linear-gradient(135deg,#12306b,#244080);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:center}
+.av{width:44px;height:44px;border-radius:50%;background:#ffffff22;border:2px solid #ffffff55;display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
+.prof-hd small{display:block;font-size:11px;opacity:.8;letter-spacing:.05em;text-transform:uppercase}
+.prof-hd b{font-size:16px}
+.prof-hd em{display:block;font-style:normal;font-size:12px;opacity:.85}
+.rows{padding:8px 18px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.row:last-child{border-bottom:0}
+.row span{color:var(--mut)}
+.row b{text-align:right;color:#b7c0d6;font-weight:700}
+.row b.v{color:var(--ft)}
+.row b.flash{animation:fl .9s ease}
+@keyframes fl{0%{background:#ffe98a}100%{background:transparent}}
+.ai-box{margin:4px 14px 14px;border-radius:12px;padding:12px 14px;background:#f7f1fd;border:1px solid #e6d5f7;font-size:13.5px;transition:background .3s,border-color .3s}
+.ai-box .hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;gap:8px}
+.ai-box .st{font-size:11.5px;color:#7b2cbf;font-weight:700}
+.ai-box p{min-height:38px;color:#2c2140}
+.ai-box.ok{background:#ecf8f1;border-color:#bfe6cf}
+.ai-box.warn{background:#fff7e6;border-color:#f6d999}
+.ai-box.bad{background:#fdeeee;border-color:#f3c0c0}
+.laws{padding:0 18px 16px}
+.laws small{display:block;font-size:11px;font-weight:800;color:var(--mut);letter-spacing:.05em;margin-bottom:6px}
+.laws div{display:flex;flex-wrap:wrap;gap:6px}
+.laws .k-chip{animation:kf .35s ease both}
+.laws .none{font-size:12.5px;color:#9aa6c4}
+
+/* Report */
+#reportWrap{display:none}
+.rep{background:#fff;border-radius:6px;box-shadow:0 10px 40px #12306b26;border-top:8px solid var(--hd);padding:30px 34px;position:relative}
+.rep:before{content:"";position:absolute;inset:0;border-radius:6px;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 31px,#f4f6fb 31px 32px);opacity:.0}
+.rep-hd{display:flex;gap:14px;align-items:center;padding-bottom:16px;border-bottom:2px solid var(--ft)}
+.rep-hd .k-crest{width:40px;height:35px}
+.rep-hd small{display:block;font-size:11px;letter-spacing:.08em;color:var(--mut);font-weight:700}
+.rep-hd h2{font-size:24px;color:var(--ft);line-height:1.2}
+.rep-meta{margin-left:auto;text-align:right;font-size:12px;color:var(--mut);line-height:1.6}
+.rep-meta b{color:var(--ink)}
+.rep-prof{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0}
+.rep-prof div{background:#f6f8fc;border-radius:8px;padding:8px 10px;font-size:12.5px;font-weight:700;color:var(--ft)}
+.rep-prof small{display:block;font-size:10.5px;color:var(--mut);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.banner{display:flex;gap:12px;align-items:center;border-radius:12px;padding:14px 18px;font-weight:800;font-size:17px;margin-bottom:10px}
+.banner .em{font-size:26px}
+.banner small{display:block;font-weight:400;font-size:13px;margin-top:2px}
+.banner.ok{background:#e6f6ed;color:#11653a;border:1.5px solid #9fd8b8}
+.banner.bad{background:#fdecec;color:#a51f1f;border:1.5px solid #f0b1b1}
+.ai-sum{background:#f7f1fd;border-radius:12px;padding:12px 16px;font-size:14.5px;margin:12px 0 18px;color:#2c2140;line-height:1.55}
+.ai-sum .k-ai{margin-right:6px}
+.secs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sec{border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:12px;padding:16px 18px;background:#fff}
+.sec.wide{grid-column:1/-1}
+.sec h3{display:flex;gap:10px;align-items:center;font-size:16px;color:var(--ft);margin-bottom:8px}
+.sec h3 .si{width:34px;height:34px;border-radius:10px;background:#eef2fc;display:grid;place-items:center;font-size:18px;flex:none}
+.sec p{font-size:14px;margin-bottom:8px}
+.sec ul,.sec ol{margin:6px 0 4px 20px;font-size:13.5px}
+.sec li{margin:3px 0}
+.sec.green{border-left-color:var(--ok)}.sec.green .si{background:#e3f6ec}
+.sec.purple{border-left-color:#7b2cbf}.sec.purple .si{background:#f1e6fb}
+.sec.amber{border-left-color:var(--warn);background:#fffaf0}.sec.amber .si{background:#fff0cc}
+.sec.amber h3{color:#8a5600}
+.sec.red{border-left-color:var(--bad)}.sec.red .si{background:#fde6e6}
+.steps3{list-style:none;margin:8px 0!important;display:flex;flex-direction:column;gap:8px}
+.steps3 li{display:flex;gap:10px;align-items:flex-start;margin:0!important}
+.steps3 li>b{width:24px;height:24px;flex:none;border-radius:50%;background:var(--ft);color:#fff;display:grid;place-items:center;font-size:12px}
+.evid{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.evid span{font-size:12.5px;background:#f6f8fc;border:1px solid var(--line);border-radius:8px;padding:5px 9px}
+.rates{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.rates div{text-align:center;border-radius:10px;background:#f1f5ff;padding:10px 6px;font-size:12px;color:var(--mut);font-weight:700}
+.rates b{display:block;font-size:24px;color:var(--blue)}
+.alert{border-radius:10px;padding:10px 12px;font-size:13.5px;font-weight:700;margin:8px 0}
+.alert.warn{background:#fff3dc;color:#8a5600}
+.alert.bad{background:#fdeaea;color:#a51f1f}
+.next{margin-top:18px;border-radius:14px;background:linear-gradient(120deg,#12306b,#244080);color:#fff;padding:18px 20px}
+.next h3{font-size:16px;margin-bottom:10px}
+.next div{display:flex;gap:10px;flex-wrap:wrap}
+.next .k-btn{background:#fff;color:var(--ft)}
+.next .k-btn.pink{background:var(--pink);color:#fff}
+.rep-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.k-btn.wa{background:#1fa855}
+.k-btn.soft{background:#eef2fc;color:var(--ft)}
+.disc{margin-top:16px;font-size:12px;color:var(--mut);border-top:1px solid var(--line);padding-top:10px}
+.disc b{color:var(--ink)}
+.stag{animation:kf .5s ease both}
+
+/* Demo caption, cursor, toast */
+#caption{display:none;margin-bottom:12px;background:#071440;color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;align-items:center;gap:10px}
+#caption.on{display:flex;animation:kf .4s ease both}
+#caption .rec{width:9px;height:9px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 0 #ff4d6d;animation:rec 1.4s infinite}
+@keyframes rec{70%{box-shadow:0 0 0 8px #ff4d6d00}}
+#caption em{font-style:normal;opacity:.75;margin-left:auto;font-size:12px}
+#cursor{position:fixed;left:-60px;top:-60px;z-index:200;pointer-events:none;width:30px;height:30px;transition:left .6s cubic-bezier(.5,.05,.25,1),top .6s cubic-bezier(.5,.05,.25,1),opacity .3s;opacity:0;filter:drop-shadow(0 3px 6px #0005)}
+#cursor.on{opacity:1}
+#cursor .rip{position:absolute;left:-14px;top:-14px;width:30px;height:30px;border-radius:50%;background:#e91e6366;transform:scale(0)}
+#cursor.click .rip{animation:rip .45s ease}
+@keyframes rip{0%{transform:scale(0);opacity:1}100%{transform:scale(2);opacity:0}}
+#toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:#1d2433;color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;transition:all .3s;z-index:150;pointer-events:none;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#play.busy{opacity:.75;cursor:default}
+
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr) 300px}.rep-prof{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr}
+  #side{position:static}
+  .paths{grid-template-columns:1fr}
+  .secs{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .qt{font-size:21px}.start-hero h2{font-size:22px}
+  .wz-body{padding:20px 16px}.wz-top{padding:14px 16px}
+  .opts,.opts.two{grid-template-columns:1fr}
+  .opt{min-height:64px;padding:12px}
+  .dots{display:none}
+  .rep{padding:20px 16px}
+  .rep-hd{flex-wrap:wrap}.rep-meta{margin-left:0;text-align:left;width:100%}
+  .rep-hd h2{font-size:20px}
+  .rep-prof{grid-template-columns:1fr 1fr}
+  .banner{font-size:15px;padding:12px 14px}
+  .intro .trust{display:none}
+  .k-demo{right:10px;bottom:10px}
+  .k-demo .k-btn{padding:10px 14px;font-size:13px}
+}
+
+@media print{
+  @page{margin:12mm}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;padding:0}
+  .k-bar,.k-hd,.intro,.k-demo,.k-foot,#side,#wizard,#caption,#cursor,#toast,.no-print{display:none!important}
+  .k-wrap{padding:0;max-width:none}
+  .layout{display:block}
+  #reportWrap{display:block!important}
+  .rep{box-shadow:none;border-radius:0;padding:0;border-top:6px solid var(--hd)}
+  .rep-hd{padding-top:10px}
+  .secs{grid-template-columns:1fr 1fr}
+  .sec,.banner,.next{break-inside:avoid}
+  .stag{animation:none!important}
+  .next .k-btn{border:1px solid #fff}
+}
+</style></head><body>
+<div class="k-bar"><a href="index.html">‹ Semua demo</a><span class="k-proto">PROTOTAIP – BUKAN SISTEM RASMI</span></div>
+<div class="k-hd"><div class="k-crest"></div><div><small>KEMENTERIAN SUMBER MANUSIA</small><b>KESUMA AI</b></div><div class="k-title"><small>Demo 03</small><b>Semak Hak Saya</b></div></div>
+
+<div class="intro"><div class="k-wrap">
+  <span class="k-ai">AI</span>
+  <p>Jawab 5 soalan ringkas — AI menilai status pekerjaan anda dan menjana <b>Laporan Hak Saya</b> dalam bahasa mudah, lengkap dengan rujukan akta.</p>
+  <div class="trust"><span>⏱ ~2 minit</span><span>🔒 Tiada log masuk</span><span>📎 Rujukan setiap jawapan</span></div>
+</div></div>
+
+<main class="k-wrap">
+  <div class="layout">
+    <section>
+      <div id="caption"><span class="rec"></span><span id="capText"></span><em>Demo berskrip</em></div>
+      <div id="wizard" class="k-card">
+        <div class="wz-top" id="wzTop">
+          <div class="wz-steps"><span id="stepLbl"><b>Mula</b></span><span id="pct">0%</span></div>
+          <div class="bar"><i id="barFill"></i></div>
+          <div class="dots" id="dots"></div>
+        </div>
+        <div class="wz-body" id="wzBody"></div>
+      </div>
+      <div id="reportWrap"></div>
+    </section>
+
+    <aside id="side">
+      <div class="k-card prof">
+        <div class="prof-hd"><div class="av" id="av">?</div><div><small>Profil anda</small><b id="pName">Pengguna tetamu</b><em id="pSub">Dibina daripada jawapan anda</em></div></div>
+        <div class="rows" id="rows"></div>
+        <div class="ai-box" id="aiBox">
+          <div class="hd"><span class="k-ai">AI</span><span class="st" id="aiSt">Menunggu jawapan…</span></div>
+          <p id="aiTxt">Saya akan menilai hak anda selepas setiap jawapan.</p>
+        </div>
+        <div class="laws"><small>AKTA BERKAITAN</small><div id="laws"><span class="none">Belum dikenal pasti</span></div></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<div class="k-foot">Mock-up cadangan · Data rekaan · Bukan laman rasmi Kementerian Sumber Manusia</div>
+<div class="k-demo"><button class="k-btn ghost" id="reset">↺ Set semula</button><button class="k-btn pink" id="play">▶ Main Demo</button></div>
+<div id="cursor"><span class="rip"></span><svg viewBox="0 0 24 24" width="30" height="30"><path d="M4 2l15 9.5-6.6 1.3 3.9 7.4-2.8 1.5-3.9-7.5L4 19z" fill="#fff" stroke="#071440" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+<div id="toast"></div>
+
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+
+/* ---------- Data ---------- */
+const Q=[
+ {id:'jenis',lbl:'Jenis kerja',t:'Apakah jenis kerja anda?',h:'Pilih yang paling hampir dengan kerja utama anda.',opts:[
+  {v:'tetap',ic:'🏢',b:'Pekerja tetap',s:'Bergaji bulanan, majikan tetap'},
+  {v:'kontrak',ic:'📝',b:'Kontrak',s:'Untuk tempoh atau projek tertentu'},
+  {v:'food',ic:'🛵',b:'Penghantar makanan',s:'Rider / penghantar pesanan'},
+  {v:'ehail',ic:'🚗',b:'Pemandu e-hailing',s:'Membawa penumpang melalui aplikasi'},
+  {v:'asing',ic:'🌏',b:'Pekerja asing',s:'Bekerja dengan permit kerja'},
+  {v:'lain',ic:'✳️',b:'Lain-lain',s:'Bebas, sambilan, dan lain-lain'}]},
+ {id:'tugasan',lbl:'Cara dapat tugasan',t:'Bagaimana anda mendapat tugasan?',h:'Ini membantu menentukan sama ada anda pekerja gig atau pekerja biasa.',two:1,opts:[
+  {v:'app',ic:'📱',b:'Melalui aplikasi platform',s:'Tugasan diagihkan oleh aplikasi'},
+  {v:'majikan',ic:'🤝',b:'Daripada majikan terus',s:'Penyelia atau majikan memberi arahan'}]},
+ {id:'jam',lbl:'Jam seminggu',t:'Berapa lama anda bekerja seminggu?',h:'Anggaran purata pun memadai.',opts:[
+  {v:'lt20',ic:'🌙',b:'Kurang 20 jam',s:'Sambilan / masa lapang'},
+  {v:'mid',ic:'☀️',b:'20–45 jam',s:'Masa penuh biasa'},
+  {v:'gt45',ic:'🔥',b:'Lebih 45 jam',s:'Kerap bekerja lebih masa'}]},
+ {id:'gaji',lbl:'Pendapatan',t:'Purata pendapatan sebulan?',h:'Selepas tolak kos (cth. minyak), jika ada. Data tidak disimpan.',opts:[
+  {v:'low',ic:'🪙',b:'Bawah RM1,700',s:'Kurang daripada RM1,700'},
+  {v:'mid',ic:'💵',b:'RM1,700 – RM4,000',s:'Julat pertengahan'},
+  {v:'high',ic:'💼',b:'Lebih RM4,000',s:'Melebihi RM4,000'}]},
+ {id:'topik',lbl:'Ingin tahu',t:'Apa yang anda ingin tahu?',h:'Pilih satu atau lebih — laporan akan fokus pada topik ini.',multi:1,two:1,opts:[
+  {v:'acc',ic:'🩹',b:'Perlindungan kemalangan',s:'Jika cedera semasa bekerja'},
+  {v:'pay',ic:'💰',b:'Pendapatan & bayaran',s:'Kadar, potongan, gaji lewat'},
+  {v:'deact',ic:'🚫',b:'Apa jika akaun dinyahaktif',s:'Atau diberhentikan kerja'},
+  {v:'claim',ic:'⚖️',b:'Cara buat tuntutan',s:'Langkah & bukti yang perlu disimpan'}]}
+];
+const short={jenis:{tetap:'Pekerja tetap',kontrak:'Kontrak',food:'Penghantar makanan',ehail:'Pemandu e-hailing',asing:'Pekerja asing',lain:'Lain-lain'},
+ tugasan:{app:'Aplikasi platform',majikan:'Majikan terus'},jam:{lt20:'< 20 jam',mid:'20–45 jam',gt45:'> 45 jam'},
+ gaji:{low:'< RM1,700',mid:'RM1,700–4,000',high:'> RM4,000'},
+ topik:{acc:'Kemalangan',pay:'Bayaran',deact:'Nyahaktif',claim:'Tuntutan'}};
+const MONTHS=['Januari','Februari','Mac','April','Mei','Jun','Julai','Ogos','September','Oktober','November','Disember'];
+
+/* ---------- State ---------- */
+let S, G=0, running=false, aiTok=0;
+function fresh(){S={step:0,a:{topik:[]},name:null,sub:null,parsed:false};}
+fresh();
+function wait(ms){const g=G;return new Promise((res,rej)=>setTimeout(()=>g===G?res():rej(new Error('cancel')),ms));}
+const quiet=p=>p.catch(()=>{});
+
+/* ---------- Helpers ---------- */
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('on'),2400);}
+function kind(){const a=S.a;if(a.tugasan==='app')return 'gig';if(a.tugasan==='majikan')return 'emp';if(a.jenis==='food'||a.jenis==='ehail')return 'gig?';if(a.jenis)return 'emp?';return null;}
+function lawsList(){
+ const k=kind(),a=S.a,L=[];
+ if(k==='gig'||k==='gig?'){L.push(['Akta Pekerja Gig 2025','ok']);if(k==='gig')L.push(['Akta Keselamatan Sosial Pekerjaan Sendiri 2017','']);}
+ if(k==='emp'||k==='emp?'){L.push(['Akta Kerja 1955','ok']);if(k==='emp')L.push(['Akta Keselamatan Sosial Pekerja 1969','']);}
+ if(k==='emp'&&a.gaji)L.push(['Perintah Gaji Minimum',a.gaji==='low'?'bad':'']);
+ if(k==='emp'&&a.topik.includes('deact'))L.push(['Akta Perhubungan Perusahaan 1967',''],['Akta Sistem Insurans Pekerjaan 2017','']);
+ if(k==='emp'&&a.jenis==='asing')L.push(['Akta Pasport 1966','']);
+ return L;
+}
+function renderLaws(){
+ const L=lawsList(),box=$('#laws');
+ const cur=[...box.querySelectorAll('.k-chip')].map(e=>e.textContent).join('|');
+ if(cur===L.map(l=>l[0]).join('|'))return;
+ box.innerHTML=L.length?L.map((l,i)=>`<span class="k-chip ${l[1]}" style="animation-delay:${i*80}ms">${l[0]}</span>`).join(''):'<span class="none">Belum dikenal pasti</span>';
+}
+function renderProfile(flashId){
+ $('#pName').textContent=S.name||'Pengguna tetamu';
+ $('#pSub').textContent=S.sub||'Dibina daripada jawapan anda';
+ $('#av').textContent=S.name?S.name[0]:'?';
+ $('#rows').innerHTML=Q.map(q=>{
+  let v=S.a[q.id];let txt='—';
+  if(q.multi){if(v.length)txt=v.map(x=>short.topik[x]).join(', ');}
+  else if(v)txt=short[q.id][v];
+  return `<div class="row"><span>${q.lbl}</span><b class="${txt!=='—'?'v':''} ${flashId===q.id?'flash':''}">${txt}</b></div>`;}).join('');
+ renderLaws();
+}
+async function aiSay(tone,status,text){
+ const tok=++aiTok,box=$('#aiBox'),st=$('#aiSt'),p=$('#aiTxt');
+ box.className='ai-box';st.textContent='AI sedang menilai…';
+ p.innerHTML='<span class="k-typing"><i></i><i></i><i></i></span>';
+ await wait(750);if(tok!==aiTok)return;
+ box.className='ai-box '+(tone||'');st.textContent=status;p.textContent='';
+ for(let i=0;i<text.length;i+=2){if(tok!==aiTok)return;p.textContent=text.slice(0,i+2);await wait(14);}
+}
+function assess(qid){
+ const a=S.a,k=kind(),gig=k==='gig'||k==='gig?';
+ if(qid==='jenis'){
+  const m={food:['','Penilaian awal','Kerja berasaskan platform dikesan. Jika tugasan diagih melalui aplikasi, anda mungkin pekerja gig di bawah Akta Pekerja Gig 2025.'],
+   ehail:['','Penilaian awal','Kerja berasaskan platform dikesan. Jika tugasan diagih melalui aplikasi, anda mungkin pekerja gig di bawah Akta Pekerja Gig 2025.'],
+   tetap:['ok','Penilaian awal','Berkemungkinan pekerja di bawah Akta Kerja 1955 — hak waktu kerja, cuti dan gaji minimum.'],
+   kontrak:['','Penilaian awal','Pekerja kontrak (contract of service) biasanya masih dilindungi Akta Kerja 1955. Soalan seterusnya akan mengesahkan.'],
+   asing:['ok','Penilaian awal','Akta Kerja 1955 terpakai sama rata kepada pekerja asing, termasuk gaji minimum.'],
+   lain:['','Penilaian awal','Baik — saya perlukan beberapa maklumat lagi untuk menentukan status anda.']};
+  return m[a.jenis];
+ }
+ if(qid==='tugasan'){
+  if(a.tugasan==='app')return['ok','Status dikenal pasti','Berkemungkinan pekerja gig di bawah Akta Pekerja Gig 2025.'];
+  if(a.jenis==='food'||a.jenis==='ehail')return['ok','Status dikenal pasti','Diupah terus oleh majikan — anda mungkin pekerja biasa di bawah Akta Kerja 1955, bukan pekerja gig.'];
+  return['ok','Status dikenal pasti','Hubungan majikan–pekerja. Akta Kerja 1955 berkemungkinan terpakai kepada anda.'];
+ }
+ if(qid==='jam'){
+  if(gig)return a.jam==='lt20'?['','Risiko dinilai','Kerja sambilan — perlindungan kemalangan tetap penting walaupun jam bekerja sedikit.']
+   :['','Risiko dinilai',`${a.jam==='gt45'?'Jam panjang':'Jam kerja kerap'} di jalan raya meningkatkan risiko kemalangan. Perlindungan PERKESO akan diutamakan dalam laporan.`];
+  if(a.jam==='gt45')return['warn','Perlu perhatian','Melebihi had 45 jam seminggu di bawah Akta Kerja 1955 — anda mungkin layak bayaran kerja lebih masa.'];
+  if(a.jam==='lt20')return['','Dinilai','Pekerja sambilan masih dilindungi Akta Kerja 1955, dengan hak dikira secara pro-rata.'];
+  return['ok','Dinilai','Dalam had waktu kerja 45 jam seminggu.'];
+ }
+ if(qid==='gaji'){
+  if(gig)return['','Dinilai','Pendapatan pekerja gig berubah-ubah. Simpan rekod pendapatan — ia bukti penting jika timbul pertikaian.'];
+  if(a.gaji==='low')return['bad','Amaran dikesan','Pendapatan di bawah gaji minimum RM1,700 sebulan — perkara ini akan ditanda dalam laporan anda.'];
+  if(a.gaji==='high')return['warn','Dinilai','Melebihi RM4,000 — sesetengah peruntukan (cth. kadar kerja lebih masa) mungkin tidak terpakai kecuali kerja manual.'];
+  return['ok','Dinilai','Pendapatan di atas kadar gaji minimum RM1,700 sebulan.'];
+ }
+}
+
+/* ---------- Wizard render ---------- */
+function renderTop(){
+ const st=S.step,n=Math.min(st,5);
+ $('#wzTop').style.display=st===0?'none':'';
+ const answered=Q.filter(q=>q.multi?S.a[q.id].length:S.a[q.id]).length;
+ const pct=st>=6?100:Math.round(((st-1)/5)*100);
+ $('#stepLbl').innerHTML=st>=6?'<b>Menjana laporan</b>':`Soalan <b>${n}</b> daripada 5`;
+ $('#pct').textContent=Math.max(pct,0)+'%';
+ $('#barFill').style.width=Math.max(pct,3)+'%';
+ $('#dots').innerHTML=Q.map((q,i)=>`<span class="${i+1===st?'on':(q.multi?S.a[q.id].length:S.a[q.id])&&i+1<st?'done':''}">${i+1<st?'✓ ':''}${q.lbl}</span>`).join('');
+ return answered;
+}
+function render(){
+ renderTop();
+ const b=$('#wzBody'),st=S.step;
+ if(st===0){
+  b.innerHTML=`<div class="start-hero k-fade"><h2>Ketahui hak anda sebagai pekerja — dalam 2 minit.</h2>
+  <p>Sama ada anda pekerja tetap, kontrak, pekerja asing atau pekerja gig, KESUMA AI akan terangkan hak anda dalam bahasa mudah.</p>
+  <div class="paths">
+   <div class="path main"><div class="big">📋</div><h3>Jawab 5 soalan ringkas</h3><p>Tekan sahaja jawapan — tiada perlu menaip. Sesuai di telefon.</p>
+    <div style="margin-top:auto"><button class="k-btn" id="start">Mula sekarang →</button></div></div>
+   <div class="path"><h3>✍️ Ceritakan dalam ayat sendiri</h3><p>Taip situasi anda — AI akan faham dan isi jawapan untuk anda.</p>
+    <textarea id="free" placeholder="Contoh: Saya rider hantar makanan guna app, kerja dalam 40 jam seminggu, dapat lebih kurang RM2,500 sebulan. Kalau akaun kena block macam mana?"></textarea>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><button class="linkbtn" id="sample">Guna contoh</button><button class="k-btn pink" id="parseBtn">✦ Analisis dengan AI</button></div>
+    <div id="parseOut"></div></div>
+  </div></div>`;
+  $('#start').onclick=()=>go(1);
+  $('#sample').onclick=()=>{$('#free').value='Saya rider hantar makanan guna app, kerja dalam 40 jam seminggu, dapat lebih kurang RM2,500 sebulan. Kalau akaun kena block macam mana? Nak tahu cara claim juga.';};
+  $('#parseBtn').onclick=()=>quiet(parseFree());
+  return;
+ }
+ if(st>=1&&st<=5){
+  const q=Q[st-1],val=S.a[q.id];
+  b.innerHTML=`<div class="k-fade" style="display:flex;flex-direction:column;flex:1">
+   <div class="qn">Soalan ${st} / 5</div><div class="qt">${q.t}</div><div class="qh">${q.h}</div>
+   <div class="opts ${q.two?'two':''} ${q.multi?'multi':''}">${q.opts.map(o=>`<button class="opt ${(q.multi?val.includes(o.v):val===o.v)?'sel':''}" data-v="${o.v}"><span class="ic">${o.ic}</span><span><b>${o.b}</b><small>${o.s}</small></span></button>`).join('')}</div>
+   <div class="wz-nav"><button class="back" id="back">‹ Kembali</button>
+    ${q.multi?`<span class="hint" id="cnt">${val.length} dipilih</span><button class="k-btn pink" id="gen" ${val.length?'':'disabled'}>✦ Jana Laporan Saya</button>`:(val?`<button class="k-btn ghost" id="fwd">Seterusnya →</button>`:'<span class="hint">Tekan satu jawapan untuk teruskan</span>')}
+   </div></div>`;
+  b.querySelectorAll('.opt').forEach(el=>el.onclick=()=>choose(q,el.dataset.v,el));
+  $('#back').onclick=()=>go(st-1);
+  if($('#fwd'))$('#fwd').onclick=()=>go(st+1);
+  if($('#gen'))$('#gen').onclick=()=>{if(!S.genP)S.genP=generate();quiet(S.genP);};
+ }
+}
+function go(n){S.step=n;render();
+ const w=$('#wizard').getBoundingClientRect();if(w.top<0)window.scrollTo({top:window.scrollY+w.top-16,behavior:'smooth'});}
+function choose(q,v,el){
+ if(S.step>=6)return;
+ if(q.multi){
+  const arr=S.a.topik,i=arr.indexOf(v);if(i>=0)arr.splice(i,1);else arr.push(v);
+  el.classList.toggle('sel',i<0);el.classList.remove('press');void el.offsetWidth;el.classList.add('press');
+  $('#cnt').textContent=arr.length+' dipilih';$('#gen').disabled=!arr.length;
+  renderProfile('topik');
+  const n=arr.length;
+  quiet(aiSay(n?'ok':'',n?'Fokus laporan':'Menunggu pilihan',n?`Laporan akan memberi tumpuan kepada ${n} topik: ${arr.map(x=>short.topik[x].toLowerCase()).join(', ')}.`:'Pilih sekurang-kurangnya satu topik.'));
+  return;
+ }
+ S.a[q.id]=v;
+ el.parentNode.querySelectorAll('.opt').forEach(o=>o.classList.toggle('sel',o===el));
+ el.classList.add('press');
+ renderProfile(q.id);
+ const r=assess(q.id);quiet(aiSay(r[0],r[1],r[2]));
+ const st=S.step;
+ quiet(wait(420).then(()=>{if(S.step===st)go(st+1);}));
+}
+
+/* ---------- Free text parsing (simulated AI) ---------- */
+async function parseFree(){
+ const txt=($('#free').value||'').toLowerCase(),out=$('#parseOut');
+ if(!txt.trim()){toast('Taip situasi anda dahulu, atau tekan "Guna contoh"');$('#free').focus();return;}
+ out.innerHTML='<div class="parse"><span class="k-ai">AI</span> Sedang membaca cerita anda… <span class="k-typing"><i></i><i></i><i></i></span></div>';
+ await wait(1300);
+ const a={};const has=(...w)=>w.some(x=>txt.includes(x));
+ if(has('rider','hantar makanan','penghantar','food','delivery','p-hailing'))a.jenis='food';
+ else if(has('e-hailing','ehailing','pemandu','driver','grab'))a.jenis='ehail';
+ else if(has('asing','foreign','permit','pati'))a.jenis='asing';
+ else if(has('kontrak','contract'))a.jenis='kontrak';
+ else if(has('tetap','permanent','kilang','pejabat','kerani'))a.jenis='tetap';
+ if(has('app','aplikasi','platform'))a.tugasan='app';else if(has('majikan','boss','bos','penyelia','syarikat','supervisor'))a.tugasan='majikan';
+ const jm=txt.match(/(\d{1,3})\s*(jam|hours|hrs|j\b)/);if(jm){const h=+jm[1];a.jam=h<20?'lt20':h>45?'gt45':'mid';}
+ const rm=txt.match(/rm\s?([\d,\.]+)\s*(k\b)?/);if(rm){let n=parseFloat(rm[1].replace(/,/g,''));if(rm[2])n*=1000;if(n<1700)a.gaji='low';else if(n>4000)a.gaji='high';else a.gaji='mid';}
+ const t=[];if(has('kemalangan','accident','cedera','jatuh','langgar'))t.push('acc');if(has('bayar','pendapatan','gaji','potong','pay'))t.push('pay');
+ if(has('block','nyahaktif','deactiv','gantung',' ban ','banned','buang kerja','pecat'))t.push('deact');if(has('claim','tuntut','saman','aduan','tribunal'))t.push('claim');
+ Object.assign(S.a,a);S.a.topik=t;S.parsed=true;renderProfile();
+ const chips=Q.map(q=>{const v=q.multi?(t.length?t.map(x=>short.topik[x]).join(', '):null):(a[q.id]?short[q.id][a[q.id]]:null);
+  return v?`<span>✓ ${q.lbl}: ${v}</span>`:`<span class="miss">? ${q.lbl}</span>`;});
+ chips.forEach((c,i)=>chips[i]=c.replace('<span','<span style="animation-delay:'+i*110+'ms"'));
+ const first=Q.findIndex(q=>q.multi?!S.a.topik.length:!S.a[q.id]);
+ out.innerHTML=`<div class="parse"><span class="k-ai">AI faham</span><div class="chips">${chips.join('')}</div>
+  <button class="k-btn" id="cont">${first<0?'Semak & jana laporan →':'Teruskan ke soalan '+(first+1)+' →'}</button></div>`;
+ $('#cont').onclick=()=>go(first<0?5:first+1);
+ const k=kind();
+ quiet(aiSay(k?'ok':'',k?'Cerita dianalisis':'Perlu maklumat lanjut',k==='gig'?'Berkemungkinan pekerja gig di bawah Akta Pekerja Gig 2025. Sila sahkan jawapan yang selebihnya.':k?'Berkemungkinan dilindungi Akta Kerja 1955. Sila lengkapkan jawapan yang tertinggal.':'Saya belum pasti jenis kerja anda — sila jawab beberapa soalan ringkas.'));
+}
+
+/* ---------- Generation ---------- */
+async function generate(){
+ if(S.step>=6)return;
+ if(!S.a.topik.length)S.a.topik=['acc','pay','deact','claim'];
+ S.step=6;renderTop();
+ const gig=kind()==='gig'||kind()==='gig?';
+ const steps=['Menganalisis profil pekerjaan anda',gig?'Menentukan status di bawah Akta Pekerja Gig 2025':'Menentukan status di bawah Akta Kerja 1955',`Menyemak ${lawsList().length+1} akta & peraturan berkaitan`,'Menulis penjelasan dalam bahasa mudah'];
+ $('#wzBody').innerHTML=`<div class="gen k-fade"><div class="orb"></div><h3>Menjana laporan anda…</h3><p class="k-sub">KESUMA AI sedang memadankan jawapan anda dengan undang-undang buruh Malaysia.</p>
+  <ul>${steps.map(s=>`<li><i></i>${s}</li>`).join('')}</ul></div>`;
+ quiet(aiSay('','Menjana laporan','Memadankan profil anda dengan peruntukan akta yang berkaitan…'));
+ const lis=[...document.querySelectorAll('.gen li')];
+ for(let i=0;i<lis.length;i++){
+  lis[i].classList.add('on');$('#barFill').style.width=(80+i*5)+'%';$('#pct').textContent=(80+i*5)+'%';
+  await wait(720);lis[i].classList.remove('on');lis[i].classList.add('done');lis[i].querySelector('i').textContent='✓';
+ }
+ $('#barFill').style.width='100%';$('#pct').textContent='100%';
+ await wait(400);
+ S.step=7;showReport();
+}
+
+/* ---------- Report ---------- */
+function sec(cls,ic,title,body,ruj){return `<div class="sec ${cls}"><h3><span class="si">${ic}</span>${title}</h3>${body}<div class="k-ruj">${ruj}</div></div>`;}
+function buildReport(){
+ const a=S.a,T=a.topik,gig=kind()==='gig'||kind()==='gig?',nm=S.name;
+ const d=new Date(),date=`${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+ const ref=`KSM-HAK-${String(d.getFullYear()).slice(2)}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}-0427`;
+ let banners='',sum='',secs=[],next='';
+ if(gig){
+  banners=`<div class="banner ok"><span class="em">✅</span><div>Anda berkemungkinan dilindungi sebagai Pekerja Gig di bawah Akta Pekerja Gig 2025<small>Kerana anda menerima tugasan melalui aplikasi platform dan dibayar mengikut tugasan.</small></div></div>`;
+  sum=`${nm?nm+', sebagai':'Sebagai'} ${(short.jenis[a.jenis]||'pekerja').toLowerCase()} yang menerima tugasan melalui aplikasi, anda berkemungkinan pekerja gig. Perkara paling penting untuk anda: pastikan caruman PERKESO anda aktif, simpan bukti komunikasi dengan platform, dan ketahui bahawa pertikaian boleh dibawa ke Tribunal Pekerja Gig.`;
+  if(T.includes('acc'))secs.push(sec('green','🛡️','Perlindungan keselamatan sosial (PERKESO)',
+   `<p>Sebagai pekerja gig, anda dilindungi di bawah <b>Skim Keselamatan Sosial Pekerjaan Sendiri (SKSPS)</b> PERKESO. Di bawah Akta Pekerja Gig 2025, caruman keselamatan sosial dipotong daripada pendapatan anda dan diremitkan oleh penyedia platform.</p>
+   <ul><li><b>Kemalangan semasa bekerja</b> — termasuk semasa membuat penghantaran</li><li><b>Hilang upaya</b> sementara atau kekal</li><li>Rawatan perubatan &amp; pemulihan</li><li>Faedah orang tanggungan</li></ul>`,
+   'Akta Keselamatan Sosial Pekerjaan Sendiri 2017 (SKSPS, PERKESO); Akta Pekerja Gig 2025'));
+  if(T.includes('pay'))secs.push(sec('','💰','Pendapatan &amp; bayaran',
+   `<p>Akta Pekerja Gig 2025 menekankan <b>ketelusan</b> antara platform dan pekerja gig — termasuk maklumat jelas tentang cara kadar bayaran dikira dan apa-apa potongan yang dibuat.</p>
+   <ul><li>Minta penjelasan jika bayaran tidak tepat</li><li>Semak potongan caruman dalam penyata anda</li><li>Simpan penyata pendapatan mingguan</li></ul>`,
+   'Akta Pekerja Gig 2025 — peruntukan berkaitan perjanjian perkhidmatan &amp; pendapatan'));
+  if(T.includes('deact'))secs.push(sec('purple','🚫','Perlindungan jika akaun dinyahaktif',
+   `<p>Platform tidak sepatutnya menyahaktifkan akaun anda secara sewenang-wenang. Akta Pekerja Gig 2025 menetapkan prinsip <b>proses yang adil</b> — anda berhak dimaklumkan sebab penyahaktifan dan diberi peluang memberi penjelasan atau memohon semakan.</p>
+   <ul><li>Minta sebab penyahaktifan <b>secara bertulis</b></li><li>Beri penjelasan dalam tempoh yang ditetapkan</li><li>Jangan padam mesej atau e-mel daripada platform</li></ul>`,
+   'Akta Pekerja Gig 2025 — peruntukan berkaitan penamatan &amp; penggantungan perjanjian perkhidmatan'));
+  if(T.includes('claim'))secs.push(sec('wide','⚖️','Cara membuat tuntutan',
+   `<ol class="steps3"><li><b>1</b><span>Cuba selesaikan dahulu melalui <b>saluran aduan dalaman</b> platform.</span></li><li><b>2</b><span>Jika tidak selesai, failkan pertikaian kepada <b>Tribunal Pekerja Gig</b>.</span></li><li><b>3</b><span>Hadir pendengaran — Tribunal akan mendengar kedua-dua pihak dan membuat keputusan.</span></li></ol>
+   <p style="margin:10px 0 0"><b>Bukti yang perlu disimpan:</b></p><div class="evid"><span>📊 Rekod pendapatan &amp; penyata bayaran</span><span>📸 Tangkap layar komunikasi platform</span><span>📧 Notis penyahaktifan / e-mel</span><span>🗺️ Log pesanan &amp; perjalanan</span></div>`,
+   'Akta Pekerja Gig 2025 — Tribunal Pekerja Gig'));
+  secs.push(sec('amber wide','⚠️','Hak yang TIDAK terpakai kepada anda',
+   `<p>Kami jujur tentang had perlindungan anda, supaya anda tidak tersalah faham:</p>
+   <ul><li><b>Kadar kerja lebih masa</b> (1.5x / 2x / 3x) dan had 45 jam seminggu di bawah Akta Kerja 1955 secara amnya terpakai kepada <i>pekerja</i> (employee), bukan pekerja platform.</li>
+   <li><b>Cuti tahunan &amp; cuti sakit berbayar</b> di bawah Akta Kerja 1955 biasanya tidak terpakai.</li>
+   <li><b>Sistem Insurans Pekerjaan (SIP)</b> adalah untuk pekerja yang hilang pekerjaan — bukan untuk pekerja gig.</li></ul>`,
+   'Akta Kerja 1955; Akta Sistem Insurans Pekerjaan 2017'));
+  next=`<button class="k-btn pink" data-go="Portal PERKESO – pendaftaran caruman">Daftar caruman PERKESO →</button><button class="k-btn" data-go="Borang tuntutan Tribunal Pekerja Gig">Mula tuntutan di Tribunal →</button><button class="k-btn" data-go="KESUMA AI (Demo 01)">Tanya KESUMA AI →</button>`;
+ } else {
+  const low=a.gaji==='low',long=a.jam==='gt45',high=a.gaji==='high';
+  banners=`<div class="banner ok"><span class="em">✅</span><div>Anda berkemungkinan dilindungi sebagai pekerja di bawah Akta Kerja 1955<small>Kerana anda menerima arahan dan gaji terus daripada majikan.</small></div></div>`;
+  if(low)banners+=`<div class="banner bad"><span class="em">⛔</span><div>Pendapatan anda mungkin di bawah gaji minimum<small>Gaji minimum ialah RM1,700 sebulan. Anda melaporkan kurang daripada jumlah ini.</small></div></div>`;
+  sum=`${nm?nm+', berdasarkan':'Berdasarkan'} jawapan anda, anda berkemungkinan pekerja di bawah Akta Kerja 1955.${long?' Anda bekerja melebihi had 45 jam seminggu, jadi jam tambahan sepatutnya dibayar pada kadar kerja lebih masa.':''}${low?' Pendapatan anda juga mungkin di bawah gaji minimum — ini perkara yang boleh diadukan kepada Jabatan Tenaga Kerja (JTK).':''}${!long&&!low?' Hak utama anda termasuk had waktu kerja, gaji minimum dan perlindungan PERKESO.':''}`;
+  secs.push(sec(long?'amber':'','🕘','Waktu kerja &amp; kerja lebih masa',
+   `<p>Had waktu kerja biasa ialah <b>45 jam seminggu</b>. Kerja melebihi had ini adalah kerja lebih masa dan mesti dibayar pada kadar lebih tinggi:</p>
+   <div class="rates"><div><b>1.5x</b>Hari biasa</div><div><b>2x</b>Hari rehat</div><div><b>3x</b>Cuti umum</div></div>
+   ${long?'<div class="alert warn">⚠ Anda melaporkan lebih 45 jam seminggu — semak slip gaji anda untuk bayaran kerja lebih masa.</div>':''}`,
+   'Akta Kerja 1955 (pindaan 2022) — peruntukan waktu kerja &amp; kerja lebih masa'));
+  secs.push(sec(low?'red':'green','💵','Gaji minimum',
+   `<p>Gaji minimum ialah <b>RM1,700 sebulan</b> dan terpakai kepada pekerja tempatan dan asing.</p>
+   ${low?'<div class="alert bad">⛔ Pendapatan anda mungkin di bawah gaji minimum. Majikan yang membayar di bawah kadar ini boleh dikenakan tindakan.</div>':'<p class="hint">Pendapatan yang anda laporkan berada pada atau melebihi kadar ini.</p>'}`,
+   'Akta Majlis Perundingan Gaji Negara 2011; Perintah Gaji Minimum 2024'));
+  if(a.jenis==='asing')secs.push(sec('wide purple','🌏','Hak pekerja asing',
+   `<ul><li>Akta Kerja 1955 dan gaji minimum terpakai sama rata kepada anda.</li><li>Majikan <b>tidak boleh menyimpan pasport anda</b> tanpa persetujuan anda.</li><li>Anda dilindungi PERKESO bagi kemalangan semasa bekerja.</li></ul>`,
+   'Akta Kerja 1955; Akta Pasport 1966'));
+  if(T.includes('acc'))secs.push(sec('green','🛡️','Perlindungan PERKESO',
+   `<p>Majikan wajib mendaftar dan mencarum untuk anda. Anda dilindungi bagi:</p><ul><li>Kemalangan semasa bekerja &amp; perjalanan berkaitan kerja</li><li>Hilang upaya dan penyakit khidmat</li><li>Faedah orang tanggungan</li></ul>`,
+   'Akta Keselamatan Sosial Pekerja 1969 (PERKESO)'));
+  if(T.includes('pay'))secs.push(sec('','💰','Bayaran gaji',
+   `<p>Gaji mesti dibayar <b>tidak lewat daripada hari ke-7</b> selepas tamat tempoh gaji. Potongan gaji hanya dibenarkan bagi perkara yang dibenarkan undang-undang (cth. KWSP, PERKESO, PCB).</p>`,
+   'Akta Kerja 1955 — peruntukan pembayaran &amp; potongan gaji'));
+  if(T.includes('deact'))secs.push(sec('purple','📄','Jika diberhentikan kerja',
+   `<p>Jika anda dibuang kerja tanpa sebab yang adil, anda boleh membuat <b>representasi pemulihan dalam tempoh 60 hari</b>. Anda juga mungkin layak faedah <b>Sistem Insurans Pekerjaan (SIP)</b> PERKESO.</p>`,
+   'Akta Perhubungan Perusahaan 1967; Akta Sistem Insurans Pekerjaan 2017'));
+  if(T.includes('claim'))secs.push(sec('wide','⚖️','Cara membuat tuntutan',
+   `<ol class="steps3"><li><b>1</b><span>Kumpul bukti dan kira jumlah tunggakan anda.</span></li><li><b>2</b><span>Failkan aduan di <b>pejabat Jabatan Tenaga Kerja (JTK)</b> berhampiran atau dalam talian.</span></li><li><b>3</b><span>Hadir prosiding di <b>Mahkamah Buruh</b> — keputusan dibuat selepas mendengar kedua-dua pihak.</span></li></ol>
+   <p style="margin:10px 0 0"><b>Bukti yang perlu disimpan:</b></p><div class="evid"><span>🧾 Slip gaji</span><span>🕘 Rekod kehadiran / punch card</span><span>📄 Surat tawaran / kontrak</span><span>💬 Mesej arahan majikan</span></div>`,
+   'Akta Kerja 1955 — tuntutan di Mahkamah Buruh'));
+  let na=['<li><b>Akta Pekerja Gig 2025</b> tidak terpakai kerana anda menerima tugasan terus daripada majikan, bukan melalui aplikasi platform.</li>'];
+  if(high)na.push('<li>Bagi pekerja bergaji <b>melebihi RM4,000</b> (bukan kerja manual), sesetengah peruntukan seperti bayaran kerja lebih masa mungkin tidak terpakai.</li>');
+  if(a.jenis==='kontrak'||a.jenis==='lain')na.push('<li>Jika anda sebenarnya <b>kontraktor bebas</b> (contract for service), sesetengah hak di atas mungkin tidak terpakai.</li>');
+  secs.push(sec('amber wide','⚠️','Hak yang TIDAK terpakai kepada anda',`<ul>${na.join('')}</ul>`,'Akta Pekerja Gig 2025; Akta Kerja 1955 — Jadual Pertama'));
+  next=`<button class="k-btn pink" data-go="Aduan Pintar – JTK (Demo 02)">Buat aduan di JTK →</button><button class="k-btn" data-go="Portal PERKESO – semakan caruman">Semak caruman PERKESO →</button><button class="k-btn" data-go="KESUMA AI (Demo 01)">Tanya KESUMA AI →</button>`;
+ }
+ const prof=Q.slice(0,4).map(q=>`<div><small>${q.lbl}</small>${short[q.id][a[q.id]]||'—'}</div>`).join('')+`<div><small>Topik</small>${T.length}</div>`;
+ return `<article class="rep" id="report">
+  <div class="rep-hd stag"><div class="k-crest"></div><div><small>KESUMA AI · KEMENTERIAN SUMBER MANUSIA</small><h2>Laporan Hak Saya${nm?' – '+nm:''}</h2></div>
+   <div class="rep-meta">No. rujukan: <b>${ref}</b><br>Tarikh: <b>${date}</b><br><span class="k-ai">Dijana oleh AI</span></div></div>
+  <div class="rep-prof stag">${prof}</div>
+  <div class="stag">${banners}</div>
+  <div class="ai-sum stag"><span class="k-ai">Ringkasan AI</span><span id="sumTxt" data-t="${sum.replace(/"/g,'&quot;')}"></span></div>
+  <div class="secs">${secs.join('')}</div>
+  <div class="next stag"><h3>Langkah seterusnya</h3><div>${next}</div></div>
+  <div class="rep-act no-print stag"><button class="k-btn" id="pdf">⬇ Muat turun PDF</button><button class="k-btn wa" id="wa">Kongsi ke WhatsApp</button><button class="k-btn soft" id="again">↺ Semak semula</button></div>
+  <p class="disc stag"><b>Panduan umum, bukan nasihat undang-undang.</b> Status sebenar bergantung pada fakta kes anda. Untuk kepastian, hubungi Jabatan Tenaga Kerja, PERKESO atau peguam. Laporan ini dijana oleh AI berdasarkan jawapan anda dan tidak disimpan.</p>
+ </article>`;
+}
+function showReport(){
+ $('#wizard').style.display='none';
+ const w=$('#reportWrap');w.innerHTML=buildReport();w.style.display='block';
+ [...w.querySelectorAll('.stag,.sec')].forEach((el,i)=>{el.classList.add('stag');el.style.animationDelay=(i*110)+'ms';});
+ const top=w.getBoundingClientRect().top;if(top<0||top>200)window.scrollTo({top:window.scrollY+top-16,behavior:'smooth'});
+ $('#pdf').onclick=()=>{try{window.print();}catch(e){toast('Cetakan tidak tersedia dalam pelayar ini');}};
+ $('#wa').onclick=()=>toast('✓ Pautan disalin — tampal dalam WhatsApp untuk berkongsi');
+ $('#again').onclick=()=>{if(!running)resetAll();};
+ w.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>toast('Demo: akan membuka '+b.dataset.go));
+ const gig=kind()==='gig'||kind()==='gig?',low=S.a.gaji==='low'&&!gig;
+ quiet(aiSay(low?'bad':'ok','✓ Laporan sedia',gig?'Laporan sedia. Status: berkemungkinan pekerja gig — '+(S.a.topik.length+1)+' bahagian dijana dengan rujukan akta.':low?'Laporan sedia. Amaran: pendapatan mungkin di bawah gaji minimum.':'Laporan sedia. Status: berkemungkinan pekerja di bawah Akta Kerja 1955.'));
+ quiet((async()=>{const el=$('#sumTxt');if(!el)return;const t=el.dataset.t;await wait(500);
+  for(let i=0;i<=t.length;i+=3){el.textContent=t.slice(0,i);await wait(12);}el.textContent=t;})());
+}
+
+/* ---------- Reset & autoplay ---------- */
+function resetAll(){
+ G++;aiTok++;running=false;fresh();
+ $('#wizard').style.display='';$('#reportWrap').style.display='none';$('#reportWrap').innerHTML='';
+ $('#aiBox').className='ai-box';$('#aiSt').textContent='Menunggu jawapan…';$('#aiTxt').textContent='Saya akan menilai hak anda selepas setiap jawapan.';
+ $('#caption').classList.remove('on');$('#cursor').className='';
+ const p=$('#play');p.classList.remove('busy');p.textContent='▶ Main Demo';
+ renderProfile();render();window.scrollTo({top:0,behavior:'auto'});
+}
+const cur=$('#cursor');
+async function tap(el){
+ if(!el)throw new Error('cancel');
+ const r0=el.getBoundingClientRect();
+ if(r0.top<70||r0.bottom>innerHeight-90){window.scrollTo({top:window.scrollY+r0.top-innerHeight/2+r0.height/2,behavior:'smooth'});await wait(550);}
+ const r=el.getBoundingClientRect();
+ cur.classList.add('on');cur.style.left=(r.left+r.width*0.62)+'px';cur.style.top=(r.top+r.height*0.6)+'px';
+ await wait(700);
+ cur.classList.remove('click');void cur.offsetWidth;cur.classList.add('click');
+ el.click();await wait(200);
+}
+async function demo(){
+ resetAll();running=true;
+ const p=$('#play');p.classList.add('busy');p.textContent='⏳ Demo berjalan…';
+ S.name='Aiman';S.sub='27 · Kuala Lumpur';renderProfile();
+ $('#capText').innerHTML='<b>Persona:</b> Aiman, 27 — penghantar makanan, Kuala Lumpur';$('#caption').classList.add('on');
+ await wait(1100);
+ await tap($('#start'));await wait(650);
+ const picks=[['food',1500],['app',1600],['mid',1400],['mid',1400]];
+ for(const [v,ms] of picks){await tap(document.querySelector(`.opt[data-v="${v}"]`));await wait(ms);}
+ for(const v of ['acc','deact','claim']){await tap(document.querySelector(`.opt[data-v="${v}"]`));await wait(380);}
+ await wait(900);
+ await tap($('#gen'));cur.classList.remove('on');
+ await S.genP;
+ await wait(1800);
+ const secs=[...document.querySelectorAll('#report .sec')];
+ for(const s of secs){const r=s.getBoundingClientRect();window.scrollTo({top:window.scrollY+r.top-120,behavior:'smooth'});s.classList.add('k-glow');await wait(1000);}
+ const nx=$('#report .next');window.scrollTo({top:window.scrollY+nx.getBoundingClientRect().top-200,behavior:'smooth'});await wait(1200);
+ const rep=$('#report');window.scrollTo({top:window.scrollY+rep.getBoundingClientRect().top-16,behavior:'smooth'});await wait(700);
+ $('#capText').innerHTML='<b>Selesai:</b> laporan hak peribadi dijana dalam ~20 saat';
+}
+$('#play').onclick=()=>{
+ if(running)return;
+ const done=()=>{running=false;const p=$('#play');p.classList.remove('busy');p.textContent='▶ Main semula';$('#cursor').className='';};
+ const pr=demo(),g=G;
+ pr.then(()=>{if(g===G)done();},()=>{if(g===G&&running)done();});
+};
+$('#reset').onclick=resetAll;
+resetAll();
+})();
+</script>
+</body></html>
