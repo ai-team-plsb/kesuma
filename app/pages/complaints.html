@@ -1,0 +1,71 @@
+<link rel="stylesheet" href="/ai/complaints/complaints.css">
+<div class="kai-hero">
+  <div class="kai-wrap">
+    <div class="kai-crumbs"><a href="/">Laman Utama</a> &rsaquo; <a href="/kesuma-ai">KESUMA AI</a> &rsaquo; Aduan Pintar</div>
+    <h1>Aduan Pintar <span class="kai-proto">Prototaip</span></h1>
+    <p>Ceritakan masalah anda. AI mengisi borang SISPAA, memilih agensi yang betul dan memberi nombor rujukan.</p>
+  </div>
+</div>
+
+<div class="kai-wrap cmp" id="cmp">
+  <ol class="kai-stepper" id="cmp-stepper" aria-label="Langkah aduan">
+    <li class="now">Ceritakan</li>
+    <li>Semak &amp; lengkapkan</li>
+    <li>Hantar &amp; jejak</li>
+  </ol>
+
+  <section class="kai-card accent" id="cmp-step1" aria-labelledby="cmp-h">
+    <h2 id="cmp-h">Ceritakan masalah anda</h2>
+    <label class="kai-label" for="cmp-text">Tulis atau sebut dalam bahasa apa pun (BM, English, 中文, தமிழ், বাংলা, नेपाली, မြန်မာ)</label>
+    <textarea id="cmp-text" class="kai-textarea cmp-big" placeholder="Contoh: Dah 3 bulan gaji tak masuk, majikan tak jawab call" maxlength="4000"></textarea>
+    <div class="cmp-actions">
+      <button class="kai-btn ghost cmp-mic" id="cmp-mic" type="button" aria-label="Cakap (mikrofon)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/></svg><span>Cakap</span></button>
+      <select id="cmp-lang" class="kai-select cmp-lang" aria-label="Bahasa suara"></select>
+      <span class="kai-spacer"></span>
+      <button class="kai-btn cmp-go" id="cmp-go" type="button">Analisis</button>
+    </div>
+    <div class="kai-muted kai-small" id="cmp-mic-note" aria-live="polite"></div>
+    <div class="cmp-chips kai-scroll-x" aria-label="Contoh aduan"></div>
+    <div class="cmp-route" id="cmp-route" aria-label="Pemilihan agensi" hidden></div>
+    <ol class="kai-steps cmp-progress" id="cmp-progress" aria-live="polite" hidden></ol>
+  </section>
+
+  <div id="cmp-result" hidden>
+    <section class="kai-card cmp-top" id="cmp-agency" aria-label="Keputusan analisis" aria-live="polite"></section>
+
+    <div class="kai-cols cmp-cols">
+      <section class="kai-card accent cmp-form" aria-labelledby="cmp-form-h">
+        <h2 id="cmp-form-h">Borang SISPAA (pratonton)</h2>
+        <div class="cmp-legend">
+          <span class="kai-chip cmp-lg-ai" id="cmp-ai-count">Diisi oleh AI</span>
+          <span class="kai-chip cmp-lg-need">Perlu diisi</span>
+        </div>
+        <form id="cmp-form" autocomplete="off" novalidate></form>
+        <div class="cmp-submit">
+          <button class="kai-btn cmp-send" id="cmp-send" type="button" disabled>Hantar aduan</button>
+          <span class="kai-muted kai-small" id="cmp-send-note"></span>
+        </div>
+        <p class="kai-muted kai-small cmp-proto">Pratonton berdasarkan medan sebenar borang aduan awam SISPAA KESUMA. Tidak dihantar ke sistem sebenar.</p>
+      </section>
+
+      <div class="kai-stack">
+        <section class="kai-card" id="cmp-docs" aria-label="Senarai dokumen"></section>
+        <section class="kai-card" id="cmp-summary" aria-label="Ringkasan"></section>
+      </div>
+    </div>
+  </div>
+
+  <section class="kai-card cmp-success" id="cmp-track" aria-live="polite" hidden></section>
+
+  <section class="kai-card cmp-check" id="cmp-checkcard" aria-labelledby="cmp-chk-h">
+    <h2 id="cmp-chk-h">Semak status aduan</h2>
+    <div class="cmp-checkrow">
+      <input class="kai-input cmp-ref" id="cmp-ref" placeholder="KESUMA-2026-000123" aria-label="Nombor rujukan" maxlength="20">
+      <button class="kai-btn navy" id="cmp-check" type="button">Semak status</button>
+    </div>
+    <div id="cmp-check-out" aria-live="polite"></div>
+  </section>
+
+  <p class="kai-muted kai-small cmp-foot">Prototaip. Analisis dibuat oleh peraturan tempatan (tiada AI luar). Status aduan ialah simulasi. Medan borang: <a href="https://mohr.spab.gov.my/eApps/system/index.do" target="_blank" rel="noopener">SISPAA KESUMA</a>. Maklumat hubungan agensi daripada laman rasmi setiap agensi.</p>
+</div>
+<script src="/ai/complaints/complaints.js" defer></script>

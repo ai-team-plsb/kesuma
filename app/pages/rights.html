@@ -1,0 +1,45 @@
+﻿<link rel="stylesheet" href="/ai/rights/rights.css">
+<div class="kai-hero">
+  <div class="kai-wrap">
+    <div class="kai-crumbs"><a href="/">Laman Utama</a> &rsaquo; <a href="/kesuma-ai">KESUMA AI</a> &rsaquo; Semak Hak Saya</div>
+    <h1>Semak Hak Saya <span class="kai-proto">Prototaip</span></h1>
+    <p>Jawab beberapa soalan ringkas. Dapatkan ringkasan hak anda: gaji, lebih masa, cuti, PERKESO, Akta Pekerja Gig 2025 dan tarikh akhir bertindak.</p>
+  </div>
+</div>
+
+<div class="kai-wrap rights" id="rights-app">
+  <div class="kai-note rights-note">Ringkasan am, bukan nasihat guaman. Berdasarkan undang-undang yang disemak pada 7 Dis 2026. Jawapan anda tidak disimpan.</div>
+
+  <div id="rt-demo-slot"></div>
+
+  <div class="kai-cols wide-left rt-cols" id="rt-start">
+    <section id="rt-quiz" class="kai-card accent rt-quiz" aria-live="polite">
+      <div class="rt-top"><div class="rt-step" id="rt-step">Soalan 1</div></div>
+      <div class="rt-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="rt-bar"><i id="rt-bar-fill"></i></div>
+      <div id="rt-slide">
+      <h2 id="rt-q" class="rt-q"></h2>
+      <p id="rt-hint" class="kai-muted rt-hint"></p>
+      <div id="rt-opts" class="rt-opts"></div>
+      <div id="rt-extra" class="rt-extra"></div>
+      </div>
+      <div class="kai-row rt-nav"><button class="kai-btn ghost" id="rt-back" type="button">&larr; Kembali</button></div>
+    </section>
+
+    <aside class="kai-card rt-side" aria-label="Apa yang anda akan dapat">
+      <h3 class="kai-section-title">Anda akan dapat</h3>
+      <ul class="rt-bullets">
+        <li><b>Angka sebenar</b> untuk anda: kadar lebih masa, hari cuti, gaji minimum.</li>
+        <li><b>Tarikh akhir</b> bertindak, contohnya 60 hari selepas dibuang kerja.</li>
+        <li><b>Langkah seterusnya</b> dan PDF satu muka surat untuk dibawa ke JTK, JPPM atau PERKESO.</li>
+      </ul>
+    </aside>
+  </div>
+
+  <section id="rt-loading" class="kai-card rt-loading" hidden role="status">
+    <div class="kai-typing"><i></i><i></i><i></i></div> Menyemak undang-undang untuk anda...
+  </section>
+
+  <section id="rt-result" class="rt-result" hidden aria-live="polite"></section>
+</div>
+<script src="/ai/rights/rights.js" defer></script>
+

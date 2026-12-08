@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+beautifulsoup4
+lxml
+pymupdf
+rank-bm25
+python-docx
+playwright

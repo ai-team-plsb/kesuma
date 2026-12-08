@@ -1,0 +1,201 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KESUMA AI - one pager</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* A4 landscape at 96 dpi = 1123 x 794; rendered at 3x for print (3369 x 2382 px) */
+  :root {
+    --red: #C80E2F; --red-dark: #571418; --navy: #030E5D; --blue: #0B1F9E;
+    --ink: #14172B; --muted: #5B6275; --line: #DDE2EE; --bg: #F5F7FC; --gold: #F2B705;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1123px; height: 794px; }
+  body { font-family: "Source Sans 3", "Source Sans Pro", "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--bg);
+         display: grid; grid-template-rows: auto 1fr auto; overflow: hidden; }
+
+  /* ---------- header: the ministry's own navy, with the red of its tiles as the accent ---------- */
+  header { position: relative; background: linear-gradient(120deg, var(--navy) 0%, #071A8A 60%, var(--blue) 100%); color: #fff;
+           padding: 22px 36px 20px; overflow: hidden; }
+  header::after { /* a faint dotted grid: data, quietly */
+    content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.10) 1px, transparent 1.4px);
+    background-size: 14px 14px; mask-image: linear-gradient(90deg, transparent 35%, #000 100%); -webkit-mask-image: linear-gradient(90deg, transparent 35%, #000 100%); }
+  header::before { /* one red stripe: the site's accent, and the "one connected service" thread used below */
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: linear-gradient(90deg, var(--red) 0 30%, var(--gold) 30% 31%, transparent 31%); }
+  .top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; }
+  .logo { height: 40px; }
+  .tag { font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.75);
+         border: 1px solid rgba(255,255,255,.3); border-radius: 99px; padding: 4px 11px; }
+  .title { position: relative; z-index: 1; display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; margin-top: 16px; }
+  h1 { font-size: 46px; line-height: .95; font-weight: 900; letter-spacing: -.01em; }
+  h1 span { color: var(--gold); }
+  .lede { font-size: 16px; line-height: 1.35; color: rgba(255,255,255,.88); margin-top: 8px; max-width: 520px; }
+  .facts { display: flex; gap: 10px; }
+  .fact { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; padding: 9px 14px; min-width: 104px; }
+  .fact b { display: block; font-size: 24px; line-height: 1; font-weight: 800; }
+  .fact small { display: block; font-size: 11px; line-height: 1.25; color: rgba(255,255,255,.78); margin-top: 4px; }
+
+  /* ---------- body ---------- */
+  main { padding: 16px 36px 0; display: grid; grid-template-rows: auto 1.04fr auto 1fr; gap: 8px 0; min-height: 0; }
+  .group { display: flex; align-items: center; gap: 10px; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); }
+  .group::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .group i { width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+  .group.ministry i { background: var(--navy); }
+  .row { display: grid; gap: 14px; min-height: 0; }
+  .row.public { grid-template-columns: repeat(4, 1fr); }
+  .row.ministry { grid-template-columns: 1fr 1fr 1.18fr; }
+
+  .card { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 15px 13px;
+          display: flex; flex-direction: column; gap: 7px; box-shadow: 0 4px 14px rgba(3,14,93,.05); overflow: hidden; }
+  .card::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 4px; background: var(--red); }
+  .ministry .card::before { background: var(--navy); }
+  .head { display: flex; align-items: center; gap: 10px; }
+  .ico { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; flex: none;
+         background: #FDECEF; color: var(--red); }
+  .ministry .ico { background: #E8EBFA; color: var(--navy); }
+  .ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .num { font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: var(--muted); }
+  h2 { font-size: 17.5px; line-height: 1.1; font-weight: 800; color: var(--navy); }
+  .what { font-size: 12.6px; line-height: 1.38; color: #2E3348; }
+  .demo { margin-top: auto; background: var(--bg); border-radius: 10px; padding: 8px 10px; font-size: 11.6px; line-height: 1.38; color: #2E3348; }
+  .demo b { display: block; font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 2px; }
+  .ministry .demo b { color: var(--blue); }
+  .out { display: flex; flex-wrap: wrap; gap: 5px; }
+  .out span { font-size: 10.6px; font-weight: 700; color: var(--navy); background: #EEF1FB; border-radius: 99px; padding: 3px 8px; white-space: nowrap; }
+  .out span.r { background: #FDECEF; color: #A50B26; }
+  .badge { position: absolute; top: 12px; right: 12px; font-size: 9.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+           color: var(--navy); background: #E8EBFA; border-radius: 99px; padding: 3px 8px; }
+
+  /* ---------- the connected-service panel ---------- */
+  .flow { background: linear-gradient(150deg, var(--navy), #0A1A86); color: #fff; border-radius: 14px; padding: 15px 18px 14px; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+  .flow h3 { font-size: 17.5px; font-weight: 800; line-height: 1.1; }
+  .flow .live { margin-top: 0; font-size: 11px; color: rgba(255,255,255,.72); border-top: 1px solid rgba(255,255,255,.16); padding-top: 8px; }
+  .flow .live b { color: var(--gold); }
+  .flow p { font-size: 12.2px; line-height: 1.38; color: rgba(255,255,255,.82); margin-top: 4px; }
+  .chain { list-style: none; margin-top: auto; margin-bottom: 10px; display: grid; grid-template-columns: repeat(5, 1fr); position: relative; padding-top: 6px; }
+  .chain::before { content: ""; position: absolute; top: 20px; left: 10%; right: 10%; height: 2px; background: linear-gradient(90deg, var(--red), var(--gold)); }
+  .chain li { position: relative; text-align: center; font-size: 10.8px; line-height: 1.2; font-weight: 700; color: #fff; }
+  .chain li i { display: grid; place-items: center; width: 30px; height: 30px; margin: 0 auto 6px; border-radius: 50%; background: #fff; color: var(--navy);
+                font-style: normal; font-weight: 900; font-size: 13px; box-shadow: 0 0 0 4px rgba(255,255,255,.14); position: relative; }
+  .chain li small { display: block; font-weight: 600; color: rgba(255,255,255,.68); font-size: 9.8px; margin-top: 1px; }
+
+  /* ---------- footer ---------- */
+  footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 10px 36px 13px; font-size: 11px; color: var(--muted); }
+  footer .agencies { display: flex; gap: 6px; flex-wrap: wrap; }
+  footer .agencies span { font-weight: 800; color: var(--navy); letter-spacing: .04em; font-size: 10.5px; border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 3px 7px; }
+  footer em { font-style: normal; font-weight: 700; color: var(--red); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <img class="logo" src="logo.png" alt="Portal Rasmi Kementerian Sumber Manusia">
+    <span class="tag">Working prototype &middot; Proposal to KESUMA</span>
+  </div>
+  <div class="title">
+    <div>
+      <h1>KESUMA <span>AI</span></h1>
+      <p class="lede">Six AI solutions built into the ministry portal, so every worker, employer and officer gets a clear answer in a language they understand.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>6</b><small>solutions,<br>one portal</small></div>
+      <div class="fact"><b>7</b><small>languages, by<br>text or voice</small></div>
+      <div class="fact"><b>&sect;</b><small>exact Act<br>sections quoted</small></div>
+      <div class="fact"><b>DOSM</b><small>official open<br>data</small></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="group"><i></i>For workers and employers</div>
+  <section class="row public">
+
+    <article class="card">
+      <div class="head">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+        <div><div class="num">01</div><h2>Pembantu Suara</h2></div>
+      </div>
+      <p class="what">Ask by voice or text in BM, English, 中文, தமிழ், বাংলা, नेपाली or မြန်မာ. Every answer quotes the exact Act section.</p>
+      <div class="demo"><b>Demo</b>A Bengali voice note: <i>"My boss is holding my passport."</i> The reply in Bengali says it is an offence, gives the steps and the JTKSM contact.</div>
+      <div class="out"><span class="r">Passports Act 1966 s.12(1)(f)</span></div>
+    </article>
+
+    <article class="card">
+      <div class="head">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13l2 2 4-4"/></svg></div>
+        <div><div class="num">02</div><h2>Aduan Pintar</h2></div>
+      </div>
+      <p class="what">Describe the problem in your own words. AI fills the SISPAA form, picks the right agency and flags urgent cases.</p>
+      <div class="demo"><b>Demo</b><i>"Dah 3 bulan gaji tak masuk, majikan tak jawab call."</i> Routed to JTKSM, marked urgent, 6 documents listed, reference number issued.</div>
+      <div class="out"><span class="r">JTK &middot; JPPM &middot; JKKP &middot; PERKESO</span></div>
+    </article>
+
+    <article class="card">
+      <div class="head">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><div class="num">03</div><h2>Semak Hak Saya</h2></div>
+      </div>
+      <p class="what">Five guided questions give a personal summary of entitlements, deadlines and where to go next.</p>
+      <div class="demo"><b>Demo</b>A food-delivery rider learns they are covered by the Gig Workers Act 2025, sees their PERKESO protection and the Tribunal route.</div>
+      <div class="out"><span class="r">Gig Workers Act 2025</span><span>1-page PDF</span></div>
+    </article>
+
+    <article class="card">
+      <div class="head">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+        <div><div class="num">04</div><h2>Career Copilot</h2></div>
+      </div>
+      <p class="what">Upload a CV. AI finds the MASCO code, matches jobs, names the skills gap and the nearest course to close it.</p>
+      <div class="demo"><b>Demo</b>A retrenched operator in Batu Pahat: MASCO 8212, 3 matching jobs, gap <i>"PLC programming"</i>, a course at ADTEC JTM Batu Pahat.</div>
+      <div class="out"><span class="r">MyFutureJobs &rarr; JTM &rarr; PTPK &rarr; SIP</span></div>
+    </article>
+  </section>
+
+  <div class="group ministry"><i></i>For the ministry</div>
+  <section class="row ministry">
+
+    <article class="card">
+      <div class="head">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <div><div class="num">05</div><h2>Tanya Data</h2></div>
+      </div>
+      <p class="what">Ask about labour statistics in plain BM or English. Get a chart and a two-line answer from official open data.</p>
+      <div class="demo"><b>Demo</b><i>"Bandingkan kadar pengangguran Sabah dan Selangor 2022-2025."</i> A chart appears: Sabah 7.2%, Selangor 2.0% in 2025.</div>
+      <div class="out"><span>DOSM open data</span><span>CSV download</span></div>
+    </article>
+
+    <article class="card">
+      <span class="badge">Internal</span>
+      <div class="head">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+        <div><div class="num">06</div><h2>Amaran Awal</h2></div>
+      </div>
+      <p class="what">Finds hotspots in complaints, accidents and public sentiment, then ranks workplaces for JTK and JKKP inspection.</p>
+      <div class="demo"><b>Demo</b>Johor lights up: 23 unpaid-wage complaints against 4 related employers in 14 days. Forced-labour indicators detected.</div>
+      <div class="out"><span>ILO forced-labour indicators</span><span>Ranked inspections</span></div>
+    </article>
+
+    <aside class="flow">
+      <h3>One connected service</h3>
+      <p>The agencies work as one. What a worker asks today becomes the evidence that guides tomorrow's inspection.</p>
+      <ol class="chain">
+        <li><i>1</i>Ask<small>Pembantu</small></li>
+        <li><i>3</i>Know rights<small>Semak Hak</small></li>
+        <li><i>2</i>Complain<small>Aduan Pintar</small></li>
+        <li><i>6</i>Spot pattern<small>Amaran Awal</small></li>
+        <li><i>&check;</i>Inspect<small>JTK &middot; JKKP</small></li>
+      </ol>
+      <p class="live"><b>Live in the prototype:</b> a complaint sent in Aduan Pintar appears on the Amaran Awal map seconds later.</p>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <div class="agencies"><span>JTKSM</span><span>JPPM</span><span>JKKP</span><span>PERKESO</span><span>JTM</span><span>PTPK</span><span>TPG</span><span>MyFutureJobs</span></div>
+  <div><em>Prototype.</em> Runs on a copy of www.mohr.gov.my. Demo complaints, vacancies and alerts are sample data. December 2026.</div>
+</footer>
+
+</body>
+</html>

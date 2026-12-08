@@ -1,0 +1,94 @@
+{
+ "_note": "Fakta agensi disahkan pada laman rasmi; setiap item ada 'source'. Semak semula kadar terkini di laman agensi.",
+ "ptpk": {
+  "name": "Perbadanan Tabung Pembangunan Kemahiran (PTPK)",
+  "what_ms": "Pinjaman latihan kemahiran (PLK-i dan pinjaman TVET) untuk pelajar di institusi latihan awam dan swasta.",
+  "employee_ms": "Pekerja yang menjalani latihan semula/peningkatan kemahiran: bayaran balik bermula bulan selepas tamat pengajian, caj pentadbiran 1% setahun (baki berkurangan), tempoh bayaran balik maksimum 60 bulan.",
+  "school_leaver_ms": "Lepasan sekolah: bayaran balik bermula 6 bulan selepas tamat pengajian, caj pentadbiran 3% setahun, maksimum 120 bulan.",
+  "apply_ms": "Mohon melalui portal MyPerkasa TVET.",
+  "jtm_note_ms": "Yuran Diploma ADTEC JTM ialah RM3,000 setahun dan pinjaman PTPK boleh dipohon bagi yang layak. Sijil dan Sijil Lanjutan percuma kecuali pelajar tajaan.",
+  "url": "https://www.ptpk.gov.my/",
+  "sources": [
+   "https://www.malaysia.gov.my/en/personas/ipt-students/mendapatkan-biasiswa-bantuan-kewangan-dan-pinjaman-pendidikan/skills-development-fund-corporation-ptpk",
+   "https://www.jtm.gov.my/2015v3/program-sepenuh-masa"
+  ],
+  "checked": "2026-12-07"
+ },
+ "sip": {
+  "name": "Sistem Insurans Pekerjaan (SIP / EIS), PERKESO",
+  "what_ms": "Skim keselamatan sosial PERKESO di bawah Akta Sistem Insurans Pekerjaan 2017: bantuan kewangan sementara dan sokongan mendapatkan pekerjaan semula bagi pekerja yang hilang kerja.",
+  "benefits": [
+   {
+    "name_ms": "Elaun Mencari Pekerjaan (EMP)",
+    "detail_ms": "Elaun diterima selama 3 hingga 6 bulan."
+   },
+   {
+    "name_ms": "Elaun Bekerja Semula Awal (EBSA)",
+    "detail_ms": "Insentif 25% bagi penerima yang kembali bekerja lebih awal dalam tempoh EMP."
+   },
+   {
+    "name_ms": "Elaun Latihan (EL)",
+    "detail_ms": "Elaun harian RM10 hingga RM20 semasa menjalani latihan semula."
+   },
+   {
+    "name_ms": "Yuran Latihan (FL)",
+    "detail_ms": "Yuran dibayar terus kepada penyedia latihan, sehingga RM4,000."
+   },
+   {
+    "name_ms": "Elaun Pendapatan Berkurang (EPB)",
+    "detail_ms": "Gantian pendapatan bagi mereka yang mempunyai lebih satu majikan dan hilang satu atau lebih pekerjaan."
+   }
+  ],
+  "eligible_ms": [
+   "Penamatan kerja biasa",
+   "Skim Pemisahan Sukarela (VSS) / Skim Pemisahan Bersama (MSS)",
+   "Penutupan tempat kerja akibat bencana alam",
+   "Penutupan perniagaan atau penghentian operasi",
+   "Pemberhentian secara konstruktif"
+  ],
+  "ineligible_ms": [
+   "Pemberhentian akibat salah laku pekerja",
+   "Perletakan jawatan secara sukarela",
+   "Persaraan wajib"
+  ],
+  "note_ms": "PERKESO mengumumkan peningkatan faedah SIP sehingga RM25,000 seorang berkuatkuasa 1 Oktober (Bernama, 18 Okt 2026). Semak butiran dan kadar terkini di PERKESO.",
+  "apply_ms": "Mohon di portal LINDUNG KERJAYA PERKESO dan daftar sebagai pencari kerja di MyFutureJobs.",
+  "url": "https://www.perkeso.gov.my/",
+  "sources": [
+   "https://www.malaysia.gov.my/en/personas/job-seekers/mendapatkan-bantuan-sebagai-pencari-kerja/employment-insurance-scheme-eis-assistance-under-perkeso",
+   "https://newswav.com/article/eis-benefits-rise-to-rm25-000-as-socso-steps-up-support-for-jobseekers-A2610_WNGnss"
+  ],
+  "checked": "2026-12-07"
+ },
+ "hrdcorp": {
+  "name": "HRD Corp (Perbadanan Pembangunan Sumber Manusia)",
+  "what_ms": "Dana levi latihan untuk majikan berdaftar. Individu tidak memohon terus: selepas mendapat kerja, majikan boleh menuntut kos latihan pekerja daripada HRD Corp.",
+  "url": "https://hrdcorp.gov.my/",
+  "sources": [
+   "https://hrdcorp.gov.my/",
+   "https://www.adtecbp.gov.my/index.php/program/jangka-pendek"
+  ],
+  "checked": "2026-12-07"
+ },
+ "tvet": {
+  "name": "Pensijilan SKM dan permohonan TVET",
+  "what_ms": "Kursus JTM dalam katalog UP_TVET membawa kepada Sijil/Diploma Kemahiran Malaysia (SKM/DKM) yang ditauliahkan JPK. Permohonan sepenuh masa melalui UP_TVET Perdana.",
+  "apply_url": "https://mohon.tvet.gov.my/main/perdana",
+  "catalog_url": "https://mohon.tvet.gov.my/awam-kursus/katalog",
+  "short_course_url": "https://kjp.jims.jtm.gov.my/senarai-kursus",
+  "short_course_ms": "ADTEC JTM juga menawarkan kursus jangka pendek (modular, sambilan dan hujung minggu) dalam bidang mekanikal, elektrik, komputer dan multimedia; tarikh bergantung kepada jumlah permohonan.",
+  "jpk_url": "https://www.dsd.gov.my/index.php",
+  "sources": [
+   "https://www.jtm.gov.my/2015v3/program-sepenuh-masa",
+   "https://www.adtecbp.gov.my/index.php/program/jangka-pendek",
+   "https://mohon.tvet.gov.my/awam-kursus/katalog"
+  ],
+  "checked": "2026-12-07"
+ },
+ "myfuturejobs": {
+  "name": "MyFutureJobs (PERKESO)",
+  "url": "https://www.myfuturejobs.gov.my/",
+  "what_ms": "Portal pekerjaan kebangsaan PERKESO. Carian sebenar dan permohonan jawatan dibuat di sini."
+ },
+ "full_time_rules_ms": "Kursus sepenuh masa JTM yang disemak: umur 17 hingga 35 tahun dan warganegara Malaysia; yuran Sijil percuma (yuran pendaftaran kira-kira RM700 hingga RM750, tertakluk kepada institut)."
+}

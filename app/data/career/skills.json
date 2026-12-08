@@ -1,0 +1,1511 @@
+{
+ "_note": "Kamus kemahiran dan sinonim BM/EN: pemetaan sendiri prototaip ini, bukan taksonomi rasmi.",
+ "skills": [
+  {
+   "id": "smt",
+   "label_ms": "Pemasangan SMT (Surface Mount)",
+   "label_en": "SMT (Surface Mount Technology)",
+   "category": "teknikal",
+   "synonyms": [
+    "smt",
+    "surface mount",
+    "surface-mount",
+    "pick and place",
+    "pick & place",
+    "reflow",
+    "solder paste",
+    "stencil printer",
+    "chip mounter"
+   ]
+  },
+  {
+   "id": "soldering",
+   "label_ms": "Pematerian",
+   "label_en": "Soldering",
+   "category": "teknikal",
+   "synonyms": [
+    "soldering",
+    "solder",
+    "pateri",
+    "pematerian",
+    "mematerikan"
+   ]
+  },
+  {
+   "id": "qc_inspection",
+   "label_ms": "Pemeriksaan kualiti (QC)",
+   "label_en": "Quality inspection (QC)",
+   "category": "kualiti",
+   "synonyms": [
+    "qc",
+    "quality control",
+    "quality inspection",
+    "kawalan kualiti",
+    "pemeriksaan kualiti",
+    "pemeriksaan visual",
+    "visual inspection",
+    "ipqc",
+    "oqc",
+    "iqc",
+    "inspeksi",
+    "memeriksa kualiti",
+    "quality check"
+   ]
+  },
+  {
+   "id": "machine_operation",
+   "label_ms": "Pengendalian mesin pengeluaran",
+   "label_en": "Production machine operation",
+   "category": "teknikal",
+   "synonyms": [
+    "machine operation",
+    "operate machine",
+    "operating machine",
+    "machine operator",
+    "operator mesin",
+    "mengendalikan mesin",
+    "pengendalian mesin",
+    "mengendali mesin",
+    "production machine",
+    "mesin pengeluaran",
+    "production line",
+    "barisan pengeluaran",
+    "talian pengeluaran"
+   ]
+  },
+  {
+   "id": "plc",
+   "label_ms": "Pengaturcaraan PLC",
+   "label_en": "PLC programming",
+   "category": "automasi",
+   "synonyms": [
+    "plc",
+    "programmable logic controller",
+    "ladder logic",
+    "ladder diagram",
+    "siemens s7",
+    "mitsubishi plc",
+    "omron plc",
+    "allen bradley",
+    "tia portal",
+    "gx works",
+    "cx-programmer"
+   ]
+  },
+  {
+   "id": "hmi_scada",
+   "label_ms": "HMI / SCADA",
+   "label_en": "HMI / SCADA",
+   "category": "automasi",
+   "synonyms": [
+    "hmi",
+    "scada",
+    "touch screen panel",
+    "wonderware"
+   ]
+  },
+  {
+   "id": "robotics",
+   "label_ms": "Robotik industri",
+   "label_en": "Industrial robotics",
+   "category": "automasi",
+   "synonyms": [
+    "robotik",
+    "robotics",
+    "robot arm",
+    "fanuc",
+    "kuka",
+    "yaskawa"
+   ]
+  },
+  {
+   "id": "pneumatic_hydraulic",
+   "label_ms": "Pneumatik dan hidraulik",
+   "label_en": "Pneumatics and hydraulics",
+   "category": "automasi",
+   "synonyms": [
+    "pneumatic",
+    "pneumatik",
+    "hydraulic",
+    "hidraulik"
+   ]
+  },
+  {
+   "id": "sensors_control",
+   "label_ms": "Sensor dan kawalan",
+   "label_en": "Sensors and control",
+   "category": "automasi",
+   "synonyms": [
+    "sensor",
+    "sensors",
+    "proximity",
+    "inverter",
+    "vfd",
+    "servo",
+    "motor control",
+    "kawalan motor"
+   ]
+  },
+  {
+   "id": "electrical_wiring",
+   "label_ms": "Pendawaian elektrik",
+   "label_en": "Electrical wiring",
+   "category": "elektrik",
+   "synonyms": [
+    "electrical wiring",
+    "pendawaian elektrik",
+    "pendawaian",
+    "wiring",
+    "cable pulling",
+    "elektrik tiga fasa",
+    "three phase",
+    "3 phase",
+    "tiga fasa",
+    "chargeman",
+    "penjaga jentera"
+   ]
+  },
+  {
+   "id": "electronics_basic",
+   "label_ms": "Asas elektronik",
+   "label_en": "Basic electronics",
+   "category": "elektrik",
+   "synonyms": [
+    "electronics",
+    "elektronik",
+    "pcb",
+    "circuit",
+    "litar",
+    "multimeter",
+    "oscilloscope",
+    "osiloskop"
+   ]
+  },
+  {
+   "id": "troubleshooting",
+   "label_ms": "Penyelesaian masalah teknikal",
+   "label_en": "Technical troubleshooting",
+   "category": "teknikal",
+   "synonyms": [
+    "troubleshooting",
+    "trouble shooting",
+    "troubleshoot",
+    "fault finding",
+    "diagnose",
+    "diagnosis",
+    "menyelesaikan masalah",
+    "penyelesaian masalah",
+    "pembaikan",
+    "repair"
+   ]
+  },
+  {
+   "id": "preventive_maintenance",
+   "label_ms": "Penyelenggaraan pencegahan",
+   "label_en": "Preventive maintenance",
+   "category": "penyelenggaraan",
+   "synonyms": [
+    "preventive maintenance",
+    "penyelenggaraan pencegahan",
+    "penyelenggaraan",
+    "maintenance",
+    "pm schedule",
+    "tpm",
+    "total productive maintenance"
+   ]
+  },
+  {
+   "id": "lean_5s",
+   "label_ms": "5S dan Kaizen",
+   "label_en": "5S and Kaizen",
+   "category": "kualiti",
+   "synonyms": [
+    "5s",
+    "kaizen",
+    "lean",
+    "lean manufacturing",
+    "gemba",
+    "amalan 5s"
+   ]
+  },
+  {
+   "id": "iso_sop",
+   "label_ms": "ISO 9001 / SOP / IATF",
+   "label_en": "ISO 9001 / SOP / IATF",
+   "category": "kualiti",
+   "synonyms": [
+    "iso 9001",
+    "iso9001",
+    "iatf",
+    "iso 14001",
+    "sop",
+    "standard operating procedure",
+    "prosedur operasi standard",
+    "iso 13485"
+   ]
+  },
+  {
+   "id": "spc",
+   "label_ms": "Kawalan proses statistik (SPC)",
+   "label_en": "Statistical process control (SPC)",
+   "category": "kualiti",
+   "synonyms": [
+    "spc",
+    "statistical process control",
+    "six sigma",
+    "6 sigma",
+    "7 qc tools",
+    "root cause",
+    "8d",
+    "fmea"
+   ]
+  },
+  {
+   "id": "ipc_standards",
+   "label_ms": "Piawaian IPC-A-610",
+   "label_en": "IPC-A-610 standards",
+   "category": "kualiti",
+   "synonyms": [
+    "ipc-a-610",
+    "ipc a 610",
+    "ipc610",
+    "ipc 610",
+    "j-std-001",
+    "ipc certified",
+    "ipc-610"
+   ]
+  },
+  {
+   "id": "aoi_xray",
+   "label_ms": "AOI / pemeriksaan X-ray",
+   "label_en": "AOI / X-ray inspection",
+   "category": "kualiti",
+   "synonyms": [
+    "aoi",
+    "automated optical inspection",
+    "x-ray",
+    "xray",
+    "spi machine",
+    "solder paste inspection"
+   ]
+  },
+  {
+   "id": "esd",
+   "label_ms": "Kawalan ESD",
+   "label_en": "ESD control",
+   "category": "kualiti",
+   "synonyms": [
+    "esd",
+    "electrostatic",
+    "anti-static",
+    "antistatic"
+   ]
+  },
+  {
+   "id": "metrology",
+   "label_ms": "Pengukuran ketepatan (CMM, angkup)",
+   "label_en": "Precision measurement (CMM, caliper)",
+   "category": "kualiti",
+   "synonyms": [
+    "cmm",
+    "caliper",
+    "calliper",
+    "micrometer",
+    "gauge",
+    "pengukuran",
+    "measuring instrument",
+    "vernier",
+    "height gauge"
+   ]
+  },
+  {
+   "id": "production_planning",
+   "label_ms": "Perancangan pengeluaran",
+   "label_en": "Production planning",
+   "category": "pengurusan",
+   "synonyms": [
+    "production planning",
+    "perancangan pengeluaran",
+    "ppc",
+    "scheduling production",
+    "mrp",
+    "line balancing",
+    "kapasiti"
+   ]
+  },
+  {
+   "id": "cnc_machining",
+   "label_ms": "Pemesinan CNC / mesin larik",
+   "label_en": "CNC machining / lathe",
+   "category": "teknikal",
+   "synonyms": [
+    "cnc",
+    "machining",
+    "pemesinan",
+    "lathe",
+    "milling",
+    "mesin larik",
+    "mesin kisar",
+    "turning",
+    "g-code",
+    "gcode",
+    "edm"
+   ]
+  },
+  {
+   "id": "welding",
+   "label_ms": "Kimpalan (MIG/TIG/arka)",
+   "label_en": "Welding (MIG/TIG/arc)",
+   "category": "teknikal",
+   "synonyms": [
+    "welding",
+    "kimpalan",
+    "mengimpal",
+    "mig",
+    "tig",
+    "arc welding",
+    "smaw",
+    "gtaw",
+    "gmaw",
+    "welder",
+    "jurukimpal",
+    "pengimpal"
+   ]
+  },
+  {
+   "id": "fabrication",
+   "label_ms": "Fabrikasi logam",
+   "label_en": "Metal fabrication",
+   "category": "teknikal",
+   "synonyms": [
+    "fabrication",
+    "fabrikasi",
+    "sheet metal",
+    "kepingan logam",
+    "plate rolling",
+    "structural steel",
+    "fitting"
+   ]
+  },
+  {
+   "id": "blueprint",
+   "label_ms": "Membaca lukisan teknikal",
+   "label_en": "Reading technical drawings",
+   "category": "teknikal",
+   "synonyms": [
+    "blueprint",
+    "technical drawing",
+    "engineering drawing",
+    "lukisan teknikal",
+    "lukisan kejuruteraan",
+    "baca lukisan",
+    "isometric"
+   ]
+  },
+  {
+   "id": "cad",
+   "label_ms": "CAD (AutoCAD / SolidWorks)",
+   "label_en": "CAD (AutoCAD / SolidWorks)",
+   "category": "reka bentuk",
+   "synonyms": [
+    "autocad",
+    "solidworks",
+    "cad",
+    "catia",
+    "inventor",
+    "revit",
+    "sketchup",
+    "cadd"
+   ]
+  },
+  {
+   "id": "plastic_injection",
+   "label_ms": "Pengacuan suntikan plastik",
+   "label_en": "Plastic injection moulding",
+   "category": "teknikal",
+   "synonyms": [
+    "injection moulding",
+    "injection molding",
+    "pengacuan",
+    "plastic injection",
+    "acuan plastik",
+    "mould change",
+    "tukar acuan",
+    "extrusion"
+   ]
+  },
+  {
+   "id": "hvac",
+   "label_ms": "Penyaman udara dan penyejukbekuan",
+   "label_en": "Air-conditioning and refrigeration",
+   "category": "teknikal",
+   "synonyms": [
+    "hvac",
+    "air conditioning",
+    "air-cond",
+    "aircond",
+    "penyaman udara",
+    "penyejukbekuan",
+    "refrigeration",
+    "chiller"
+   ]
+  },
+  {
+   "id": "automotive_service",
+   "label_ms": "Servis dan baik pulih kenderaan",
+   "label_en": "Vehicle servicing and repair",
+   "category": "teknikal",
+   "synonyms": [
+    "automotive",
+    "automotif",
+    "vehicle repair",
+    "servis kenderaan",
+    "mekanik kereta",
+    "car service",
+    "engine repair",
+    "enjin",
+    "brake",
+    "overhaul engine",
+    "obd"
+   ]
+  },
+  {
+   "id": "hybrid_ev",
+   "label_ms": "Kenderaan elektrik / hibrid",
+   "label_en": "Electric / hybrid vehicles",
+   "category": "teknikal",
+   "synonyms": [
+    "electric vehicle",
+    "kenderaan elektrik",
+    "hybrid",
+    "hibrid",
+    "ev charger",
+    "ev technician"
+   ]
+  },
+  {
+   "id": "boiler_utilities",
+   "label_ms": "Operasi dandang dan utiliti",
+   "label_en": "Boiler and utilities operation",
+   "category": "teknikal",
+   "synonyms": [
+    "boiler",
+    "dandang",
+    "utilities",
+    "utiliti",
+    "compressor",
+    "kompresor",
+    "water treatment",
+    "chiller plant"
+   ]
+  },
+  {
+   "id": "packing_labelling",
+   "label_ms": "Pembungkusan dan pelabelan",
+   "label_en": "Packing and labelling",
+   "category": "teknikal",
+   "synonyms": [
+    "packing",
+    "pembungkusan",
+    "labelling",
+    "pelabelan",
+    "packaging",
+    "packer",
+    "pembungkus",
+    "bottling"
+   ]
+  },
+  {
+   "id": "sewing",
+   "label_ms": "Jahitan industri",
+   "label_en": "Industrial sewing",
+   "category": "teknikal",
+   "synonyms": [
+    "sewing",
+    "jahit",
+    "jahitan",
+    "tailor",
+    "tukang jahit",
+    "garment",
+    "pakaian"
+   ]
+  },
+  {
+   "id": "painting_coating",
+   "label_ms": "Cat dan salutan",
+   "label_en": "Painting and coating",
+   "category": "teknikal",
+   "synonyms": [
+    "painting",
+    "mengecat",
+    "tukang cat",
+    "spray paint",
+    "powder coating",
+    "salutan",
+    "plating",
+    "penyaduran"
+   ]
+  },
+  {
+   "id": "safety_osh",
+   "label_ms": "Keselamatan dan kesihatan pekerjaan (OSH)",
+   "label_en": "Occupational safety and health (OSH)",
+   "category": "keselamatan",
+   "synonyms": [
+    "osha",
+    "osh",
+    "niosh",
+    "hirarc",
+    "safety",
+    "keselamatan",
+    "ppe",
+    "lockout",
+    "loto",
+    "confined space",
+    "working at height",
+    "kerja di tempat tinggi",
+    "first aid",
+    "bantuan cemas",
+    "fire fighting"
+   ]
+  },
+  {
+   "id": "forklift",
+   "label_ms": "Pemanduan forklift / trak angkat",
+   "label_en": "Forklift operation",
+   "category": "logistik",
+   "synonyms": [
+    "forklift",
+    "fork lift",
+    "trak angkat",
+    "reach truck",
+    "pallet truck",
+    "stacker",
+    "foklif"
+   ]
+  },
+  {
+   "id": "warehouse",
+   "label_ms": "Operasi gudang dan stor",
+   "label_en": "Warehouse and store operations",
+   "category": "logistik",
+   "synonyms": [
+    "warehouse",
+    "gudang",
+    "store keeper",
+    "storekeeper",
+    "stor ",
+    "inventory",
+    "stock control",
+    "kawalan stok",
+    "stock take",
+    "stocktake",
+    "picking",
+    "putaway",
+    "receiving",
+    "goods receipt",
+    "fifo"
+   ]
+  },
+  {
+   "id": "erp_sap",
+   "label_ms": "Sistem ERP (SAP/Oracle)",
+   "label_en": "ERP systems (SAP/Oracle)",
+   "category": "sistem",
+   "synonyms": [
+    "sap",
+    "erp",
+    "oracle",
+    "wms",
+    "sap b1",
+    "business one",
+    "autocount",
+    "mes system"
+   ]
+  },
+  {
+   "id": "logistics_dispatch",
+   "label_ms": "Penghantaran dan penghantar barang",
+   "label_en": "Delivery and dispatch",
+   "category": "logistik",
+   "synonyms": [
+    "delivery",
+    "penghantaran",
+    "dispatch",
+    "route planning",
+    "last mile",
+    "courier",
+    "pos laju",
+    "menghantar barang",
+    "penghantar"
+   ]
+  },
+  {
+   "id": "heavy_driving",
+   "label_ms": "Pemanduan lori / kenderaan berat",
+   "label_en": "Lorry / heavy vehicle driving",
+   "category": "pemanduan",
+   "synonyms": [
+    "lorry",
+    "lori",
+    "heavy vehicle",
+    "kenderaan berat",
+    "prime mover",
+    "trailer",
+    "tipper",
+    "container truck",
+    "trak"
+   ]
+  },
+  {
+   "id": "licence_gdl",
+   "label_ms": "Lesen GDL (Lesen Memandu Barangan)",
+   "label_en": "GDL (Goods Driving Licence)",
+   "category": "pemanduan",
+   "synonyms": [
+    "gdl",
+    "goods driving licence",
+    "goods driving license",
+    "lesen memandu barangan",
+    "lesen kelas e",
+    "class e",
+    "kelas e",
+    "lesen e",
+    "lesen d",
+    "class d",
+    "lesen kenderaan barangan"
+   ]
+  },
+  {
+   "id": "licence_car",
+   "label_ms": "Lesen memandu kereta (Kelas D)",
+   "label_en": "Car driving licence (Class D)",
+   "category": "pemanduan",
+   "synonyms": [
+    "class d",
+    "kelas d",
+    "lesen d",
+    "car licence",
+    "lesen kereta",
+    "lesen memandu"
+   ]
+  },
+  {
+   "id": "psv",
+   "label_ms": "Lesen PSV / pemandu bas",
+   "label_en": "PSV licence / bus driving",
+   "category": "pemanduan",
+   "synonyms": [
+    "psv",
+    "public service vehicle",
+    "bas",
+    "bus driver",
+    "lesen psv"
+   ]
+  },
+  {
+   "id": "customs_forwarding",
+   "label_ms": "Pelepasan kastam dan penghantaran",
+   "label_en": "Customs clearance and forwarding",
+   "category": "logistik",
+   "synonyms": [
+    "customs",
+    "kastam",
+    "forwarding",
+    "freight forwarding",
+    "k1",
+    "k2",
+    "incoterms",
+    "shipping",
+    "import export",
+    "import dan eksport"
+   ]
+  },
+  {
+   "id": "crane_operation",
+   "label_ms": "Pengendalian kren dan jentera berat",
+   "label_en": "Crane and heavy machinery operation",
+   "category": "teknikal",
+   "synonyms": [
+    "crane",
+    "kren",
+    "mobile crane",
+    "overhead crane",
+    "excavator",
+    "backhoe",
+    "bulldozer",
+    "jentera berat"
+   ]
+  },
+  {
+   "id": "ms_office",
+   "label_ms": "Microsoft Office",
+   "label_en": "Microsoft Office",
+   "category": "pejabat",
+   "synonyms": [
+    "ms office",
+    "microsoft office",
+    "word",
+    "powerpoint",
+    "outlook",
+    "ms word",
+    "office 365",
+    "google workspace"
+   ]
+  },
+  {
+   "id": "excel",
+   "label_ms": "Microsoft Excel",
+   "label_en": "Microsoft Excel",
+   "category": "pejabat",
+   "synonyms": [
+    "excel",
+    "spreadsheet",
+    "pivot table",
+    "vlookup",
+    "xlookup",
+    "ms excel"
+   ]
+  },
+  {
+   "id": "data_entry",
+   "label_ms": "Kemasukan data",
+   "label_en": "Data entry",
+   "category": "pejabat",
+   "synonyms": [
+    "data entry",
+    "kemasukan data",
+    "typing",
+    "menaip",
+    "key in",
+    "key-in",
+    "memasukkan data"
+   ]
+  },
+  {
+   "id": "document_control",
+   "label_ms": "Pengurusan dokumen dan fail",
+   "label_en": "Document and filing management",
+   "category": "pejabat",
+   "synonyms": [
+    "filing",
+    "pemfailan",
+    "document control",
+    "pengurusan dokumen",
+    "records management",
+    "pengurusan fail",
+    "arkib"
+   ]
+  },
+  {
+   "id": "admin_support",
+   "label_ms": "Sokongan pentadbiran pejabat",
+   "label_en": "Office administration",
+   "category": "pejabat",
+   "synonyms": [
+    "administration",
+    "pentadbiran",
+    "admin",
+    "clerical",
+    "kerani",
+    "secretarial",
+    "setiausaha",
+    "scheduling appointments",
+    "menguruskan jadual",
+    "front desk",
+    "receptionist",
+    "penyambut tetamu"
+   ]
+  },
+  {
+   "id": "bookkeeping",
+   "label_ms": "Simpan kira dan akaun",
+   "label_en": "Bookkeeping and accounts",
+   "category": "kewangan",
+   "synonyms": [
+    "bookkeeping",
+    "book keeping",
+    "simpan kira",
+    "accounts payable",
+    "accounts receivable",
+    "account payable",
+    "ledger",
+    "buku lejar",
+    "bank reconciliation",
+    "akaun belum bayar",
+    "invoice",
+    "invois",
+    "trial balance",
+    "perakaunan",
+    "accounting"
+   ]
+  },
+  {
+   "id": "accounting_software",
+   "label_ms": "Perisian akaun (SQL Account / AutoCount)",
+   "label_en": "Accounting software (SQL Account / AutoCount)",
+   "category": "kewangan",
+   "synonyms": [
+    "sql account",
+    "sql accounting",
+    "autocount",
+    "ubs",
+    "quickbooks",
+    "sage",
+    "million",
+    "accpac"
+   ]
+  },
+  {
+   "id": "payroll",
+   "label_ms": "Pemprosesan gaji dan statutori",
+   "label_en": "Payroll and statutory",
+   "category": "kewangan",
+   "synonyms": [
+    "payroll",
+    "pemprosesan gaji",
+    "gaji pekerja",
+    "epf",
+    "kwsp",
+    "socso",
+    "perkeso",
+    "eis",
+    "lhdn",
+    "pcb",
+    "statutory"
+   ]
+  },
+  {
+   "id": "purchasing",
+   "label_ms": "Pembelian dan perolehan",
+   "label_en": "Purchasing and procurement",
+   "category": "pejabat",
+   "synonyms": [
+    "purchasing",
+    "procurement",
+    "pembelian",
+    "perolehan",
+    "purchase order",
+    "supplier",
+    "vendor"
+   ]
+  },
+  {
+   "id": "hr_admin",
+   "label_ms": "Pentadbiran sumber manusia",
+   "label_en": "HR administration",
+   "category": "pejabat",
+   "synonyms": [
+    "human resource",
+    "sumber manusia",
+    "recruitment",
+    "pengambilan pekerja",
+    "hr admin",
+    "onboarding",
+    "attendance",
+    "kehadiran"
+   ]
+  },
+  {
+   "id": "customer_service",
+   "label_ms": "Khidmat pelanggan",
+   "label_en": "Customer service",
+   "category": "perkhidmatan",
+   "synonyms": [
+    "customer service",
+    "khidmat pelanggan",
+    "contact centre",
+    "contact center",
+    "call centre",
+    "call center",
+    "customer support",
+    "helpdesk customer",
+    "perkhidmatan pelanggan"
+   ]
+  },
+  {
+   "id": "sales",
+   "label_ms": "Jualan dan perkhidmatan pelanggan runcit",
+   "label_en": "Sales and retail",
+   "category": "jualan",
+   "synonyms": [
+    "sales",
+    "jualan",
+    "jurujual",
+    "merchandising",
+    "visual merchandising",
+    "upselling",
+    "target jualan",
+    "sales target"
+   ]
+  },
+  {
+   "id": "cashier_pos",
+   "label_ms": "Juruwang dan sistem POS",
+   "label_en": "Cashier and POS",
+   "category": "jualan",
+   "synonyms": [
+    "cashier",
+    "juruwang",
+    "pos system",
+    "point of sale",
+    "kaunter bayaran",
+    "cash handling"
+   ]
+  },
+  {
+   "id": "cooking",
+   "label_ms": "Memasak dan penyediaan makanan",
+   "label_en": "Cooking and food preparation",
+   "category": "perkhidmatan",
+   "synonyms": [
+    "cooking",
+    "memasak",
+    "cook",
+    "chef",
+    "kitchen",
+    "dapur",
+    "juru masak",
+    "tukang masak",
+    "baking",
+    "membakar roti",
+    "pastry"
+   ]
+  },
+  {
+   "id": "food_safety",
+   "label_ms": "Keselamatan makanan (HACCP / pengendali makanan)",
+   "label_en": "Food safety (HACCP / food handler)",
+   "category": "perkhidmatan",
+   "synonyms": [
+    "haccp",
+    "food safety",
+    "keselamatan makanan",
+    "food handler",
+    "pengendali makanan",
+    "typhoid",
+    "suntikan tifoid",
+    "halal"
+   ]
+  },
+  {
+   "id": "service_hospitality",
+   "label_ms": "Layanan pelanggan hospitaliti",
+   "label_en": "Hospitality service",
+   "category": "perkhidmatan",
+   "synonyms": [
+    "waiter",
+    "waitress",
+    "pelayan",
+    "hospitality",
+    "hospitaliti",
+    "barista",
+    "housekeeping",
+    "hotel",
+    "front office",
+    "food and beverage"
+   ]
+  },
+  {
+   "id": "cleaning",
+   "label_ms": "Pembersihan dan penyelenggaraan premis",
+   "label_en": "Cleaning and premises upkeep",
+   "category": "perkhidmatan",
+   "synonyms": [
+    "cleaning",
+    "pembersihan",
+    "cleaner",
+    "tukang cuci",
+    "janitor",
+    "housekeeping",
+    "mop",
+    "mencuci"
+   ]
+  },
+  {
+   "id": "security_guarding",
+   "label_ms": "Kawalan keselamatan (pengawal)",
+   "label_en": "Security guarding",
+   "category": "perkhidmatan",
+   "synonyms": [
+    "security guard",
+    "pengawal keselamatan",
+    "guard",
+    "patrol",
+    "rondaan",
+    "cctv monitoring",
+    "access control",
+    "kawalan akses"
+   ]
+  },
+  {
+   "id": "childcare_care",
+   "label_ms": "Penjagaan kanak-kanak / pesakit",
+   "label_en": "Childcare / patient care",
+   "category": "perkhidmatan",
+   "synonyms": [
+    "childcare",
+    "penjagaan kanak-kanak",
+    "pengasuh",
+    "caregiver",
+    "penjaga pesakit",
+    "patient care",
+    "nursing assistant",
+    "pembantu perawatan"
+   ]
+  },
+  {
+   "id": "python",
+   "label_ms": "Python",
+   "label_en": "Python",
+   "category": "ict",
+   "synonyms": [
+    "python",
+    "django",
+    "flask",
+    "pandas",
+    "fastapi"
+   ]
+  },
+  {
+   "id": "java",
+   "label_ms": "Java",
+   "label_en": "Java",
+   "category": "ict",
+   "synonyms": [
+    "java",
+    "spring boot",
+    "springboot",
+    "kotlin"
+   ]
+  },
+  {
+   "id": "javascript",
+   "label_ms": "JavaScript / TypeScript",
+   "label_en": "JavaScript / TypeScript",
+   "category": "ict",
+   "synonyms": [
+    "javascript",
+    "typescript",
+    "node.js",
+    "nodejs",
+    "react",
+    "angular",
+    "vue",
+    "jquery"
+   ]
+  },
+  {
+   "id": "php_web",
+   "label_ms": "PHP / web (Laravel, WordPress)",
+   "label_en": "PHP / web (Laravel, WordPress)",
+   "category": "ict",
+   "synonyms": [
+    "php",
+    "laravel",
+    "wordpress",
+    "codeigniter",
+    "html",
+    "css",
+    "web development",
+    "pembangunan web"
+   ]
+  },
+  {
+   "id": "dotnet",
+   "label_ms": ".NET / C#",
+   "label_en": ".NET / C#",
+   "category": "ict",
+   "synonyms": [
+    "c#",
+    ".net",
+    "asp.net",
+    "dotnet",
+    "vb.net"
+   ]
+  },
+  {
+   "id": "sql_db",
+   "label_ms": "SQL dan pangkalan data",
+   "label_en": "SQL and databases",
+   "category": "ict",
+   "synonyms": [
+    "sql",
+    "mysql",
+    "postgresql",
+    "postgres",
+    "oracle db",
+    "pangkalan data",
+    "database",
+    "mongodb",
+    "sql server"
+   ]
+  },
+  {
+   "id": "networking",
+   "label_ms": "Rangkaian komputer (Cisco / TCP-IP)",
+   "label_en": "Computer networking (Cisco / TCP-IP)",
+   "category": "ict",
+   "synonyms": [
+    "networking",
+    "rangkaian komputer",
+    "ccna",
+    "cisco",
+    "tcp/ip",
+    "lan",
+    "wan",
+    "router",
+    "switch",
+    "mikrotik",
+    "wifi",
+    "wi-fi",
+    "fiber optic",
+    "gentian optik"
+   ]
+  },
+  {
+   "id": "linux_server",
+   "label_ms": "Linux dan pelayan",
+   "label_en": "Linux and servers",
+   "category": "ict",
+   "synonyms": [
+    "linux",
+    "ubuntu",
+    "windows server",
+    "active directory",
+    "vmware",
+    "server administration",
+    "pentadbiran sistem",
+    "bash"
+   ]
+  },
+  {
+   "id": "it_support",
+   "label_ms": "Sokongan teknikal IT (helpdesk)",
+   "label_en": "IT support (helpdesk)",
+   "category": "ict",
+   "synonyms": [
+    "it support",
+    "helpdesk",
+    "help desk",
+    "desktop support",
+    "sokongan it",
+    "pc repair",
+    "pembaikan komputer",
+    "hardware",
+    "installation of software"
+   ]
+  },
+  {
+   "id": "cybersecurity",
+   "label_ms": "Keselamatan siber",
+   "label_en": "Cybersecurity",
+   "category": "ict",
+   "synonyms": [
+    "cybersecurity",
+    "cyber security",
+    "keselamatan siber",
+    "penetration testing",
+    "siem",
+    "firewall",
+    "ceh",
+    "security+"
+   ]
+  },
+  {
+   "id": "cloud",
+   "label_ms": "Perkhidmatan awan (AWS / Azure)",
+   "label_en": "Cloud (AWS / Azure)",
+   "category": "ict",
+   "synonyms": [
+    "aws",
+    "azure",
+    "google cloud",
+    "gcp",
+    "cloud computing",
+    "docker",
+    "kubernetes",
+    "devops"
+   ]
+  },
+  {
+   "id": "git",
+   "label_ms": "Git dan kawalan versi",
+   "label_en": "Git and version control",
+   "category": "ict",
+   "synonyms": [
+    "git",
+    "github",
+    "gitlab",
+    "version control",
+    "ci/cd"
+   ]
+  },
+  {
+   "id": "testing_qa",
+   "label_ms": "Pengujian perisian (QA)",
+   "label_en": "Software testing (QA)",
+   "category": "ict",
+   "synonyms": [
+    "software testing",
+    "qa tester",
+    "test case",
+    "selenium",
+    "uat",
+    "ujian perisian"
+   ]
+  },
+  {
+   "id": "data_analysis",
+   "label_ms": "Analisis data dan Power BI",
+   "label_en": "Data analysis and Power BI",
+   "category": "ict",
+   "synonyms": [
+    "power bi",
+    "tableau",
+    "data analysis",
+    "analisis data",
+    "dashboard",
+    "data analytics"
+   ]
+  },
+  {
+   "id": "digital_marketing",
+   "label_ms": "Pemasaran digital",
+   "label_en": "Digital marketing",
+   "category": "pemasaran",
+   "synonyms": [
+    "digital marketing",
+    "pemasaran digital",
+    "seo",
+    "social media",
+    "media sosial",
+    "facebook ads",
+    "google ads",
+    "content creation",
+    "tiktok"
+   ]
+  },
+  {
+   "id": "bricklaying_tiling",
+   "label_ms": "Kerja bata, jubin dan plaster",
+   "label_en": "Bricklaying, tiling and plastering",
+   "category": "binaan",
+   "synonyms": [
+    "bricklaying",
+    "memasang bata",
+    "tiling",
+    "jubin",
+    "plaster",
+    "plastering",
+    "concrete",
+    "konkrit",
+    "tukang batu"
+   ]
+  },
+  {
+   "id": "carpentry",
+   "label_ms": "Pertukangan kayu",
+   "label_en": "Carpentry",
+   "category": "binaan",
+   "synonyms": [
+    "carpentry",
+    "tukang kayu",
+    "pertukangan kayu",
+    "furniture",
+    "perabot",
+    "formwork",
+    "acuan konkrit"
+   ]
+  },
+  {
+   "id": "plumbing",
+   "label_ms": "Paip dan sanitari",
+   "label_en": "Plumbing",
+   "category": "binaan",
+   "synonyms": [
+    "plumbing",
+    "tukang paip",
+    "paip",
+    "sanitary",
+    "sanitari",
+    "pipe fitting"
+   ]
+  },
+  {
+   "id": "scaffolding",
+   "label_ms": "Perancah dan kerja tinggi",
+   "label_en": "Scaffolding and work at height",
+   "category": "binaan",
+   "synonyms": [
+    "scaffolding",
+    "perancah",
+    "scaffolder",
+    "rigging",
+    "rigger"
+   ]
+  },
+  {
+   "id": "site_supervision",
+   "label_ms": "Penyeliaan tapak binaan",
+   "label_en": "Construction site supervision",
+   "category": "pengurusan",
+   "synonyms": [
+    "site supervisor",
+    "penyelia tapak",
+    "site supervision",
+    "clerk of works",
+    "qs assistant",
+    "boq",
+    "bill of quantities",
+    "progress claim"
+   ]
+  },
+  {
+   "id": "surveying",
+   "label_ms": "Ukur tanah / ukur bahan",
+   "label_en": "Surveying",
+   "category": "binaan",
+   "synonyms": [
+    "surveying",
+    "ukur tanah",
+    "total station",
+    "theodolite",
+    "levelling"
+   ]
+  },
+  {
+   "id": "leadership",
+   "label_ms": "Kepimpinan dan penyeliaan pasukan",
+   "label_en": "Team leadership and supervision",
+   "category": "pengurusan",
+   "synonyms": [
+    "team leader",
+    "ketua pasukan",
+    "line leader",
+    "leadership",
+    "kepimpinan",
+    "supervisor",
+    "penyelia",
+    "supervising",
+    "menyelia",
+    "mengetuai",
+    "ketua kumpulan",
+    "group leader"
+   ]
+  },
+  {
+   "id": "shift_work",
+   "label_ms": "Bekerja secara syif",
+   "label_en": "Shift work",
+   "category": "umum",
+   "synonyms": [
+    "shift work",
+    "syif",
+    "bekerja syif",
+    "rotating shift",
+    "night shift",
+    "syif malam",
+    "24 jam"
+   ]
+  },
+  {
+   "id": "english",
+   "label_ms": "Bahasa Inggeris",
+   "label_en": "English",
+   "category": "bahasa",
+   "synonyms": [
+    "english",
+    "bahasa inggeris",
+    "spoken english",
+    "business english",
+    "muet"
+   ]
+  },
+  {
+   "id": "mandarin",
+   "label_ms": "Bahasa Mandarin",
+   "label_en": "Mandarin",
+   "category": "bahasa",
+   "synonyms": [
+    "mandarin",
+    "bahasa cina",
+    "chinese",
+    "bahasa mandarin",
+    "cantonese",
+    "kantonis"
+   ]
+  },
+  {
+   "id": "tamil",
+   "label_ms": "Bahasa Tamil",
+   "label_en": "Tamil",
+   "category": "bahasa",
+   "synonyms": [
+    "tamil",
+    "bahasa tamil"
+   ]
+  },
+  {
+   "id": "training_coaching",
+   "label_ms": "Latihan dan bimbingan pekerja",
+   "label_en": "Training and coaching",
+   "category": "pengurusan",
+   "synonyms": [
+    "training new",
+    "melatih",
+    "coaching",
+    "latihan pekerja",
+    "train operators",
+    "mentor",
+    "trainer",
+    "ttt",
+    "train the trainer"
+   ]
+  },
+  {
+   "id": "teaching",
+   "label_ms": "Pengajaran",
+   "label_en": "Teaching",
+   "category": "pendidikan",
+   "synonyms": [
+    "teaching",
+    "mengajar",
+    "pengajaran",
+    "guru",
+    "lesson plan",
+    "rancangan pengajaran",
+    "tutor",
+    "pendidik"
+   ]
+  },
+  {
+   "id": "project_management",
+   "label_ms": "Pengurusan projek",
+   "label_en": "Project management",
+   "category": "pengurusan",
+   "synonyms": [
+    "project management",
+    "pengurusan projek",
+    "pmp",
+    "gantt",
+    "project coordinator",
+    "koordinator projek"
+   ]
+  },
+  {
+   "id": "budgeting",
+   "label_ms": "Belanjawan dan kawalan kos",
+   "label_en": "Budgeting and cost control",
+   "category": "pengurusan",
+   "synonyms": [
+    "budgeting",
+    "belanjawan",
+    "cost control",
+    "kawalan kos",
+    "cost reduction",
+    "pengurangan kos"
+   ]
+  }
+ ]
+}

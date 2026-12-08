@@ -1,0 +1,51 @@
+<script>if (new URLSearchParams(location.search).get("embed") === "1") document.documentElement.classList.add("as-embed");</script>
+<link rel="stylesheet" href="/ai/assistant/assistant.css">
+
+<div class="kai-hero as-hero">
+  <div class="kai-wrap">
+    <div class="kai-crumbs"><a href="/">Laman Utama</a> &rsaquo; <a href="/kesuma-ai">KESUMA AI</a> &rsaquo; Pembantu Suara</div>
+    <h1>Pembantu Suara KESUMA AI <span class="kai-proto">Prototaip</span></h1>
+    <p>Tanya tentang hak pekerja dalam 7 bahasa. Taip atau cakap. Setiap jawapan memetik seksyen Akta yang tepat.</p>
+  </div>
+</div>
+
+<div class="kai-wrap as-wrap">
+  <div class="as-main" id="as-root">
+    <section class="kai-card as-card" aria-label="Sembang KESUMA AI">
+      <header class="as-head">
+        <div class="as-title"><strong>Bual dengan KESUMA AI</strong><span class="kai-small kai-muted">Jawapan dalam bahasa anda</span></div>
+        <label class="as-langsel"><span class="as-sr">Bahasa jawapan</span><select id="as-langsel" class="kai-select"></select></label>
+      </header>
+      <div id="as-demoslot"></div>
+      <div id="as-chat" class="as-chat" aria-live="polite"></div>
+      <div id="as-chips" class="as-chips kai-scroll-x" aria-label="Contoh soalan" hidden></div>
+      <div class="as-foot">
+        <div id="as-rec" class="as-rec" hidden><span id="as-bars" class="as-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="as-rec-t">Merakam 0:00</span><span class="as-rec-h">Ketik mikrofon sekali lagi untuk hantar</span></div>
+        <div class="as-composer">
+          <textarea id="as-input" class="kai-textarea as-input" rows="1" maxlength="2000" placeholder="Taip soalan anda…" aria-label="Soalan anda"></textarea>
+          <button type="button" id="as-mic" class="kai-btn navy icon as-btn" aria-label="Rakam suara" title="Ketik untuk rakam, ketik lagi untuk hantar"></button>
+          <button type="button" id="as-send" class="kai-btn icon as-btn" aria-label="Hantar" title="Hantar"></button>
+        </div>
+        <div id="as-hint" class="as-hint kai-small kai-muted">Ketik mikrofon untuk bercakap. Ketik lagi untuk hantar sebagai nota suara.</div>
+      </div>
+    </section>
+
+    <aside class="as-side">
+      <div class="kai-card accent">
+        <h3>Cara ia berfungsi</h3>
+        <ol class="as-how">
+          <li>Kenal bahasa anda.</li>
+          <li>Padankan dengan 23 topik hak pekerja.</li>
+          <li>Jawab dalam bahasa anda, petik Akta.</li>
+          <li>Beri hubungan agensi dan butang aduan.</li>
+        </ol>
+        <p class="kai-small kai-muted">Tiada AI luar. Maklumat am, bukan nasihat guaman.</p>
+      </div>
+      <details class="kai-more">
+        <summary>Sumber undang-undang</summary>
+        <div><ul id="as-sources" class="as-sources kai-small"><li class="kai-muted">Memuatkan…</li></ul></div>
+      </details>
+    </aside>
+  </div>
+</div>
+<script src="/ai/assistant/assistant.js" defer></script>

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+site/
+tools/bin/
+data/logs/
+data/runtime/
+data/probe/
+data/shots/
+data/share_password.txt
+docs/onepager/preview*.png
+docs/onepager/shots_sheet.png

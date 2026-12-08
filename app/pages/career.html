@@ -1,0 +1,94 @@
+﻿<link rel="stylesheet" href="/ai/career/career.css">
+<div class="kai-hero"><div class="kai-wrap">
+  <div class="kai-crumbs"><a href="/">Laman Utama</a> &rsaquo; <a href="/kesuma-ai">KESUMA AI</a> &rsaquo; Career Copilot</div>
+  <h1>Career Copilot: dari CV ke kerja ke kursus <span class="kai-proto">Prototaip</span></h1>
+  <p>Muat naik CV. Kami cari kod MASCO, padankan jawatan, tunjuk jurang kemahiran dan cadangkan kursus JTM terdekat, dalam satu perjalanan MyFutureJobs, JTM, PTPK dan PERKESO.</p>
+</div></div>
+
+<div class="kai-wrap cc" id="cc" data-state="idle">
+  <div id="cc-demo-host"></div>
+
+  <section class="kai-card accent cc-input" aria-labelledby="cc-in-h">
+    <h2 class="kai-section-title" id="cc-in-h">CV anda</h2>
+    <div class="kai-cols cc-cols">
+      <div>
+        <div class="kai-drop" id="cc-drop" tabindex="0" role="button" aria-label="Muat naik CV: seret fail ke sini atau tekan Enter untuk memilih">
+          <svg class="cc-ico" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg>
+          <b id="cc-drop-t">Seret CV ke sini atau ketik untuk pilih</b>
+          <span class="kai-small" id="cc-drop-s">PDF, DOCX atau TXT, sehingga 5 MB</span>
+          <input type="file" id="cc-file" accept=".pdf,.docx,.txt,application/pdf">
+        </div>
+        <p class="kai-small kai-muted cc-priv">CV diproses dalam memori sahaja. Tidak disimpan pada cakera dan tidak dihantar ke AI luar.</p>
+      </div>
+      <div>
+        <label class="kai-field"><span class="kai-label">atau tampal teks CV</span>
+          <textarea class="kai-textarea" id="cc-text" rows="4" placeholder="Contoh: Pemandu Lori Berat, 8 tahun pengalaman, Lesen GDL, Klang, Selangor"></textarea></label>
+        <label class="kai-field cc-town"><span class="kai-label">Bandar anda (pilihan)</span>
+          <select class="kai-select" id="cc-town"><option value="">Kesan dari CV</option></select></label>
+      </div>
+    </div>
+    <div class="cc-actions">
+      <button class="kai-btn" id="cc-go" type="button">Analisis CV</button>
+      <span class="kai-small kai-muted cc-try">Cuba CV contoh:</span>
+      <div class="kai-scroll-x cc-samples">
+        <button class="kai-chip" type="button" data-sample="pdf">Operator pengeluaran (PDF)</button>
+        <button class="kai-chip" type="button" data-sample="pemandu">Pemandu lori</button>
+        <button class="kai-chip" type="button" data-sample="kerani">Kerani pentadbiran</button>
+      </div>
+    </div>
+    <div class="kai-note danger cc-err" id="cc-err" role="alert" hidden></div>
+  </section>
+
+  <details class="kai-more cc-steps" id="cc-steps" hidden>
+    <summary>Cara CV anda dibaca</summary>
+    <div class="cc-steps-body">
+      <div class="cc-doc" id="cc-doc" aria-hidden="true"><i></i><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div>
+      <ol class="cc-step-list" id="cc-step-list" aria-live="polite"></ol>
+    </div>
+  </details>
+
+  <div id="cc-result" aria-live="polite" hidden>
+    <section class="kai-card accent cc-summary" aria-labelledby="cc-sum-h">
+      <h2 class="kai-section-title" id="cc-sum-h">Keputusan anda</h2>
+      <p class="cc-headline" id="cc-headline"></p>
+      <div class="kai-stats" id="cc-stats"></div>
+      <p class="kai-small kai-muted cc-proto"><b>Prototaip.</b> Jawatan kosong ialah data contoh, bukan iklan sebenar MyFutureJobs. Tarikh ambilan kursus ialah data sintetik.</p>
+    </section>
+
+    <section class="cc-sec" aria-labelledby="cc-j-h">
+      <h2 class="kai-section-title" id="cc-j-h">Perjalanan anda merentas agensi</h2>
+      <ol class="cc-journey" id="cc-journey"></ol>
+    </section>
+
+    <section class="cc-sec" aria-labelledby="cc-jobs-h">
+      <div class="cc-sec-head"><h2 class="kai-section-title" id="cc-jobs-h">3 jawatan paling sepadan</h2>
+        <span class="kai-badge info">Data contoh</span>
+        <a class="kai-btn ghost small" href="https://www.myfuturejobs.gov.my/" target="_blank" rel="noopener">Cari jawatan sebenar</a></div>
+      <div class="kai-grid cc-jobs" id="cc-jobs"></div>
+    </section>
+
+    <section class="kai-card cc-gap" aria-labelledby="cc-gap-h">
+      <h2 class="kai-section-title" id="cc-gap-h">Jurang kemahiran</h2>
+      <div id="cc-gap"></div>
+    </section>
+
+    <section class="cc-sec" aria-labelledby="cc-course-h">
+      <div class="cc-sec-head"><h2 class="kai-section-title" id="cc-course-h">Kursus JTM yang menutup jurang</h2><span class="kai-badge info">Paling dekat dahulu</span></div>
+      <div class="kai-grid cc-courses" id="cc-courses"></div>
+      <details class="kai-more cc-more-courses" id="cc-more-courses" hidden><summary id="cc-more-courses-s">Lihat lagi</summary><div class="kai-grid cc-courses" id="cc-courses-more"></div></details>
+      <div id="cc-short"></div>
+    </section>
+
+    <section class="kai-card cc-profile" aria-labelledby="cc-prof-h">
+      <h2 class="kai-section-title" id="cc-prof-h">Apa yang kami baca daripada CV</h2>
+      <div class="cc-facts" id="cc-facts"></div>
+      <div class="kai-scroll-x cc-titles" id="cc-titles" aria-label="Jawatan dalam CV"></div>
+      <div class="cc-skills" id="cc-skills" aria-label="Kemahiran dikesan"></div>
+    </section>
+
+    <div class="kai-note cc-notes" id="cc-notes" hidden></div>
+    <details class="kai-more cc-sources"><summary>Sumber dan had</summary><div id="cc-sources" class="kai-small"></div></details>
+  </div>
+</div>
+<script src="/ai/career/career.js" defer></script>
+

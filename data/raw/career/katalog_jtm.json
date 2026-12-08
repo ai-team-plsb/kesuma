@@ -1,0 +1,1596 @@
+{
+ "source": "https://mohon.tvet.gov.my/awam-kursus/katalog (Ambilan 1/2027)",
+ "total_seen": 980,
+ "courses": [
+  {
+   "name": "TF01 Sijil Teknologi Komputer (Sistem) - TVET Tahfiz #",
+   "ref": "IT-020-3:2013 Operasi Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS SELANDAR (ILP SELANDAR), MELAKA",
+   "sector": "Awam",
+   "page": 1,
+   "id": null
+  },
+  {
+   "name": "SFPD03P Sijil Teknologi Automotif (Pembuatan) # (Diploma Integrasi)",
+   "ref": "MC-031-3:2015 Pembuatan Logam Penekanan Dai ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "PROTON INSTITUTE (ADTEC MELAKA), MELAKA",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "DTAS34 Diploma Teknologi Automotif Servis (DKM Tahap 4)",
+   "ref": "G452-002-4:2017 Operasi Servis Selepas Jualan – Kenderaan Bermotor ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "PROTON INSTITUTE (ADTEC MELAKA), MELAKA",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "DAME34 Diploma Teknologi Mekatronik (DKM Tahap 4)",
+   "ref": "MC-091-4:2016 Sokongan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "PROTON INSTITUTE (ADTEC MELAKA), MELAKA",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "SAME03P Sijil Teknologi Automotif (Automasi Industri) # (Diploma Integrasi)",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "PROTON INSTITUTE (ADTEC MELAKA), MELAKA",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "G01 Diploma Teknologi Komputer Sistem (DKM Tahap 4)",
+   "ref": "IT-020-4:2013 Pentadbiran Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "PROTON INSTITUTE (ADTEC MELAKA), MELAKA",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "DETL34 Diploma Teknologi Telekomunikasi (DKM Tahap 4)",
+   "ref": "EE-321-4:2012 Pengurusan Infrastruktur Penghantaran ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "PROTON INSTITUTE (ADTEC MELAKA), MELAKA",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS MERSING (ILP MERSING), JOHOR",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "STAS03 Sijil Teknologi Automotif Servis",
+   "ref": "G452-002-3:2018 SERVIS DIAGNOSTIK – KENDERAAN RINGAN ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS MERSING (ILP MERSING), JOHOR",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "SMPU03 Sijil Teknologi Penyejukbekuan dan Penyamanan Udara",
+   "ref": "F432-008-3:2021 Pemasangan dan Penyelenggaraan Tiga Fasa Pemanasan, Pengudaraan, Penyamanan Udara dan Penyejukbekuan (HVAC&amp;R) ",
+   "fee_register": "RM 750",
+   "fee_study": "RM -0.01",
+   "institute": "ADTEC JTM KAMPUS MERSING (ILP MERSING), JOHOR",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "SFRP03T Sijil Teknologi Rekabentuk Produk Industri - TVET Tahfiz #",
+   "ref": "MC-040-3:2013 Pembangunan Produk Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS SELANDAR (ILP SELANDAR), MELAKA",
+   "sector": "Awam",
+   "page": 8,
+   "id": null
+  },
+  {
+   "name": "SFMG03T Sijil Teknologi Minyak dan Gas (Lukisan Perpaipan) - TVET Tahfiz #",
+   "ref": "OG-022-3:2013 Piping Drafting (Oil &amp; Gas) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS SELANDAR (ILP SELANDAR), MELAKA",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SIMI03T Sijil Teknologi Multimedia Interaktif - TVET Tahfiz #",
+   "ref": "J582-001-3:2019 Rekabentuk Multimedia Interaktif ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS SELANDAR (ILP SELANDAR), MELAKA",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "RM -0.01",
+   "institute": "ADTEC JTM KAMPUS TANGKAK (ILP TANGKAK), JOHOR",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SWFL03 Sijil Teknologi Fabrikasi Struktur Logam (Minyak Dan Gas)",
+   "ref": "OG-011-3:2011 Operasi Fabrikasi Struktur Logam (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS TANGKAK (ILP TANGKAK), JOHOR",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SFCM03 Sijil Teknologi CADD Mekanikal Pembuatan",
+   "ref": "MC-080-3:2013 Pelukisan Pelan Mekanikal ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS TANGKAK (ILP TANGKAK), JOHOR",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SFPM03 Sijil Teknologi Pembuatan (Perkakasan Mould)",
+   "ref": "MC-030-3:2015 Pembuatan Acuan Suntikan Plastik ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS TANGKAK (ILP TANGKAK), JOHOR",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SAME03 Sijil Teknologi Mekatronik",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS TANGKAK (ILP TANGKAK), JOHOR",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SIKR03 Sijil Teknologi Komputer Rangkaian",
+   "ref": "J619-003-3:2023 PERKHIDMATAN RANGKAIAN KOMPUTER ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS TANGKAK (ILP TANGKAK), JOHOR",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS JITRA (ILP JITRA), KEDAH",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS JITRA (ILP JITRA), KEDAH",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "STAS03 Sijil Teknologi Automotif Servis",
+   "ref": "G452-002-3:2018 SERVIS DIAGNOSTIK – KENDERAAN RINGAN ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS JITRA (ILP JITRA), KEDAH",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "DTKP34 Diploma Teknologi Kenderaan Perdagangan Berat (DKM Tahap 4)",
+   "ref": "G452-002-4:2017 Operasi Servis Selepas Jualan – Kenderaan Bermotor ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS JITRA (ILP JITRA), KEDAH",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SMPU03 Sijil Teknologi Penyejukbekuan dan Penyamanan Udara",
+   "ref": "F432-008-3:2021 Pemasangan dan Penyelenggaraan Tiga Fasa Pemanasan, Pengudaraan, Penyamanan Udara dan Penyejukbekuan (HVAC&amp;R) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS JITRA (ILP JITRA), KEDAH",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS JITRA (ILP JITRA), KEDAH",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA BHARU (ILP KOTA BHARU), KELANTAN",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "STAS03 Sijil Teknologi Automotif Servis",
+   "ref": "G452-002-3:2018 SERVIS DIAGNOSTIK – KENDERAAN RINGAN ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA BHARU (ILP KOTA BHARU), KELANTAN",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SMPU03 Sijil Teknologi Penyejukbekuan dan Penyamanan Udara",
+   "ref": "F432-008-3:2021 Pemasangan dan Penyelenggaraan Tiga Fasa Pemanasan, Pengudaraan, Penyamanan Udara dan Penyejukbekuan (HVAC&amp;R) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA BHARU (ILP KOTA BHARU), KELANTAN",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA BHARU (ILP KOTA BHARU), KELANTAN",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SCRP03 Sijil Teknologi Rekabentuk &amp; Pengeluaran Perabot",
+   "ref": "RB-050-3:2012 Operasi Pembuatan Perabot ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA BHARU (ILP KOTA BHARU), KELANTAN",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SCSS03 Sijil Teknologi Binaan Sivil dan Struktur",
+   "ref": "CVS3 Penyelia Awam &amp; Struktur ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA BHARU (ILP KOTA BHARU), KELANTAN",
+   "sector": "Awam",
+   "page": 9,
+   "id": null
+  },
+  {
+   "name": "SAME03 Sijil Teknologi Mekatronik",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA SAMARAHAN (ILP KOTA SAMARAHAN), SARAWAK",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "DIKR34 Diploma Teknologi Komputer Rangkaian (DKM Tahap 4)",
+   "ref": "J619-004-4:2024 RANGKAIAN KOMPUTER ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KUALA LANGAT (ILP KUALA LANGAT), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "G05 Diploma Teknologi Multimedia Interaktif (DKM Tahap 4)",
+   "ref": "IT-070-4:2011 Pembangunan Kandungan Kreatif ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KUALA LANGAT (ILP KUALA LANGAT), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "SCCS03 Sijil Teknologi CADD-Senibina",
+   "ref": "BC-050-3:2013 Lukisan Pelan Senibina ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA LANGAT (ILP KUALA LANGAT), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "SRRG03 Sijil Teknologi Rekabentuk Grafik",
+   "ref": "PR-024-3:2012 Rekaan Grafik ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS NIBONG TEBAL (ILP NIBONG TEBAL), PULAU PINANG",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "SRPD03 Sijil Teknologi Percetakan Digital",
+   "ref": "C181-001-3:2023 PRODUKSI PERCETAKAN DIGITAL ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS NIBONG TEBAL (ILP NIBONG TEBAL), PULAU PINANG",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "SCCS03 Lukisan Pelan Senibina",
+   "ref": "BC-050-3:2013 Lukisan Pelan Senibina ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS SERIAN (ILP SERIAN), SARAWAK",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "DWKA34 Diploma Teknologi Kimpalan (DKM Tahap 4)",
+   "ref": "MC-024-4:2012 PENGURUSAN TEKNOLOGI KIMPALAN ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS SHAH ALAM (ADTEC SHAH ALAM), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "DFPP34 Diploma Teknologi Pembuatan (Pemesinan) (DKM Tahap 4)",
+   "ref": "C259-006-4:2020 Pembangunan Rekabentuk &amp; Pengaturcaraan Pemesinan ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS SHAH ALAM (ADTEC SHAH ALAM), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "DMPU34 Diploma Teknologi Penyejukbekuan dan Penyamanan Udara (DKM Tahap 4)",
+   "ref": "ME-020-4:2012 Pengurusan Rekabentuk, Pemasangan &amp; Penyelenggaraan HVAC ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS SHAH ALAM (ADTEC SHAH ALAM), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "DMEK34 Diploma Teknologi Elektrik Kuasa (DKM Tahap 4) #",
+   "ref": "F432-005-4:2019 Pemasangan dan Penyelenggaraan Elektrik Voltan Rendah ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 5424",
+   "institute": "ADTEC JTM KAMPUS SHAH ALAM (ADTEC SHAH ALAM), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "VK13 Diploma Teknologi Penyelenggaraan Kapal Terbang #",
+   "ref": "TP-060-4:2013 OPERASI PENYELENGGARAAN PESAWAT DAN PERSIJILAN ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 22040",
+   "institute": "ADTEC JTM KAMPUS SHAH ALAM (ADTEC SHAH ALAM), SELANGOR",
+   "sector": "Awam",
+   "page": 10,
+   "id": null
+  },
+  {
+   "name": "SSMM03 Sijil Teknologi Minyak dan Gas (Mekanikal - Plant Downstream) (Diploma Integrasi)",
+   "ref": "OG-015-3:2012 Operasi Loji Mekanikal (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BATU PAHAT (ADTEC BATU PAHAT), JOHOR",
+   "sector": "Awam",
+   "page": 12,
+   "id": null
+  },
+  {
+   "name": "SAME03 Sijil Teknologi Mekatronik (Diploma Integrasi)",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BATU PAHAT (ADTEC BATU PAHAT), JOHOR",
+   "sector": "Awam",
+   "page": 12,
+   "id": null
+  },
+  {
+   "name": "SEEI03 Sijil Teknologi Elektronik (Diploma Integrasi)",
+   "ref": "C264-001-3:2025 Pembaikan dan Penyelenggaraan Peralatan dan Perkakasan Elektronik ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BATU PAHAT (ADTEC BATU PAHAT), JOHOR",
+   "sector": "Awam",
+   "page": 12,
+   "id": null
+  },
+  {
+   "name": "DWKA34 Diploma Teknologi Kimpalan (DKM Tahap 4)",
+   "ref": "MC-024-4:2012 PENGURUSAN TEKNOLOGI KIMPALAN ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS BATU PAHAT (ADTEC BATU PAHAT), JOHOR",
+   "sector": "Awam",
+   "page": 12,
+   "id": null
+  },
+  {
+   "name": "DIKR34 Diploma Teknologi Komputer Rangkaian (DKM Tahap 4)",
+   "ref": "J619-004-4:2024 RANGKAIAN KOMPUTER ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS BATU PAHAT (ADTEC BATU PAHAT), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "DICS34 Diploma Teknologi Keselamatan SIber (DKM Tahap 4) #",
+   "ref": "J620-001-4:2025 OPERASI PERTAHANAN KESELAMATAN SIBER ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS BATU PAHAT (ADTEC BATU PAHAT), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BUKIT KATIL (ILP BUKIT KATIL), MELAKA",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BUKIT KATIL (ILP BUKIT KATIL), MELAKA",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BUKIT KATIL (ILP BUKIT KATIL), MELAKA",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SEIP03 Sijil Teknologi Instrumen Perindustrian",
+   "ref": "EE-230-3:2013 Operasi &amp; Penyelenggaraan Instrumentasi Perindustrian &amp; Kawalan ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BUKIT KATIL (ILP BUKIT KATIL), MELAKA",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "DMEK34 Diploma Teknologi Elektrik Kuasa (DKM Tahap 4) #",
+   "ref": "F432-005-4:2019 Pemasangan dan Penyelenggaraan Elektrik Voltan Rendah ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 5424",
+   "institute": "ADTEC JTM KAMPUS BINTULU (ADTEC BINTULU), SARAWAK",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "DWKA34 Diploma Teknologi Kimpalan (DKM Tahap 4)",
+   "ref": "MC-024-4:2012 PENGURUSAN TEKNOLOGI KIMPALAN ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS BINTULU (ADTEC BINTULU), SARAWAK",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "DWPM34 Diploma Teknologi Pemasangan Paip Minyak dan Gas (DKM Tahap 4)",
+   "ref": "OG-010-4:2012 Pengurusan Fabrikasi Paip(Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS BINTULU (ADTEC BINTULU), SARAWAK",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SFPP03 Sijil Teknologi Pembuatan Pemesinan",
+   "ref": "C259-006-3:2020 OPERASI PEMESINAN CNC ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PASIR GUDANG (ILP PASIR GUDANG), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SWFL03 Sijil Teknologi Fabrikasi Struktur Logam (Minyak Dan Gas)",
+   "ref": "OG-011-3:2011 Operasi Fabrikasi Struktur Logam (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PASIR GUDANG (ILP PASIR GUDANG), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "STAS03 Sijil Teknologi Automotif Servis",
+   "ref": "G452-002-3:2018 SERVIS DIAGNOSTIK – KENDERAAN RINGAN ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PASIR GUDANG (ILP PASIR GUDANG), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SSMM03 Sijil Teknologi Minyak dan Gas (Mekanikal - Plant Downstream)",
+   "ref": "OG-015-3:2012 Operasi Loji Mekanikal (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PASIR GUDANG (ILP PASIR GUDANG), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SEIP03 Sijil Teknologi Instrumen Perindustrian",
+   "ref": "EE-230-3:2013 Operasi &amp; Penyelenggaraan Instrumentasi Perindustrian &amp; Kawalan ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PASIR GUDANG (ILP PASIR GUDANG), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SEEI03 Sijil Teknologi Elektronik",
+   "ref": "C264-001-3:2025 Pembaikan dan Penyelenggaraan Peralatan dan Perkakasan Elektronik ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PASIR GUDANG (ILP PASIR GUDANG), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PASIR GUDANG (ILP PASIR GUDANG), JOHOR",
+   "sector": "Awam",
+   "page": 13,
+   "id": null
+  },
+  {
+   "name": "F55 Diploma Kejuruteraan Elektronik (Sistem Terbenam)",
+   "ref": " MQA/FA15654 Diploma Kejuruteraan Elektronik (Sistem Terbenam)",
+   "fee_register": "RM 350",
+   "fee_study": "-",
+   "institute": "TVETMARA MARA-JAPAN INDUSTRIAL INSTITUTE (MARA JAPAN INDUSTRIAL INSTITUTE), SELANGOR",
+   "sector": "Awam",
+   "page": 14,
+   "id": null
+  },
+  {
+   "name": "F57 Diploma Kejuruteraan Elektronik (Pengukuran Elektronik &amp; Kawalan)",
+   "ref": " MQA/FA15650 Diploma Kejuruteraan Elektronik (Pengukuran Elektronik &amp; Kawalan)",
+   "fee_register": "RM 350",
+   "fee_study": "-",
+   "institute": "TVETMARA MARA-JAPAN INDUSTRIAL INSTITUTE (MARA JAPAN INDUSTRIAL INSTITUTE), SELANGOR",
+   "sector": "Awam",
+   "page": 14,
+   "id": null
+  },
+  {
+   "name": "SAME03 Sijil Teknologi Mekatronik",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KANGAR (ILP KANGAR), PERLIS",
+   "sector": "Awam",
+   "page": 14,
+   "id": null
+  },
+  {
+   "name": "SFPP03 Sijil Teknologi Pembuatan Pemesinan",
+   "ref": "C259-006-3:2020 OPERASI PEMESINAN CNC ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KANGAR (ILP KANGAR), PERLIS",
+   "sector": "Awam",
+   "page": 14,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KANGAR (ILP KANGAR), PERLIS",
+   "sector": "Awam",
+   "page": 14,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KANGAR (ILP KANGAR), PERLIS",
+   "sector": "Awam",
+   "page": 14,
+   "id": null
+  },
+  {
+   "name": "SAME03 Sijil Teknologi Mekatronik",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BUKIT KATIL (ILP BUKIT KATIL), MELAKA",
+   "sector": "Awam",
+   "page": 15,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SFPP03 Sijil Teknologi Pembuatan (Pemesinan)",
+   "ref": "C259-006-3:2020 OPERASI PEMESINAN CNC ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SMPU03 Sijil Teknologi Penyejukbekuan dan Penyamanan Udara",
+   "ref": "F432-008-3:2021 Pemasangan dan Penyelenggaraan Tiga Fasa Pemanasan, Pengudaraan, Penyamanan Udara dan Penyejukbekuan (HVAC&amp;R) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "STEH03 Sijil Teknologi Automotif (Kenderaan Elektrik Hibrid)",
+   "ref": "G452-007-3:2019 Servis Kereta Elektrik dan Hibrid ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "DTAS34 Diploma Teknologi Automotif Servis (DKM Tahap 4)",
+   "ref": "G452-002-4:2017 Operasi Servis Selepas Jualan – Kenderaan Bermotor ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "F01 Sijil Teknologi Komputer (Sistem)",
+   "ref": "IT-020-3:2013 Operasi Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "DMEK34 Diploma Teknologi Elektrik Kuasa (DKM Tahap 4) #",
+   "ref": "F432-005-4:2019 Pemasangan dan Penyelenggaraan Elektrik Voltan Rendah ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 5424",
+   "institute": "ADTEC JTM KAMPUS KUALA LUMPUR (ILP KUALA LUMPUR), W.PERSEKUTUAN (KL)",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SFPP03 Sijil Teknologi Pembuatan (Pemesinan)",
+   "ref": "C259-006-3:2020 OPERASI PEMESINAN CNC ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PEDAS (ILP PEDAS), NEGERI SEMBILAN",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SWFL03 Sijil Teknologi Fabrikasi Struktur Logam (Minyak dan Gas)",
+   "ref": "OG-011-3:2011 Operasi Fabrikasi Struktur Logam (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PEDAS (ILP PEDAS), NEGERI SEMBILAN",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PEDAS (ILP PEDAS), NEGERI SEMBILAN",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SCCS03 Sijil Teknologi CADD Senibina",
+   "ref": "BC-050-3:2013 Lukisan Pelan Senibina ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PEDAS (ILP PEDAS), NEGERI SEMBILAN",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SAME03 Sijil Teknologi Mekatronik",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PEDAS (ILP PEDAS), NEGERI SEMBILAN",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SETL03 Sijil Teknologi Telekomunikasi",
+   "ref": "EE-321-3:2012 PEMASANGAN &amp; PENYELENGGARAAN INFRASTRUKTUR PENGHANTARAN ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PEDAS (ILP PEDAS), NEGERI SEMBILAN",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "DAME04 Diploma Teknologi Mekatronik",
+   "ref": "MC-091-4:2016 Sokongan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "ADTEC JTM KAMPUS SHAH ALAM (ADTEC SHAH ALAM), SELANGOR",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "STEV03 SIJIL TEKNOLOGI AUTOMOTIF SERVIS (KENDERAAN ELEKTRIK) (Diploma Integrasi)",
+   "ref": "G452-010-3:2023 DIAGNOSTIK DAN PEMBAIKAN KENDERAAN ELEKTRIK BATERI (BEV) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "PROTON INSTITUTE (ADTEC MELAKA), MELAKA",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "DAME04 Diploma Teknologi Mekatronik",
+   "ref": "MC-091-4:2016 Sokongan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "ADTEC JTM KAMPUS KULIM (ADTEC KULIM), KEDAH",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "DFPP04 Diploma Teknologi Pembuatan (Pemesinan)",
+   "ref": "C259-006-4:2020 Pembangunan Rekabentuk &amp; Pengaturcaraan Pemesinan ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "ADTEC JTM KAMPUS KULIM (ADTEC KULIM), KEDAH",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "DETL34 Diploma Teknologi Telekomunikasi (DKM Tahap 4)",
+   "ref": "EE-321-4:2012 Pengurusan Infrastruktur Penghantaran ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KULIM (ADTEC KULIM), KEDAH",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SAIK03 SIJIL TEKNOLOGI INSTRUMEN (KAWALAN PROSES)",
+   "ref": "M749-010-3:2025 PELAKSANAAN KAWALAN PROSES ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KEPALA BATAS (ILP KEPALA BATAS), PULAU PINANG",
+   "sector": "Awam",
+   "page": 16,
+   "id": null
+  },
+  {
+   "name": "SETL03 Sijil Teknologi Telekomunikasi",
+   "ref": "EE-321-3:2012 PEMASANGAN &amp; PENYELENGGARAAN INFRASTRUKTUR PENGHANTARAN ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KEPALA BATAS (ILP KEPALA BATAS), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SMPU03 Sijil Teknologi Penyejukbekuan dan Penyamanan Udara",
+   "ref": "F432-008-3:2021 Pemasangan dan Penyelenggaraan Tiga Fasa Pemanasan, Pengudaraan, Penyamanan Udara dan Penyejukbekuan (HVAC&amp;R) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KEPALA BATAS (ILP KEPALA BATAS), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DMEK34 Diploma Teknologi Elektrik Kuasa (DKM Tahap 4) #",
+   "ref": "F432-005-4:2019 Pemasangan dan Penyelenggaraan Elektrik Voltan Rendah ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 5424",
+   "institute": "ADTEC JTM KAMPUS KEPALA BATAS (ILP KEPALA BATAS), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PERAI (ILP PERAI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "F01 Sijil Teknologi Komputer Sistem",
+   "ref": "IT-020-3:2013 Operasi Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS PERAI (ILP PERAI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DIKR34T RANGKAIAN KOMPUTER",
+   "ref": "J619-004-4:2024 RANGKAIAN KOMPUTER ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS SELANDAR (ILP SELANDAR), MELAKA",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DEEI04 Diploma Teknologi Elektronik",
+   "ref": "C264-001-4:2025 PEMBANGUNAN PRODUK ELEKTRONIK ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DAMJ04 Diploma Teknologi Mekatronik",
+   "ref": "MC-091-4:2016 SOKONGAN SISTEM KEJURUTERAAN AUTOMASI INDUSTRI ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DFPJ04 Diploma Teknologi Pembuatan (Pemesinan)",
+   "ref": "C259-006-4:2020 Pembangunan Rekabentuk &amp; Pengaturcaraan Pemesinan ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "VJ12 Diploma Teknologi Komputer",
+   "ref": "IT-020-4:2013 Pentadbiran Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DEEI34 Diploma Teknologi Elektronik (DKM Tahap 4)",
+   "ref": "C264-001-4:2025 PEMBANGUNAN PRODUK ELEKTRONIK ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DAME34 Diploma Teknologi Mekatronik (DKM Tahap 4)",
+   "ref": "MC-091-4:2016 SOKONGAN SISTEM KEJURUTERAAN AUTOMASI INDUSTRI ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DFPP34 Diploma Teknologi Pembuatan (Pemesinan) (DKM Tahap 4)",
+   "ref": "C259-006-4:2020 Pembangunan Rekabentuk &amp; Pengaturcaraan Pemesinan ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "G01 Diploma Teknologi Komputer Sistem (DKM Tahap 4)",
+   "ref": "IT-020-4:2013 Pentadbiran Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "INSTITUT TEKNIKAL JEPUN MALAYSIA (JMTI), PULAU PINANG",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SFCM03 Sijil Teknologi CADD Mekanikal Pembuatan",
+   "ref": "MC-080-3:2013 Pelukisan Pelan Mekanikal ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SFPD03 Sijil Teknologi Pembuatan (Perkakasan Dai)",
+   "ref": "MC-031-3:2015 Pembuatan Logam Penekanan Dai ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SMPU03 Sijil Teknologi Penyejukbekuan dan Penyamanan Udara",
+   "ref": "F432-008-3:2021 Pemasangan dan Penyelenggaraan Tiga Fasa Pemanasan, Pengudaraan, Penyamanan Udara dan Penyejukbekuan (HVAC&amp;R) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SWFL03 Sijil Teknologi Fabrikasi Struktur Logam (Minyak dan Gas)",
+   "ref": "OG-011-3:2011 Operasi Fabrikasi Struktur Logam (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 17,
+   "id": null
+  },
+  {
+   "name": "DFCM34 Diploma Teknologi CADD Mekanikal Pembuatan (Tahap 4)",
+   "ref": "MC-080-4:2013 Pentadbiran Servis Pelukisan Pelan Mekanikal ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "DSJK04 Diploma Teknologi Jaminan Kualiti",
+   "ref": "M712-014-4:2024 JAMINAN KUALITI INDUSTRI ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "ADTEC JTM KAMPUS TAIPING (ADTEC TAIPING), PERAK",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "VK08 Diploma Teknologi Mekanikal (Pemprosesan Bahan)",
+   "ref": "MT-020-4:2016 Pentadbiran Teknikal Pengeluaran Seramik Termaju ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "ADTEC JTM KAMPUS TAIPING (ADTEC TAIPING), PERAK",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "G01 Diploma Teknologi Komputer Sistem (DKM Tahap 4)",
+   "ref": "IT-020-4:2013 Pentadbiran Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS TAIPING (ADTEC TAIPING), PERAK",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "SETL03 Sijil Teknologi Telekomunikasi",
+   "ref": "EE-321-3:2012 PEMASANGAN &amp; PENYELENGGARAAN INFRASTRUKTUR PENGHANTARAN ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS MIRI (ILP MIRI), SARAWAK",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "SIKR03 Sijil Teknologi Komputer Rangkaian",
+   "ref": "J619-003-3:2023 PERKHIDMATAN RANGKAIAN KOMPUTER ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS MIRI (ILP MIRI), SARAWAK",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "DMEK34 Diploma Teknologi Elektrik Kuasa (DKM Tahap 4) #",
+   "ref": "F432-005-4:2019 Pemasangan dan Penyelenggaraan Elektrik Voltan Rendah ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 5424",
+   "institute": "ADTEC JTM KAMPUS MIRI (ILP MIRI), SARAWAK",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "SCCS03 Sijil Teknologi CADD Senibina",
+   "ref": "BC-050-3:2013 Lukisan Pelan Senibina ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA KINABALU (ILP KOTA KINABALU), SABAH",
+   "sector": "Awam",
+   "page": 18,
+   "id": null
+  },
+  {
+   "name": "SAME03 Sijil Teknologi Mekatronik",
+   "ref": "MC-091-3:2016 Pemasangan Sistem Kejuruteraan Automasi Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA KINABALU (ILP KOTA KINABALU), SABAH",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SIKR03 Sijil Teknologi Komputer Rangkaian",
+   "ref": "J619-003-3:2023 PERKHIDMATAN RANGKAIAN KOMPUTER ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA KINABALU (ILP KOTA KINABALU), SABAH",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KOTA KINABALU (ILP KOTA KINABALU), SABAH",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS SANDAKAN (ILP SANDAKAN), SABAH",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "STAS03 Sijil Teknologi Automotif Servis",
+   "ref": "G452-002-3:2018 SERVIS DIAGNOSTIK – KENDERAAN RINGAN ",
+   "fee_register": "RM 750",
+   "fee_study": "RM -0.01",
+   "institute": "ADTEC JTM KAMPUS SANDAKAN (ILP SANDAKAN), SABAH",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "DTAS34 Diploma Teknologi Automotif Servis (DKM Tahap 4)",
+   "ref": "G452-002-4:2017 Operasi Servis Selepas Jualan – Kenderaan Bermotor ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS BINTULU (ADTEC BINTULU), SARAWAK",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SSMM03 Sijil Teknologi Minyak dan Gas (Mekanikal Plant Downstream)",
+   "ref": "OG-015-3:2012 Operasi Loji Mekanikal (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SMET03 Sijil Teknologi Elektrik Pendawaian Tiga Fasa",
+   "ref": "F432-005-3:2019 Pemasangan dan Penyelenggaraan Elektrik Tiga Fasa ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SMPU03 Sijil Teknologi Penyejukbekuan dan Penyamanan Udara",
+   "ref": "F432-008-3:2021 Pemasangan dan Penyelenggaraan Tiga Fasa Pemanasan, Pengudaraan, Penyamanan Udara dan Penyejukbekuan (HVAC&amp;R) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "F01 Sijil Teknologi Komputer (Sistem)",
+   "ref": "IT-020-3:2013 Operasi Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SCBP03 Sijil Teknologi Binaan Paip dan Sanitari",
+   "ref": "F432-002-3:2017 PENYELIAAN PEMASANGAN PERPAIPAN DAN KUMBAHAN ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SCBF03 Sijil Teknologi Penyelenggaraan Bangunan dan Fasiliti",
+   "ref": "BC-070-3:2014 PENYELIAAN OPERASI &amp; PENYELENGGARAAN BANGUNAN ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS LABUAN (ILP LABUAN), W.PERSEKUTUAN (LABUAN)",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS IPOH (ILP IPOH), PERAK",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "SCBK03 Sijil Teknologi Binaan Berasaskan Kayu",
+   "ref": "A-020-3 Juruteknik Binaan Bangunan Berasaskan Kayu ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUALA TERENGGANU (ILP KUALA TERENGGANU), TERENGGANU",
+   "sector": "Awam",
+   "page": 19,
+   "id": null
+  },
+  {
+   "name": "DMEK34 Diploma Teknologi Elektrik Kuasa (DKM Tahap 4) #",
+   "ref": "F432-005-4:2019 Pemasangan dan Penyelenggaraan Elektrik Voltan Rendah ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 5424",
+   "institute": "ADTEC JTM KAMPUS KUALA TERENGGANU (ILP KUALA TERENGGANU), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "SFMG03 Sijil Teknologi Minyak dan Gas (Lukisan Perpaipan)",
+   "ref": "OG-022-3:2013 Piping Drafting (Oil &amp; Gas) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS MARANG (ILP MARANG), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "SWFL03 Sijil Teknologi Fabrikasi Struktur Logam (Minyak dan Gas)",
+   "ref": "OG-011-3:2011 Operasi Fabrikasi Struktur Logam (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS SANDAKAN (ILP SANDAKAN), SABAH",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DAIK34 Diploma Teknologi Instrumen (Kawalan Proses) (DKM Tahap 4)#",
+   "ref": "M749-010-4:2025 APLIKASI KAWALAN PROSES ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KEMAMAN (ADTEC KEMAMAN), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DMPU34 Diploma Teknologi Penyejukbekuan dan Penyamanan Udara (DKM Tahap 4)",
+   "ref": "ME-020-4:2012 Pengurusan Rekabentuk, Pemasangan &amp; Penyelenggaraan HVAC ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KEMAMAN (ADTEC KEMAMAN), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DSPM34 Diploma Teknologi Penyelenggaraan Mekanikal (DKM Tahap 4)",
+   "ref": "C331-012-4:2020 Kejuruteraan Penyelenggaraan Mesin Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS KEMAMAN (ADTEC KEMAMAN), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DTAS34 Diploma Teknologi Automotif Servis (DKM Tahap 4)",
+   "ref": "G452-002-4:2017 Operasi Servis Selepas Jualan – Kenderaan Bermotor ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS KEMAMAN (ADTEC KEMAMAN), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DCSS34 Diploma Teknologi Binaan (Sivil dan Struktur) (DKM Tahap 4)",
+   "ref": "CVS4 Pengurus Binaan Awam Dan Struktur ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KEMAMAN (ADTEC KEMAMAN), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DWKA34 Diploma Teknologi Kimpalan (DKM Tahap 4)",
+   "ref": "MC-024-4:2012 PENGURUSAN TEKNOLOGI KIMPALAN ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS KEMAMAN (ADTEC KEMAMAN), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DMEK34 Diploma Teknologi Elektrik Kuasa (DKM Tahap 4) #",
+   "ref": "F432-005-4:2019 Pemasangan dan Penyelenggaraan Elektrik Voltan Rendah ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 5424",
+   "institute": "ADTEC JTM KAMPUS KEMAMAN (ADTEC KEMAMAN), TERENGGANU",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "SFPP03 Sijil Teknologi Pembuatan (Pemesinan)",
+   "ref": "C259-006-3:2020 OPERASI PEMESINAN CNC ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUANTAN (ILP KUANTAN), PAHANG",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "SSPM03 Sijil Teknologi Penyelenggaraan Mekanikal",
+   "ref": "C331-012-3:2020 Operasi Penyelenggaraan Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUANTAN (ILP KUANTAN), PAHANG",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "SWFL03 Sijil Teknologi Fabrikasi Struktur Logam (Minyak dan Gas)",
+   "ref": "OG-011-3:2011 Operasi Fabrikasi Struktur Logam (Minyak, Gas &amp; Petrokimia) ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUANTAN (ILP KUANTAN), PAHANG",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "SWKA03 Sijil Teknologi Kimpalan",
+   "ref": "C259-008-3:2022 PROSES KIMPALAN ARKA LOGAM BERPERISAI ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUANTAN (ILP KUANTAN), PAHANG",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "F01 Sijil Teknologi Komputer(Sistem)",
+   "ref": "IT-020-3:2013 Operasi Sistem Komputer ",
+   "fee_register": "RM 750",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS KUANTAN (ILP KUANTAN), PAHANG",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DCCS34 Diploma Teknologi CADD Senibina (DKM Tahap 4)",
+   "ref": "BC-050-4:2013 Pentadbiran Teknikal Senibina ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KUANTAN (ILP KUANTAN), PAHANG",
+   "sector": "Awam",
+   "page": 20,
+   "id": null
+  },
+  {
+   "name": "DFPP34 Diploma Teknologi Pembuatan (Pemesinan) (DKM Tahap 4)",
+   "ref": "C259-006-4:2020 Pembangunan Rekabentuk &amp; Pengaturcaraan Pemesinan ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS JERANTUT (ADTEC JERANTUT), PAHANG",
+   "sector": "Awam",
+   "page": 21,
+   "id": null
+  },
+  {
+   "name": "DPPO34 Diploma Teknologi Polimer (DKM Tahap 4)",
+   "ref": "MC-100-4:2012 Teknologi Pengeluaran Plastik ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 3616",
+   "institute": "ADTEC JTM KAMPUS JERANTUT (ADTEC JERANTUT), PAHANG",
+   "sector": "Awam",
+   "page": 21,
+   "id": null
+  },
+  {
+   "name": "DFRP34 Diploma Teknologi Rekabentuk Produk Industri (DKM Tahap 4)",
+   "ref": "MC-040-4:2013 Rekabentuk &amp; Pembangunan Produk Industri ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS JERANTUT (ADTEC JERANTUT), PAHANG",
+   "sector": "Awam",
+   "page": 21,
+   "id": null
+  },
+  {
+   "name": "K22 Diploma Teknologi Kimpalan Dan Ujian Tanpa Musnah (DKM Tahap 4) #",
+   "ref": "MC-024-4:2012 Pengurusan Teknologi Kimpalan ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 6918.66",
+   "institute": "ADTEC JTM KAMPUS JERANTUT (ADTEC JERANTUT), PAHANG",
+   "sector": "Awam",
+   "page": 21,
+   "id": null
+  },
+  {
+   "name": "DFPD34 Diploma Teknologi Pembuatan Perkakasan Die (DKM Tahap 4)",
+   "ref": "C259-007-4:2020 Pembangunan Penekanan Dai Logam ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 2411",
+   "institute": "ADTEC JTM KAMPUS KULIM (ADTEC KULIM), KEDAH",
+   "sector": "Awam",
+   "page": 22,
+   "id": null
+  },
+  {
+   "name": "DAME04 Diploma Teknologi Mekatronik",
+   "ref": "MC-091-4:2016 SOKONGAN SISTEM KEJURUTERAAN AUTOMASI INDUSTRI ",
+   "fee_register": "RM 750",
+   "fee_study": "RM 9040",
+   "institute": "ADTEC JTM KAMPUS TAIPING (ADTEC TAIPING), PERAK",
+   "sector": "Awam",
+   "page": 23,
+   "id": null
+  },
+  {
+   "name": "DFPP34 Diploma Teknologi Pembuatan (Pemesinan) (DKM Tahap 4)",
+   "ref": "C259-006-4:2020 Pembangunan Rekabentuk &amp; Pengaturcaraan Pemesinan ",
+   "fee_register": "-",
+   "fee_study": "-",
+   "institute": "ADTEC JTM KAMPUS BATU PAHAT (ADTEC BATU PAHAT), JOHOR",
+   "sector": "Awam",
+   "page": 24,
+   "id": null
+  },
+  {
+   "name": "U11 DIPLOMA TEKNOUSAHAWAN SEMIKONDUKTOR",
+   "ref": " ",
+   "fee_register": "RM 350",
+   "fee_study": "-",
+   "institute": "TVETMARA MARA-JAPAN INDUSTRIAL INSTITUTE (MARA JAPAN INDUSTRIAL INSTITUTE), SELANGOR",
+   "sector": "Awam",
+   "page": 49,
+   "id": null
+  },
+  {
+   "name": "F56 Diploma Kejuruteraan Elektronik (Mikroelektronik)",
+   "ref": " MQA/FA15653 Diploma Kejuruteraan Elektronik (Mikroelektronik)",
+   "fee_register": "RM 350",
+   "fee_study": "-",
+   "institute": "TVETMARA MARA-JAPAN INDUSTRIAL INSTITUTE (MARA JAPAN INDUSTRIAL INSTITUTE), SELANGOR",
+   "sector": "Awam",
+   "page": 49,
+   "id": null
+  }
+ ]
+}

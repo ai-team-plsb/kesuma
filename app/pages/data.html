@@ -1,0 +1,64 @@
+<link rel="stylesheet" href="/ai/data/data.css">
+<div class="kai-hero"><div class="kai-wrap">
+  <div class="kai-crumbs"><a href="/">Laman Utama</a> &rsaquo; <a href="/kesuma-ai">KESUMA AI</a> &rsaquo; Tanya Data</div>
+  <h1>Tanya Data <span class="kai-proto">Prototaip</span></h1>
+  <p>Tanya dalam Bahasa Melayu atau English tentang statistik tenaga buruh. Dapatkan graf dan penerangan ringkas daripada data rasmi DOSM.</p>
+</div></div>
+
+<div class="kai-wrap td">
+  <div id="td-demo-slot"></div>
+
+  <div class="kai-card accent td-ask">
+    <label class="kai-label" for="td-q">Soalan anda</label>
+    <div class="td-search">
+      <div class="td-field">
+        <input id="td-q" class="kai-input td-input" type="text" maxlength="400" autocomplete="off" placeholder="Contoh: Bandingkan kadar pengangguran belia Sabah dan Selangor 2022-2025">
+        <button type="button" id="td-mic" class="kai-btn ghost icon td-mic" aria-label="Tanya guna suara" title="Tanya guna suara"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2z"/></svg></button>
+      </div>
+      <button type="button" id="td-go" class="kai-btn td-go">Tanya</button>
+    </div>
+    <div class="td-meta kai-muted kai-small">
+      <span>Jawapan dikira terus daripada jadual data rasmi. Tiada anggaran dibuat.</span>
+      <select id="td-lang" class="kai-select td-lang" aria-label="Bahasa suara"><option value="ms">Suara: BM</option><option value="en">Suara: English</option></select>
+    </div>
+    <div class="td-try">
+      <div class="kai-label">Cuba tanya</div>
+      <div id="td-sugg" class="kai-scroll-x td-sugg"></div>
+      <details class="kai-more plain td-morewrap" id="td-morewrap" hidden>
+        <summary>Lagi soalan</summary>
+        <div id="td-sugg-more" class="td-sugg-more"></div>
+      </details>
+    </div>
+  </div>
+
+  <p id="td-status" class="kai-muted td-status" role="status" aria-live="polite" hidden></p>
+
+  <div id="td-out" class="td-out" hidden aria-live="polite">
+    <div id="td-chips" class="kai-scroll-x td-chips"></div>
+    <div id="td-body">
+      <div id="td-warn" class="td-warn"></div>
+      <div class="kai-cols wide-left td-cols" id="td-cols">
+        <div class="kai-card" id="td-chartcard">
+          <h2 class="td-title" id="td-title"></h2>
+          <p class="td-sub kai-muted" id="td-sub"></p>
+          <div id="td-stats" class="kai-stats"></div>
+          <div class="td-chartwrap" id="td-chartwrap"><canvas id="td-chart" role="img" aria-label="Graf jawapan"></canvas></div>
+          <p id="td-src" class="td-src"></p>
+        </div>
+        <div class="kai-card" id="td-explcard">
+          <h3>Penerangan</h3>
+          <p id="td-expl" class="td-expl"></p>
+          <div class="kai-row td-actions">
+            <button type="button" id="td-table-btn" class="kai-btn ghost" aria-expanded="false">Lihat jadual</button>
+            <a id="td-csv" class="kai-btn ghost" href="#">Muat turun CSV</a>
+            <button type="button" id="td-speak" class="kai-btn ghost">Dengar</button>
+          </div>
+          <div id="td-notes" class="kai-stack td-notes"></div>
+        </div>
+      </div>
+      <div id="td-tablewrap" class="kai-card td-table" hidden><div class="td-scroll"><table class="kai-table" id="td-table"></table></div></div>
+    </div>
+  </div>
+</div>
+<script src="/ai/vendor/chart.umd.min.js" defer></script>
+<script src="/ai/data/data.js" defer></script>

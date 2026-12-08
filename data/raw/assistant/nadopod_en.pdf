@@ -1,0 +1,185 @@
+<!DOCTYPE HTML>
+<html lang="en-gb" dir="ltr"  data-config='{"twitter":0,"plusone":0,"facebook":0,"style":"dosh"}'>
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8" />
+<base href="http://intranet.dosh.gov.my/user-login" />
+<meta name="keywords" content="occupational safety and health, safety officer, design approval" />
+<meta name="description" content="occupational safety and health, safety officer, design approval" />
+<title>DOSH Intranet - User Logout</title>
+<link href="/templates/yoo_monday/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+<link rel="stylesheet" type="text/css" href="/media/plg_jchoptimize/cache/css/aeb1426fec830a958875f07926760f58.css" />
+<script type="application/json" class="joomla-script-options new">{"csrf.token":"9585a542eda49f0d2acfc8af77124d54","system.paths":{"root":"","base":""},"system.keepalive":{"interval":840000,"uri":"\/component\/ajax\/?format=json"},"joomla.jtext":{"JLIB_FORM_FIELD_INVALID":"Invalid field:&#160"}}</script>
+<!--[if lt IE 9]><script src="/media/system/js/polyfill.event.js?3a220ac9bf343cfcbb09c1fd16d131a1"></script><![endif]-->
+<!--[if lt IE 9]><script src="/media/system/js/html5fallback.js?3a220ac9bf343cfcbb09c1fd16d131a1"></script><![endif]-->
+<link rel="alternate" href="https://intranet.dosh.gov.my/ms/user-login" hreflang="ms" />
+<link rel="alternate" href="https://intranet.dosh.gov.my/ms/user-login"  hreflang="x-default" />
+<link rel="alternate" href="https://intranet.dosh.gov.my/user-login" hreflang="en" />
+<link rel="apple-touch-icon-precomposed" href="/templates/yoo_monday/apple_touch_icon.png">
+<!-- SPLaSK -->
+<!-- End SPLaSK Code -->
+
+
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', '370704033', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<!-- Universal Google Analytics Plugin by PB Web Development -->
+
+
+</head>
+<body class="tm-noblog"><div class="dj-offcanvas-wrapper"><div class="dj-offcanvas-pusher"><div class="dj-offcanvas-pusher-in">
+<div class="tm-toolbar uk-visible-large">
+<div class="uk-container uk-container-center uk-clearfix">
+<div class="uk-float-left"><div class="uk-panel  top-menu"></div></div>
+<div class="uk-float-right"><div class="uk-panel  jenis-font"><div splwpk-w3c="splwpk-w3c">
+<!--<<a href="/component/faqbookpro/?view=section&amp;id=1&amp;Itemid=2106"><img src="/images/icon/faq.png" alt="faq" /></a><a href="/component/content/?id=1672&amp;Itemid=2033"><img src="/images/icon/hubungi01.png" alt="hubungi01" /></a><a href="/component/rsform/form/3-complaints-enquiries?Itemid=2030"><img src="/images/icon/maklumbalas.png" alt="maklumbalas" /></a><a href="/site-map6?view=html&amp;id=2"><img src="/images/icon/peta.png" alt="peta" /></a>-->
+<!--
+<a title="Tulisan jenis Open Sans" rel="nofollow" href="#" onclick="neue()">Roboto</a> <span style="color:#000000;">|</span> 
+<a title="Tulisan jenis PT Sans" rel="nofollow" href="#" onclick="ptsans()">PT Sans</a> <span style="color:#000000;">|</span> 
+<a title="Tulisan jenis Century" rel="nofollow" href="#" onclick="timesnewroman()">Century</a>-->
+</div>
+</div>
+<div class="uk-panel  text-size"><div class="jfontsize">
+<a class="jfontsize-button" id="jfontsize-minus"><img style="margin:0; padding:0;height:auto;" src="/modules/mod_jfontsize/img/fontdecrease.png" alt="Decrease size"></a>
+<a class="jfontsize-button" id="jfontsize-default"><img style="margin:0; padding:0;height:auto;" src="/modules/mod_jfontsize/img/fontreset.png" alt="Reset size"></a>
+<a class="jfontsize-button" id="jfontsize-plus"><img style="margin:0; padding:0;height:auto;" src="/modules/mod_jfontsize/img/fontincrease.png" alt="Increase size"></a>
+</div></div>
+<div class="uk-panel  language">
+<div class="mod-languages language ">
+<ul splwpk-multilang="splwpk-multilang" class="lang-inline">
+<!-- >>> [PAID] >>> -->
+<li class="" dir="ltr">
+<a href="/ms/user-login">
+                                                                            Bahasa Malaysia                                            </a>
+</li>
+<!-- <<< [PAID] <<< -->
+<!-- >>> [PAID] >>> -->
+<!-- <<< [PAID] <<< -->
+</ul>
+</div>
+</div></div>
+</div>
+</div>
+<div class="tm-navbar" data-uk-sticky="{media: 768}" >
+<div class="uk-navbar">
+<div class="tm-headerbar tm-headerbar-default uk-container uk-container-center uk-flex uk-flex-space-between">
+<div class="uk-flex uk-flex-middle">
+<a class="tm-logo uk-visible-large" href="http://intranet.dosh.gov.my">
+<p><img src="/images/headers/doshv2.png" alt="doshv2" /></p></a>
+<a class="tm-logo-small uk-hidden-large" href="http://intranet.dosh.gov.my">
+<p><img src="/images/headers/doshv2.png" alt="doshv2" /></p></a>
+<nav class="uk-visible-large">
+<ul class="uk-navbar-nav uk-hidden-small">
+<li><a href="#">DASHBOARD</a>
+</li><li><a href="https://intranet.dosh.gov.my/myqr" title="Sistem Penjana Kod QR JKKP">MyQR JKKP</a></li></ul> </nav>
+</div>
+<div class="uk-flex uk-flex-middle uk-flex-right">
+</div>
+<a href="#offcanvas" class="uk-navbar-toggle uk-hidden-large" data-uk-offcanvas></a>
+</div>
+</div>
+</div>
+<div class="tm-page">
+<!--<div class="overlay-content"></div>-->
+<div class="uk-container uk-container-center">
+<div id="tm-main" class="uk-grid" data-uk-grid-match data-uk-grid-margin>
+<div class="tm-main uk-width-large-1-1 uk-flex-order-last">
+<main id="tm-content" class="tm-content">
+<div id="system-message-container">
+</div>
+<div class="login">
+<form action="/user-login?task=user.login" method="post" class="form-validate form-horizontal well">
+<fieldset>
+<div class="control-group">
+<div class="control-label">
+<label id="username-lbl" for="username" class="required">
+	Username<span class="star">&#160;*</span></label>
+</div>
+<div class="controls">
+<input type="text" name="username" id="username"  value="" class="validate-username required" size="25"       required aria-required="true"   autofocus    />
+</div>
+</div>
+<div class="control-group">
+<div class="control-label">
+<label id="password-lbl" for="password" class="required">
+	Password<span class="star">&#160;*</span></label>
+</div>
+<div class="controls">
+<input type="password" name="password" id="password" value=""   class="validate-password required"   size="25" maxlength="99" required aria-required="true"  />	</div>
+</div>
+<div class="control-group">
+<div class="control-label">
+<label for="remember">
+							Remember me						</label>
+</div>
+<div class="controls">
+<input id="remember" type="checkbox" name="remember" class="inputbox" value="yes" />
+</div>
+</div>
+<div class="control-group">
+<div class="controls">
+<button type="submit" class="btn btn-primary">
+						Log in					</button>
+</div>
+</div>
+<input type="hidden" name="return" value="" />
+<input type="hidden" name="9585a542eda49f0d2acfc8af77124d54" value="1" />	</fieldset>
+</form>
+</div><!--
+<div>
+	<ul class="nav nav-tabs nav-stacked">
+		<li>
+			<a href="/user-login?view=reset">
+				Forgot your password?			</a>
+		</li>
+		<li>
+			<a href="/user-login?view=remind">
+				Forgot your username?			</a>
+		</li>
+					</ul>
+</div>-->
+</main>
+</div>
+</div>
+<!--</div>-->
+</div>
+<!--<div class="uk-container uk-container-center">-->
+<!-- </div>-->
+</div> <!--Tutup tm-page-->
+<div class="footer-full">
+<div class="uk-container uk-container-center">
+</div>
+</div>
+<footer id="tm-footer" class="tm-footer uk-position-relative ">
+<div class="uk-container uk-container-center">
+<div class="uk-flex uk-flex-middle uk-flex-space-between uk-text-center-small">
+<div class="tm-footer-left">
+<div class="uk-panel">
+<p>All rights reserved © 2019-2026 by Department of Occupational Safety and Health Malaysia</p></div> </div>
+<a class="tm-totop-scroller" data-uk-smooth-scroll href="#"></a>
+<div class="tm-footer-right">
+<div class="uk-panel footer">
+<p>Last Updated: <span class="label label-warning" style="padding: 0 5px; text-transform: none; background-color: #000; font-weight: bold; font-size: 13px;"><!-- START: Modules Anywhere -->08 September 2026<!-- END: Modules Anywhere --></span></p></div> </div>
+</div>
+</div>
+</footer>
+<!-- Google tag (gtag.js) -->
+<div id="offcanvas" class="uk-offcanvas">
+<div class="uk-offcanvas-bar uk-offcanvas-bar-flip"><ul class="uk-nav uk-nav-offcanvas">
+<li class="uk-nav-header">DASHBOARD
+</li><li><a href="https://intranet.dosh.gov.my/myqr" title="Sistem Penjana Kod QR JKKP">MyQR JKKP</a></li></ul></div>
+</div>
+</div></div></div>	<script type="application/javascript" src="/media/plg_jchoptimize/cache/js/f0cf39c5458469b60bd4d4c1384c8fe9.js"></script>
+<script src="/templates/yoo_monday/warp/vendor/uikit/js/components/search.js"></script>
+<script type="application/javascript" src="/media/plg_jchoptimize/cache/js/41a939bf665ef037dafd00ca6daef230.js" defer ></script>
+</body>
+</html>

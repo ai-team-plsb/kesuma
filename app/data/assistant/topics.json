@@ -1,0 +1,4307 @@
+{
+ "topics": [
+  {
+   "id": "passport",
+   "cites": [
+    "pa-12-1-f"
+   ],
+   "agencies": [
+    "jtksm"
+   ],
+   "complaint": true,
+   "category": "passport_held",
+   "followups": [
+    "forced_labour",
+    "complain",
+    "change_employer"
+   ],
+   "urgent": true,
+   "title": {
+    "ms": "Majikan tahan pasport",
+    "en": "Employer holds my passport",
+    "zh": "雇主扣留护照",
+    "ta": "முதலாளி கடவுச்சீட்டை வைத்திருக்கிறார்",
+    "bn": "মালিক পাসপোর্ট আটকে রেখেছে",
+    "ne": "रोजगारदाताले राहदानी राखेको छ",
+    "my": "အလုပ်ရှင်က ပတ်စပို့ကို သိမ်းထားသည်"
+   },
+   "keywords": {
+    "ms": [
+     "pasport",
+     "passport",
+     "pasport ditahan",
+     "majikan pegang pasport",
+     "majikan simpan pasport",
+     "tahan pasport",
+     "ambil pasport",
+     "pegang pasport",
+     "dokumen perjalanan"
+    ],
+    "en": [
+     "passport",
+     "holding my passport",
+     "keeps my passport",
+     "took my passport",
+     "confiscated passport",
+     "employer has my passport",
+     "hold passport",
+     "travel document"
+    ],
+    "zh": [
+     "护照",
+     "扣留护照",
+     "扣押护照",
+     "老板拿了我的护照",
+     "护照被扣",
+     "雇主扣护照"
+    ],
+    "ta": [
+     "கடவுச்சீட்டு",
+     "கடவுச்சீட்டை",
+     "பாஸ்போர்ட்",
+     "பாஸ்போர்ட்டை",
+     "பாஸ்போர்ட் வைத்திருக்கிறார்",
+     "கடவுச்சீட்டை வைத்திருக்கிறார்",
+     "பாஸ்போர்ட்டை பிடுங்கி"
+    ],
+    "bn": [
+     "পাসপোর্ট",
+     "পাসপোর্ট আটকে",
+     "পাসপোর্ট রেখে",
+     "পাসপোর্ট নিয়ে নিয়েছে",
+     "পাসপোর্ট ফেরত",
+     "passport rekhe",
+     "pasport atke"
+    ],
+    "ne": [
+     "राहदानी",
+     "पासपोर्ट",
+     "राहदानी राखेको",
+     "राहदानी थुनेको",
+     "पासपोर्ट राखेको",
+     "राहदानी लिएको",
+     "rahadani",
+     "passport rakheko"
+    ],
+    "my": [
+     "ပတ်စပို့",
+     "နိုင်ငံကူးလက်မှတ်",
+     "ပတ်စပို့ သိမ်း",
+     "ပတ်စပို့ကို သိမ်းထား",
+     "ပတ်စပို့ ဖမ်းထား",
+     "ပတ်စပို့ မပေး"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Majikan tidak boleh menyimpan pasport anda tanpa kuasa yang sah. Ini satu kesalahan di bawah Akta Pasport 1966.",
+     "steps": [
+      "Minta pasport anda semula dengan baik. Ambil gambar atau buat salinan pasport dan permit kerja anda.",
+      "Simpan bukti: mesej, nama majikan, alamat tempat kerja dan tarikh pasport diambil.",
+      "Hubungi Jabatan Tenaga Kerja (JTKSM) dan buat laporan polis.",
+      "Jika anda dalam bahaya atau diugut, hubungi polis dengan segera."
+     ],
+     "warning": "Hukuman: denda tidak melebihi RM10,000 atau penjara tidak melebihi 5 tahun, atau kedua-duanya."
+    },
+    "en": {
+     "summary": "Your employer may not keep your passport without lawful authority. This is an offence under the Passports Act 1966.",
+     "steps": [
+      "Ask for your passport back. Take a photo or copy of your passport and work permit.",
+      "Keep proof: messages, the employer's name, the workplace address and the date your passport was taken.",
+      "Contact the Labour Department (JTKSM) and make a police report.",
+      "If you are in danger or are being threatened, call the police at once."
+     ],
+     "warning": "Penalty: a fine of up to RM10,000, or prison for up to 5 years, or both."
+    },
+    "zh": {
+     "summary": "雇主没有合法授权，不可以扣留您的护照。这是1966年《护照法令》下的罪行。",
+     "steps": [
+      "向雇主要回护照。把护照和工作准证拍照或复印留底。",
+      "保留证据：信息记录、雇主姓名、工作地点地址、护照被拿走的日期。",
+      "联系劳工局（JTKSM），并向警方报案。",
+      "如果您有危险或被威胁，请立即报警。"
+     ],
+     "warning": "刑罚：罚款最高10,000令吉，或监禁最高5年，或两者兼施。"
+    },
+    "ta": {
+     "summary": "சட்டப்பூர்வ அதிகாரம் இல்லாமல் உங்கள் முதலாளி உங்கள் கடவுச்சீட்டை வைத்திருக்கக் கூடாது. இது கடவுச்சீட்டுச் சட்டம் 1966-இன் கீழ் ஒரு குற்றம்.",
+     "steps": [
+      "உங்கள் கடவுச்சீட்டைத் திருப்பிக் கேளுங்கள். கடவுச்சீட்டு மற்றும் வேலை அனுமதியின் புகைப்படம் அல்லது நகல் எடுத்து வைத்துக்கொள்ளுங்கள்.",
+      "ஆதாரங்களை வைத்துக்கொள்ளுங்கள்: குறுஞ்செய்திகள், முதலாளியின் பெயர், வேலை செய்யும் இடத்தின் முகவரி, கடவுச்சீட்டு எடுக்கப்பட்ட தேதி.",
+      "தொழிலாளர் துறையை (JTKSM) தொடர்புகொண்டு காவல்துறையில் புகார் செய்யுங்கள்.",
+      "உங்களுக்கு ஆபத்து அல்லது மிரட்டல் இருந்தால் உடனே காவல்துறையை அழையுங்கள்."
+     ],
+     "warning": "தண்டனை: RM10,000 வரை அபராதம், அல்லது 5 ஆண்டுகள் வரை சிறை, அல்லது இரண்டும்."
+    },
+    "bn": {
+     "summary": "আইনি ক্ষমতা ছাড়া মালিক আপনার পাসপোর্ট রাখতে পারেন না। এটি পাসপোর্ট আইন ১৯৬৬ অনুযায়ী একটি অপরাধ।",
+     "steps": [
+      "আপনার পাসপোর্ট ফেরত চান। পাসপোর্ট ও ওয়ার্ক পারমিটের ছবি তুলে বা ফটোকপি করে রাখুন।",
+      "প্রমাণ রাখুন: মেসেজ, মালিকের নাম, কাজের জায়গার ঠিকানা, কবে পাসপোর্ট নেওয়া হয়েছে।",
+      "শ্রম বিভাগে (JTKSM) যোগাযোগ করুন এবং পুলিশে রিপোর্ট করুন।",
+      "আপনি বিপদে থাকলে বা হুমকি পেলে এখনই পুলিশকে ফোন করুন।"
+     ],
+     "warning": "শাস্তি: ১০,০০০ রিঙ্গিত পর্যন্ত জরিমানা, বা ৫ বছর পর্যন্ত জেল, বা দুটোই।"
+    },
+    "ne": {
+     "summary": "कानुनी अधिकार बिना रोजगारदाताले तपाईंको राहदानी राख्न पाउँदैन। यो राहदानी ऐन १९६६ अनुसार अपराध हो।",
+     "steps": [
+      "आफ्नो राहदानी फिर्ता माग्नुहोस्। राहदानी र वर्क परमिटको फोटो वा फोटोकपी राख्नुहोस्।",
+      "प्रमाण राख्नुहोस्: म्यासेज, रोजगारदाताको नाम, कामको ठेगाना र राहदानी कहिले लिइयो।",
+      "श्रम विभाग (JTKSM) लाई सम्पर्क गर्नुहोस् र प्रहरीमा उजुरी दिनुहोस्।",
+      "तपाईं खतरामा हुनुहुन्छ वा धम्की पाउनुभएको छ भने तुरुन्तै प्रहरीलाई फोन गर्नुहोस्।"
+     ],
+     "warning": "सजाय: १०,००० रिंगिटसम्म जरिवाना, वा ५ वर्षसम्म जेल, वा दुवै।"
+    },
+    "my": {
+     "summary": "တရားဝင်အခွင့်အာဏာမရှိဘဲ အလုပ်ရှင်က သင့်ပတ်စပို့ကို သိမ်းထားခွင့်မရှိပါ။ ၁၉၆၆ ပတ်စပို့ဥပဒေအရ ၎င်းသည် ပြစ်မှုတစ်ခုဖြစ်သည်။",
+     "steps": [
+      "ပတ်စပို့ကို ပြန်တောင်းပါ။ ပတ်စပို့နှင့် အလုပ်လုပ်ခွင့်ကတ်၏ ဓာတ်ပုံ သို့မဟုတ် ဖိုတိုကော်ပီ ယူထားပါ။",
+      "သက်သေများ သိမ်းထားပါ- မက်ဆေ့ချ်များ၊ အလုပ်ရှင်အမည်၊ အလုပ်ခွင်လိပ်စာ၊ ပတ်စပို့ယူသွားသည့်ရက်စွဲ။",
+      "အလုပ်သမားဦးစီးဌာန (JTKSM) ကို ဆက်သွယ်ပြီး ရဲတိုင်ကြားပါ။",
+      "အန္တရာယ်ရှိနေလျှင် သို့မဟုတ် ခြိမ်းခြောက်ခံရလျှင် ရဲကို ချက်ချင်းခေါ်ပါ။"
+     ],
+     "warning": "ပြစ်ဒဏ်- ရင်းဂစ် ၁၀,၀၀၀ အထိ ဒဏ်ငွေ၊ သို့မဟုတ် ၅ နှစ်အထိ ထောင်ဒဏ်၊ သို့မဟုတ် နှစ်ခုလုံး။"
+    }
+   }
+  },
+  {
+   "id": "unpaid_wages",
+   "cites": [
+    "ea-19",
+    "ea-69",
+    "ea-91"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "unpaid_wages",
+   "followups": [
+    "complain",
+    "late_wages",
+    "min_wage"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Gaji tidak dibayar",
+    "en": "My wages are not paid",
+    "zh": "拖欠工资",
+    "ta": "சம்பளம் கொடுக்கப்படவில்லை",
+    "bn": "বেতন দেয়নি",
+    "ne": "तलब दिएको छैन",
+    "my": "လုပ်ခ မပေးပါ"
+   },
+   "keywords": {
+    "ms": [
+     "gaji tak masuk",
+     "gaji tidak masuk",
+     "gaji tak dibayar",
+     "gaji tidak dibayar",
+     "tak dapat gaji",
+     "tidak dapat gaji",
+     "belum dapat gaji",
+     "belum bayar gaji",
+     "tak bayar gaji",
+     "gaji tertunggak",
+     "gaji belum masuk",
+     "bulan tak gaji",
+     "tak dibayar"
+    ],
+    "en": [
+     "unpaid wages",
+     "not paid",
+     "haven't been paid",
+     "have not been paid",
+     "wages not paid",
+     "salary not paid",
+     "no salary",
+     "not receive salary",
+     "owe me wages",
+     "unpaid salary",
+     "months without pay",
+     "no pay"
+    ],
+    "zh": [
+     "没发工资",
+     "拖欠工资",
+     "没有发工资",
+     "没拿到工资",
+     "欠薪",
+     "工资没发",
+     "不给工资",
+     "没付工资"
+    ],
+    "ta": [
+     "சம்பளம் கொடுக்கவில்லை",
+     "சம்பளம் வரவில்லை",
+     "சம்பளம் தரவில்லை",
+     "ஊதியம் வழங்கப்படவில்லை",
+     "சம்பளம் இல்லை",
+     "சம்பளம் கிடைக்கவில்லை",
+     "சம்பளம் தரல",
+     "sambalam tharala"
+    ],
+    "bn": [
+     "বেতন দেয়নি",
+     "বেতন দেয় না",
+     "বেতন পাইনি",
+     "বেতন পাচ্ছি না",
+     "মজুরি দেয়নি",
+     "বেতন বাকি",
+     "বেতন বন্ধ",
+     "beton dey na",
+     "beton pai ni"
+    ],
+    "ne": [
+     "तलब दिएको छैन",
+     "तलब पाएको छैन",
+     "तलब दिँदैन",
+     "तलब पाइनँ",
+     "पारिश्रमिक दिएको छैन",
+     "तलब बाँकी",
+     "तलब आएन",
+     "talab diyeko chaina",
+     "talab paena"
+    ],
+    "my": [
+     "လစာ မပေး",
+     "လစာ မရ",
+     "လုပ်ခ မပေး",
+     "လုပ်ခ မရ",
+     "လစာမရသေး",
+     "လစာ ပေးမထား",
+     "လစာ မရဘူး"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Majikan mesti bayar gaji selewat-lewatnya hari ke-7 selepas tamat tempoh gaji. Gaji yang tidak dibayar boleh dituntut.",
+     "steps": [
+      "Simpan bukti anda bekerja: slip gaji, penyata bank, kontrak, rekod kehadiran, mesej.",
+      "Minta majikan membayar secara bertulis (mesej atau surat). Simpan salinan.",
+      "Jika masih tidak dibayar, failkan aduan di pejabat JTKSM yang terdekat. Ketua Pengarah boleh menyiasat dan memerintahkan majikan membayar.",
+      "Untuk bermula, tekan butang \"Buat aduan\" di bawah."
+     ],
+     "warning": "Majikan yang tidak membayar gaji dalam masa yang ditetapkan melakukan satu kesalahan."
+    },
+    "en": {
+     "summary": "Your employer must pay your wages by the 7th day after the end of the wage period. Unpaid wages can be claimed.",
+     "steps": [
+      "Keep proof that you worked: payslips, bank statements, contract, attendance records, messages.",
+      "Ask your employer in writing to pay (message or letter). Keep a copy.",
+      "If you are still not paid, file a complaint at the nearest JTKSM office. The Director General can inquire and order the employer to pay.",
+      "To start, press the \"Make a complaint\" button below."
+     ],
+     "warning": "An employer who does not pay wages within the time set by law commits an offence."
+    },
+    "zh": {
+     "summary": "雇主必须在工资期结束后第7天之前支付工资。被拖欠的工资可以追讨。",
+     "steps": [
+      "保留您工作的证据：工资单、银行记录、合约、出勤记录、信息记录。",
+      "以书面（信息或信件）要求雇主付款，并保留副本。",
+      "如果仍未获支付，请到最近的JTKSM办事处投诉。总监可以调查并命令雇主付款。",
+      "要开始，请按下面的“提出投诉”按钮。"
+     ],
+     "warning": "雇主没有在法定时间内支付工资，属于犯罪。"
+    },
+    "ta": {
+     "summary": "சம்பளக் காலம் முடிந்த 7-ஆம் நாளுக்குள் முதலாளி சம்பளம் தர வேண்டும். கொடுக்கப்படாத சம்பளத்தைக் கேட்டுப் பெறலாம்.",
+     "steps": [
+      "நீங்கள் வேலை செய்த ஆதாரங்களை வைத்துக்கொள்ளுங்கள்: சம்பளச் சீட்டு, வங்கி அறிக்கை, ஒப்பந்தம், வருகைப் பதிவு, செய்திகள்.",
+      "சம்பளம் தருமாறு முதலாளியிடம் எழுத்து மூலம் (செய்தி அல்லது கடிதம்) கேளுங்கள். நகலை வைத்துக்கொள்ளுங்கள்.",
+      "இன்னும் கிடைக்கவில்லை என்றால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள். தலைமை இயக்குநர் விசாரித்து சம்பளம் தருமாறு முதலாளிக்கு உத்தரவிடலாம்.",
+      "தொடங்க, கீழே உள்ள \"புகார் செய்\" பொத்தானை அழுத்துங்கள்."
+     ],
+     "warning": "சட்டம் சொல்லும் நேரத்துக்குள் சம்பளம் தராத முதலாளி ஒரு குற்றம் செய்கிறார்."
+    },
+    "bn": {
+     "summary": "মজুরির সময় শেষ হওয়ার পর ৭ম দিনের মধ্যে মালিককে বেতন দিতে হবে। না-পাওয়া বেতন দাবি করা যায়।",
+     "steps": [
+      "আপনি যে কাজ করেছেন তার প্রমাণ রাখুন: বেতনের স্লিপ, ব্যাংক স্টেটমেন্ট, চুক্তি, হাজিরার রেকর্ড, মেসেজ।",
+      "মালিককে লিখিতভাবে (মেসেজ বা চিঠি) বেতন দিতে বলুন। একটি কপি রাখুন।",
+      "তবুও না দিলে কাছের JTKSM অফিসে অভিযোগ করুন। মহাপরিচালক তদন্ত করে মালিককে বেতন দেওয়ার আদেশ দিতে পারেন।",
+      "শুরু করতে নিচের \"অভিযোগ করুন\" বোতাম চাপুন।"
+     ],
+     "warning": "আইনের নির্ধারিত সময়ের মধ্যে বেতন না দিলে মালিক অপরাধ করেন।"
+    },
+    "ne": {
+     "summary": "तलब अवधि सकिएको ७औं दिनभित्र रोजगारदाताले तलब दिनुपर्छ। नदिएको तलब दाबी गर्न सकिन्छ।",
+     "steps": [
+      "तपाईंले काम गरेको प्रमाण राख्नुहोस्: तलबको पर्ची, बैंक स्टेटमेन्ट, सम्झौता, हाजिरी रेकर्ड, म्यासेज।",
+      "रोजगारदातालाई लिखित रूपमा (म्यासेज वा चिठी) तलब दिन भन्नुहोस्। एक प्रति राख्नुहोस्।",
+      "तैपनि नदिए नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्। महानिर्देशकले जाँच गरेर रोजगारदातालाई तलब दिन आदेश दिन सक्छन्।",
+      "सुरु गर्न तलको \"उजुरी गर्नुहोस्\" बटन थिच्नुहोस्।"
+     ],
+     "warning": "कानुनले तोकेको समयभित्र तलब नदिने रोजगारदाताले अपराध गर्छ।"
+    },
+    "my": {
+     "summary": "လုပ်ခလစာကာလ ပြီးဆုံးပြီး ၇ ရက်မြောက်နေ့အထိ အလုပ်ရှင်က လစာပေးရမည်။ မပေးသေးသော လစာကို တောင်းဆိုနိုင်သည်။",
+     "steps": [
+      "သင်အလုပ်လုပ်ခဲ့သည့် သက်သေများ သိမ်းထားပါ- လစာစလစ်၊ ဘဏ်စာရင်း၊ စာချုပ်၊ တက်ရောက်မှုမှတ်တမ်း၊ မက်ဆေ့ချ်များ။",
+      "လစာပေးရန် အလုပ်ရှင်ကို စာဖြင့် (မက်ဆေ့ချ် သို့မဟုတ် စာ) တောင်းဆိုပါ။ မိတ္တူ သိမ်းထားပါ။",
+      "မပေးသေးလျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။ ညွှန်ကြားရေးမှူးချုပ်က စုံစမ်း၍ လစာပေးရန် အလုပ်ရှင်ကို အမိန့်ပေးနိုင်သည်။",
+      "စတင်ရန် အောက်ပါ \"တိုင်ကြားမည်\" ခလုတ်ကို နှိပ်ပါ။"
+     ],
+     "warning": "ဥပဒေသတ်မှတ်ချိန်အတွင်း လစာမပေးသော အလုပ်ရှင်သည် ပြစ်မှုကျူးလွန်သည်။"
+    }
+   }
+  },
+  {
+   "id": "late_wages",
+   "cites": [
+    "ea-19",
+    "ea-91"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "late_wages",
+   "followups": [
+    "unpaid_wages",
+    "complain",
+    "deductions"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Gaji lewat dibayar",
+    "en": "My wages are paid late",
+    "zh": "工资延迟发放",
+    "ta": "சம்பளம் தாமதமாகக் கிடைக்கிறது",
+    "bn": "বেতন দেরিতে দেয়",
+    "ne": "तलब ढिला दिन्छ",
+    "my": "လစာ နောက်ကျပေးသည်"
+   },
+   "keywords": {
+    "ms": [
+     "gaji lewat",
+     "gaji lambat",
+     "lewat bayar gaji",
+     "lambat bayar gaji",
+     "gaji lewat masuk",
+     "gaji lambat masuk",
+     "gaji lewat dibayar",
+     "bila kena bayar gaji",
+     "tarikh bayar gaji",
+     "bila majikan mesti bayar gaji",
+     "tempoh bayar gaji"
+    ],
+    "en": [
+     "late wages",
+     "late salary",
+     "salary is late",
+     "wages are late",
+     "paid late",
+     "delayed salary",
+     "delayed wages",
+     "salary delayed",
+     "salary late",
+     "wages late",
+     "pay late",
+     "always late",
+     "when must wages be paid",
+     "when should my salary be paid",
+     "payday"
+    ],
+    "zh": [
+     "工资延迟",
+     "工资迟发",
+     "迟发工资",
+     "工资晚发",
+     "什么时候发工资",
+     "几时发工资",
+     "发薪日"
+    ],
+    "ta": [
+     "சம்பளம் தாமதம்",
+     "சம்பளம் தாமதமாக",
+     "தாமதமாக சம்பளம்",
+     "சம்பளம் லேட்",
+     "சம்பளம் எப்போது"
+    ],
+    "bn": [
+     "বেতন দেরি",
+     "দেরিতে বেতন",
+     "বেতন দেরিতে",
+     "দেরি করে বেতন",
+     "কবে বেতন দিতে হবে",
+     "বেতন কবে"
+    ],
+    "ne": [
+     "तलब ढिला",
+     "ढिलो तलब",
+     "तलब ढिलो",
+     "तलब कहिले दिनुपर्छ",
+     "ढिला गरेर तलब"
+    ],
+    "my": [
+     "လစာ နောက်ကျ",
+     "လစာ နောက်ကျပေး",
+     "လစာ နှောင့်နှေး",
+     "လစာ ဘယ်တော့ပေး",
+     "နောက်ကျပြီး လစာ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Gaji mesti dibayar selewat-lewatnya hari ke-7 selepas tamat tempoh gaji. Gaji kerja lebih masa dan kerja pada hari rehat atau cuti umum mesti dibayar selewat-lewatnya pada hari terakhir tempoh gaji berikutnya.",
+     "steps": [
+      "Catat tarikh gaji sepatutnya masuk dan tarikh sebenar anda terima. Simpan penyata bank.",
+      "Tanya majikan dengan sopan secara bertulis kenapa gaji lewat.",
+      "Jika gaji lewat berulang kali, failkan aduan di pejabat JTKSM yang terdekat."
+     ],
+     "warning": "Majikan yang membayar gaji lewat melakukan satu kesalahan, kecuali Ketua Pengarah telah membenarkan lanjutan masa."
+    },
+    "en": {
+     "summary": "Wages must be paid by the 7th day after the end of the wage period. Wages for overtime and for work on a rest day or public holiday must be paid by the last day of the next wage period.",
+     "steps": [
+      "Write down the date your wages should come in and the date you really got them. Keep your bank statements.",
+      "Politely ask your employer in writing why the wages are late.",
+      "If wages are late again and again, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": "An employer who pays wages late commits an offence, unless the Director General has allowed more time."
+    },
+    "zh": {
+     "summary": "工资必须在工资期结束后第7天之前支付。加班费、休息日和公共假期工作的工资，必须在下一个工资期的最后一天之前支付。",
+     "steps": [
+      "记下工资应到账的日期和您实际收到的日期。保留银行记录。",
+      "礼貌地以书面询问雇主为什么工资延迟。",
+      "如果工资一再延迟，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": "雇主迟发工资属于犯罪，除非总监已批准延长时间。"
+    },
+    "ta": {
+     "summary": "சம்பளக் காலம் முடிந்த 7-ஆம் நாளுக்குள் சம்பளம் தர வேண்டும். மிகைநேரம், ஓய்வு நாள் அல்லது பொது விடுமுறையில் செய்த வேலைக்கான சம்பளம் அடுத்த சம்பளக் காலத்தின் கடைசி நாளுக்குள் தர வேண்டும்.",
+     "steps": [
+      "சம்பளம் வர வேண்டிய தேதியையும் உண்மையில் கிடைத்த தேதியையும் எழுதி வையுங்கள். வங்கி அறிக்கையை வைத்துக்கொள்ளுங்கள்.",
+      "சம்பளம் ஏன் தாமதம் என்று முதலாளியிடம் மரியாதையாக எழுத்து மூலம் கேளுங்கள்.",
+      "மீண்டும் மீண்டும் தாமதமானால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": "தலைமை இயக்குநர் கூடுதல் நேரம் அனுமதித்தால் தவிர, சம்பளத்தைத் தாமதமாகத் தரும் முதலாளி குற்றம் செய்கிறார்."
+    },
+    "bn": {
+     "summary": "মজুরির সময় শেষ হওয়ার পর ৭ম দিনের মধ্যে বেতন দিতে হবে। ওভারটাইম এবং সাপ্তাহিক ছুটি বা সরকারি ছুটির দিনে কাজের বেতন পরের মজুরি সময়ের শেষ দিনের মধ্যে দিতে হবে।",
+     "steps": [
+      "বেতন কবে আসার কথা এবং আসলে কবে পেয়েছেন তা লিখে রাখুন। ব্যাংক স্টেটমেন্ট রাখুন।",
+      "বেতন কেন দেরি হচ্ছে তা মালিককে ভদ্রভাবে লিখিতভাবে জিজ্ঞাসা করুন।",
+      "বারবার দেরি হলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": "মহাপরিচালক বাড়তি সময় না দিলে, দেরিতে বেতন দেওয়া মালিকের অপরাধ।"
+    },
+    "ne": {
+     "summary": "तलब अवधि सकिएको ७औं दिनभित्र तलब दिनुपर्छ। ओभरटाइम तथा बिदा वा सार्वजनिक बिदाको दिन गरेको कामको तलब अर्को तलब अवधिको अन्तिम दिनभित्र दिनुपर्छ।",
+     "steps": [
+      "तलब कहिले आउनुपर्ने र वास्तवमा कहिले पाउनुभयो लेखेर राख्नुहोस्। बैंक स्टेटमेन्ट राख्नुहोस्।",
+      "तलब किन ढिला भयो भनेर रोजगारदातालाई विनम्रतापूर्वक लिखित रूपमा सोध्नुहोस्।",
+      "बारम्बार ढिला भए नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": "महानिर्देशकले थप समय दिएको छैन भने ढिला तलब दिने रोजगारदाताले अपराध गर्छ।"
+    },
+    "my": {
+     "summary": "လုပ်ခလစာကာလ ပြီးဆုံးပြီး ၇ ရက်မြောက်နေ့အထိ လစာပေးရမည်။ အချိန်ပိုနှင့် ရက်လွတ် သို့မဟုတ် အများပြည်သူ ပိတ်ရက်တွင် အလုပ်လုပ်ခဲ့သည့် လုပ်ခကို နောက်လုပ်ခလစာကာလ၏ နောက်ဆုံးနေ့အထိ ပေးရမည်။",
+     "steps": [
+      "လစာဝင်ရမည့်ရက်နှင့် တကယ်ရသည့်ရက်ကို ရေးမှတ်ထားပါ။ ဘဏ်စာရင်း သိမ်းထားပါ။",
+      "လစာ ဘာကြောင့် နောက်ကျသလဲဟု အလုပ်ရှင်ကို ယဉ်ကျေးစွာ စာဖြင့်မေးပါ။",
+      "ထပ်ခါထပ်ခါ နောက်ကျလျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "ညွှန်ကြားရေးမှူးချုပ်က အချိန်တိုးပေးခြင်း မရှိလျှင် လစာနောက်ကျပေးသော အလုပ်ရှင်သည် ပြစ်မှုကျူးလွန်သည်။"
+    }
+   }
+  },
+  {
+   "id": "deductions",
+   "cites": [
+    "ea-24"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "deductions",
+   "followups": [
+    "unpaid_wages",
+    "housing",
+    "complain"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Potongan gaji",
+    "en": "Deductions from my wages",
+    "zh": "工资被扣",
+    "ta": "சம்பளப் பிடித்தம்",
+    "bn": "বেতন থেকে কাটা",
+    "ne": "तलबबाट कटौती",
+    "my": "လစာမှ နှုတ်ယူခြင်း"
+   },
+   "keywords": {
+    "ms": [
+     "potong gaji",
+     "potongan gaji",
+     "gaji dipotong",
+     "dipotong gaji",
+     "majikan potong",
+     "potongan tidak sah",
+     "potong gaji tanpa sebab",
+     "denda gaji",
+     "potongan haram",
+     "kena potong"
+    ],
+    "en": [
+     "deduction",
+     "deductions",
+     "deducted from my salary",
+     "salary deducted",
+     "wages deducted",
+     "cut my salary",
+     "pay cut",
+     "docked",
+     "deducted",
+     "deduct",
+     "illegal deduction",
+     "deduct my wages"
+    ],
+    "zh": [
+     "扣工资",
+     "工资被扣",
+     "克扣工资",
+     "扣薪",
+     "扣钱",
+     "被扣钱",
+     "乱扣工资"
+    ],
+    "ta": [
+     "சம்பளத்தில் பிடித்தம்",
+     "பிடித்தம்",
+     "சம்பளம் பிடித்து",
+     "சம்பளத்தை பிடிக்கிறார்",
+     "சம்பளத்தில் கழிவு",
+     "சம்பளம் வெட்டு"
+    ],
+    "bn": [
+     "বেতন কাটা",
+     "বেতন কেটে",
+     "বেতন থেকে কেটে",
+     "বেতন কেটে নেয়",
+     "কর্তন",
+     "টাকা কেটে",
+     "beton kete"
+    ],
+    "ne": [
+     "तलब काट्",
+     "तलबबाट काटे",
+     "कटौती",
+     "तलब कटाउ",
+     "पैसा काटे",
+     "talab kat"
+    ],
+    "my": [
+     "လစာ နှုတ်",
+     "လစာကို နှုတ်",
+     "လစာ ဖြတ်",
+     "လစာဖြတ်",
+     "နှုတ်ယူ",
+     "ငွေဖြတ်"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Majikan hanya boleh memotong gaji mengikut Akta Kerja 1955. Jumlah semua potongan dalam sebulan tidak boleh melebihi 50% daripada gaji bulan itu, kecuali kes tertentu yang dibenarkan.",
+     "steps": [
+      "Minta majikan beri senarai potongan bertulis. Simpan slip gaji setiap bulan.",
+      "Semak: potongan seperti sewa penginapan, makanan atau bayaran kepada pihak ketiga hanya sah jika anda minta secara bertulis dan Ketua Pengarah membenarkan.",
+      "Jika potongan tidak sah, failkan aduan di pejabat JTKSM yang terdekat."
+     ],
+     "warning": "Potongan gaji yang tidak dibenarkan oleh Akta ialah satu kesalahan."
+    },
+    "en": {
+     "summary": "An employer may only deduct wages as the Employment Act 1955 allows. All deductions in one month together may not be more than 50% of that month's wages, except in certain permitted cases.",
+     "steps": [
+      "Ask your employer for a written list of the deductions. Keep every payslip.",
+      "Check: deductions such as accommodation rent, food or payments to a third party are lawful only if you asked for them in writing and the Director General has given permission.",
+      "If a deduction is not lawful, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": "A wage deduction that the Act does not allow is an offence."
+    },
+    "zh": {
+     "summary": "雇主只能依照1955年《雇佣法令》扣除工资。一个月内所有扣款加起来，不可以超过当月工资的50%，法律特别允许的情况除外。",
+     "steps": [
+      "要求雇主提供书面扣款清单。保留每个月的工资单。",
+      "核对：住宿租金、伙食或付给第三方的款项，只有在您以书面提出要求并经总监批准后，才合法。",
+      "如果扣款不合法，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": "扣除法令不允许的工资，属于犯罪。"
+    },
+    "ta": {
+     "summary": "1955 வேலைவாய்ப்புச் சட்டம் அனுமதிக்கும் வகையில் மட்டுமே முதலாளி சம்பளத்தில் பிடித்தம் செய்யலாம். ஒரு மாதத்தின் எல்லாப் பிடித்தங்களும் சேர்த்து அந்த மாதச் சம்பளத்தில் 50%-க்கு மேல் இருக்கக் கூடாது (சில அனுமதிக்கப்பட்ட நிலைகள் தவிர).",
+     "steps": [
+      "பிடித்தங்களின் பட்டியலை எழுத்து மூலம் தருமாறு முதலாளியிடம் கேளுங்கள். ஒவ்வொரு மாதமும் சம்பளச் சீட்டை வைத்துக்கொள்ளுங்கள்.",
+      "சரிபாருங்கள்: தங்குமிட வாடகை, உணவு அல்லது மூன்றாம் தரப்புக்கான கட்டணம் போன்ற பிடித்தங்கள், நீங்கள் எழுத்து மூலம் கேட்டு, தலைமை இயக்குநர் அனுமதித்தால் மட்டுமே சட்டப்பூர்வம்.",
+      "பிடித்தம் சட்டப்பூர்வமற்றது என்றால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": "சட்டம் அனுமதிக்காத சம்பளப் பிடித்தம் ஒரு குற்றம்."
+    },
+    "bn": {
+     "summary": "১৯৫৫ সালের কর্মসংস্থান আইনে যা অনুমোদিত, মালিক শুধু সেটুকুই বেতন থেকে কাটতে পারেন। এক মাসের সব কর্তন মিলিয়ে সেই মাসের বেতনের ৫০%-এর বেশি হতে পারে না (কিছু অনুমোদিত ক্ষেত্র ছাড়া)।",
+     "steps": [
+      "মালিকের কাছে কর্তনের লিখিত তালিকা চান। প্রতি মাসের বেতনের স্লিপ রাখুন।",
+      "যাচাই করুন: থাকার ভাড়া, খাবার বা তৃতীয় পক্ষকে টাকা দেওয়ার কর্তন তখনই বৈধ, যখন আপনি লিখিতভাবে চেয়েছেন এবং মহাপরিচালক অনুমতি দিয়েছেন।",
+      "কর্তন অবৈধ হলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": "আইনে অনুমোদিত নয় এমন বেতন কর্তন একটি অপরাধ।"
+    },
+    "ne": {
+     "summary": "रोजगार ऐन १९५५ ले अनुमति दिएको जति मात्र रोजगारदाताले तलबबाट काट्न सक्छ। एक महिनाका सबै कटौती जोडेर त्यस महिनाको तलबको ५०% भन्दा बढी हुनु हुँदैन (केही अनुमति दिइएका अवस्था बाहेक)।",
+     "steps": [
+      "रोजगारदातासँग कटौतीको लिखित सूची माग्नुहोस्। हरेक महिनाको तलब पर्ची राख्नुहोस्।",
+      "जाँच गर्नुहोस्: बस्ने ठाउँको भाडा, खाना वा तेस्रो पक्षलाई भुक्तानीको कटौती तपाईंले लिखित रूपमा मागेको र महानिर्देशकले अनुमति दिएको भए मात्र वैध हुन्छ।",
+      "कटौती अवैध भए नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": "ऐनले अनुमति नदिएको तलब कटौती अपराध हो।"
+    },
+    "my": {
+     "summary": "၁၉၅၅ အလုပ်အကိုင်ဥပဒေက ခွင့်ပြုသည့်အတိုင်းသာ အလုပ်ရှင်က လစာမှ နှုတ်ယူနိုင်သည်။ တစ်လအတွင်း နှုတ်ယူမှုအားလုံးပေါင်း ထိုလ၏လစာ၏ ၅၀% ထက် မကျော်ရ (ခွင့်ပြုထားသည့် အချို့ကိစ္စများမှ လွဲ၍)။",
+     "steps": [
+      "နှုတ်ယူသည့်စာရင်းကို စာဖြင့်ပေးရန် အလုပ်ရှင်ကို တောင်းပါ။ လစဉ် လစာစလစ်များ သိမ်းထားပါ။",
+      "စစ်ကြည့်ပါ- နေစရာလခ၊ ထမင်းစရိတ် သို့မဟုတ် ပြင်ပသူသို့ပေးချေမှုများကို သင်က စာဖြင့်တောင်းဆိုပြီး ညွှန်ကြားရေးမှူးချုပ်က ခွင့်ပြုမှသာ တရားဝင်သည်။",
+      "နှုတ်ယူမှုမှာ တရားမဝင်လျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "ဥပဒေက မခွင့်ပြုသော လစာနှုတ်ယူမှုသည် ပြစ်မှုဖြစ်သည်။"
+    }
+   }
+  },
+  {
+   "id": "min_wage",
+   "cites": [
+    "mwo-5"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "min_wage",
+   "followups": [
+    "unpaid_wages",
+    "overtime",
+    "complain"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Gaji minimum",
+    "en": "Minimum wage",
+    "zh": "最低工资",
+    "ta": "குறைந்தபட்ச ஊதியம்",
+    "bn": "ন্যূনতম মজুরি",
+    "ne": "न्यूनतम तलब",
+    "my": "အနည်းဆုံးလုပ်ခလစာ"
+   },
+   "keywords": {
+    "ms": [
+     "gaji minimum",
+     "gaji minima",
+     "minimum wage",
+     "rm1700",
+     "rm1,700",
+     "1700",
+     "1,700",
+     "berapa gaji minimum",
+     "gaji bawah minimum",
+     "kurang daripada gaji minimum",
+     "kadar gaji minimum"
+    ],
+    "en": [
+     "minimum wage",
+     "minimum salary",
+     "minimum pay",
+     "rm1700",
+     "rm1,700",
+     "1700",
+     "1,700",
+     "below minimum wage",
+     "less than minimum wage",
+     "how much minimum wage",
+     "lowest salary",
+     "hourly minimum"
+    ],
+    "zh": [
+     "最低工资",
+     "最低薪资",
+     "最低薪",
+     "1700",
+     "1,700",
+     "低于最低工资",
+     "最低工资多少"
+    ],
+    "ta": [
+     "குறைந்தபட்ச ஊதியம்",
+     "குறைந்தபட்ச சம்பளம்",
+     "மினிமம் வேஜ்",
+     "1700",
+     "1,700",
+     "குறைந்த சம்பளம்",
+     "மினிமம் சம்பளம்"
+    ],
+    "bn": [
+     "ন্যূনতম মজুরি",
+     "ন্যূনতম বেতন",
+     "মিনিমাম ওয়েজ",
+     "১৭০০",
+     "১,৭০০",
+     "1700",
+     "কম বেতন",
+     "minimum beton"
+    ],
+    "ne": [
+     "न्यूनतम तलब",
+     "न्यूनतम ज्याला",
+     "न्युनतम तलब",
+     "१७००",
+     "१,७००",
+     "1700",
+     "कम तलब",
+     "minimum talab"
+    ],
+    "my": [
+     "အနည်းဆုံးလုပ်ခလစာ",
+     "အနိမ့်ဆုံးလစာ",
+     "အနည်းဆုံးလစာ",
+     "၁၇၀၀",
+     "၁,၇၀၀",
+     "1700",
+     "လစာနည်း",
+     "minimum wage"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Gaji minimum ialah RM1,700 sebulan atau RM8.72 sejam. Kadar ini terpakai kepada semua majikan sejak 1 Ogos 2025.",
+     "steps": [
+      "Semak slip gaji: gaji pokok bulanan anda mesti sekurang-kurangnya RM1,700.",
+      "Jika anda dibayar ikut jam: sekurang-kurangnya RM8.72 sejam.",
+      "Jika dibayar kurang, simpan slip gaji dan kontrak, kemudian failkan aduan di pejabat JTKSM yang terdekat."
+     ],
+     "warning": "Perintah ini tidak terpakai kepada pekerja domestik (contohnya pembantu rumah)."
+    },
+    "en": {
+     "summary": "The minimum wage is RM1,700 a month or RM8.72 an hour. This rate applies to all employers since 1 August 2025.",
+     "steps": [
+      "Check your payslip: your monthly basic wage must be at least RM1,700.",
+      "If you are paid by the hour: at least RM8.72 an hour.",
+      "If you are paid less, keep your payslips and contract, then file a complaint at the nearest JTKSM office."
+     ],
+     "warning": "This Order does not apply to domestic servants (for example a household helper)."
+    },
+    "zh": {
+     "summary": "最低工资是每月1,700令吉，或每小时8.72令吉。自2025年8月1日起，这个标准适用于所有雇主。",
+     "steps": [
+      "查看您的工资单：您每月的基本工资至少要有1,700令吉。",
+      "如果按小时计酬：每小时至少8.72令吉。",
+      "如果您领到的比这少，请保留工资单和合约，然后到最近的JTKSM办事处投诉。"
+     ],
+     "warning": "此命令不适用于家庭佣工（例如家庭帮佣）。"
+    },
+    "ta": {
+     "summary": "குறைந்தபட்ச ஊதியம் மாதம் RM1,700 அல்லது மணிக்கு RM8.72. 2025 ஆகஸ்ட் 1 முதல் இது எல்லா முதலாளிகளுக்கும் பொருந்தும்.",
+     "steps": [
+      "சம்பளச் சீட்டைப் பாருங்கள்: உங்கள் மாத அடிப்படைச் சம்பளம் குறைந்தது RM1,700 இருக்க வேண்டும்.",
+      "மணிநேரக் கணக்கில் சம்பளம் என்றால்: குறைந்தது மணிக்கு RM8.72.",
+      "இதற்குக் குறைவாகத் தந்தால், சம்பளச் சீட்டுகளையும் ஒப்பந்தத்தையும் வைத்துக்கொண்டு அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": "இந்த ஆணை வீட்டுப் பணியாளர்களுக்குப் (எ.கா. வீட்டு உதவியாளர்) பொருந்தாது."
+    },
+    "bn": {
+     "summary": "ন্যূনতম মজুরি মাসে ১,৭০০ রিঙ্গিত বা ঘণ্টায় ৮.৭২ রিঙ্গিত। ১ আগস্ট ২০২৫ থেকে এটি সব মালিকের জন্য প্রযোজ্য।",
+     "steps": [
+      "বেতনের স্লিপ দেখুন: আপনার মাসিক মূল বেতন কমপক্ষে ১,৭০০ রিঙ্গিত হতে হবে।",
+      "ঘণ্টা হিসাবে বেতন পেলে: কমপক্ষে ঘণ্টায় ৮.৭২ রিঙ্গিত।",
+      "এর কম পেলে বেতনের স্লিপ ও চুক্তি রাখুন, তারপর কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": "এই আদেশ গৃহকর্মীদের (যেমন বাসার কাজের লোক) জন্য প্রযোজ্য নয়।"
+    },
+    "ne": {
+     "summary": "न्यूनतम तलब महिनाको १,७०० रिंगिट वा घण्टाको ८.७२ रिंगिट हो। १ अगस्ट २०२५ देखि यो सबै रोजगारदातालाई लागू हुन्छ।",
+     "steps": [
+      "तलब पर्ची हेर्नुहोस्: तपाईंको मासिक आधारभूत तलब कम्तीमा १,७०० रिंगिट हुनुपर्छ।",
+      "घण्टाका हिसाबले तलब पाउनुहुन्छ भने: कम्तीमा घण्टाको ८.७२ रिंगिट।",
+      "यसभन्दा कम पाउनुभयो भने तलब पर्ची र सम्झौता राख्नुहोस्, अनि नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": "यो आदेश घरेलु कामदार (जस्तै घरको सहयोगी) लाई लागू हुँदैन।"
+    },
+    "my": {
+     "summary": "အနည်းဆုံးလုပ်ခလစာမှာ တစ်လလျှင် ရင်းဂစ် ၁,၇၀၀ သို့မဟုတ် တစ်နာရီလျှင် ရင်းဂစ် ၈.၇၂ ဖြစ်သည်။ ၂၀၂၅ ခုနှစ် ဩဂုတ် ၁ ရက်မှစ၍ အလုပ်ရှင်အားလုံးနှင့် သက်ဆိုင်သည်။",
+     "steps": [
+      "လစာစလစ်ကို စစ်ကြည့်ပါ- သင်၏လစဉ်အခြေခံလစာမှာ အနည်းဆုံး ရင်းဂစ် ၁,၇၀၀ ရှိရမည်။",
+      "နာရီအလိုက် လစာရလျှင်- တစ်နာရီလျှင် အနည်းဆုံး ရင်းဂစ် ၈.၇၂။",
+      "ဤထက်နည်းနည်း ရလျှင် လစာစလစ်နှင့် စာချုပ်ကို သိမ်းထားပြီး အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "ဤအမိန့်သည် အိမ်တွင်းအလုပ်သမား (ဥပမာ အိမ်ဖော်) များနှင့် မသက်ဆိုင်ပါ။"
+    }
+   }
+  },
+  {
+   "id": "overtime",
+   "cites": [
+    "ea-60a"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "overtime",
+   "followups": [
+    "working_hours",
+    "rest_day",
+    "unpaid_wages"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Kerja lebih masa (OT)",
+    "en": "Overtime pay",
+    "zh": "加班费",
+    "ta": "மிகைநேர ஊதியம்",
+    "bn": "ওভারটাইম",
+    "ne": "ओभरटाइम",
+    "my": "အချိန်ပိုလုပ်ခ"
+   },
+   "keywords": {
+    "ms": [
+     "kerja lebih masa",
+     "lebih masa",
+     "ot",
+     "overtime",
+     "bayaran ot",
+     "ot tak dibayar",
+     "tak bayar ot",
+     "gaji ot",
+     "kadar ot",
+     "upah lebih masa",
+     "kerja lebih masa tak dibayar"
+    ],
+    "en": [
+     "overtime",
+     "ot pay",
+     "overtime pay",
+     "overtime not paid",
+     "extra hours",
+     "work extra hours",
+     "overtime rate",
+     "unpaid overtime",
+     "ot rate"
+    ],
+    "zh": [
+     "加班",
+     "加班费",
+     "加班没钱",
+     "超时工作",
+     "加班工资",
+     "没有加班费"
+    ],
+    "ta": [
+     "மிகைநேரம்",
+     "மிகை நேரம்",
+     "ஓவர்டைம்",
+     "ஓவர் டைம்",
+     "கூடுதல் நேரம்",
+     "ஓடி சம்பளம்"
+    ],
+    "bn": [
+     "ওভারটাইম",
+     "অতিরিক্ত সময়",
+     "ওভার টাইম",
+     "ওটি",
+     "বাড়তি কাজের টাকা",
+     "overtime"
+    ],
+    "ne": [
+     "ओभरटाइम",
+     "अतिरिक्त समय",
+     "ओभर टाइम",
+     "ओटी",
+     "बढी समय काम",
+     "overtime"
+    ],
+    "my": [
+     "အချိန်ပို",
+     "အိုတီ",
+     "အချိန်ပိုလုပ်ခ",
+     "အချိန်ပို လုပ်ခ",
+     "အချိန်ပိုမပေး",
+     "overtime"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Untuk kerja lebih masa pada hari bekerja biasa, majikan mesti bayar tidak kurang daripada 1.5 kali kadar gaji sejam anda.",
+     "steps": [
+      "Catat jam kerja setiap hari (masa masuk dan keluar). Simpan slip gaji.",
+      "Bandingkan jam lebih masa dengan bayaran dalam slip gaji. Kadar sejam anda didarab 1.5.",
+      "Jika tidak dibayar betul, minta majikan membetulkannya secara bertulis. Jika masih tidak, failkan aduan di JTKSM."
+     ],
+     "warning": "Kadar ini tidak terpakai kepada pekerja bergaji lebih RM4,000 sebulan, kecuali pekerja buruh manual."
+    },
+    "en": {
+     "summary": "For overtime on a normal working day, your employer must pay at least 1.5 times your hourly rate.",
+     "steps": [
+      "Write down your hours each day (time in and time out). Keep your payslips.",
+      "Compare the overtime hours with the pay on your payslip. Your hourly rate multiplied by 1.5.",
+      "If you are not paid correctly, ask your employer in writing to correct it. If not, file a complaint at JTKSM."
+     ],
+     "warning": "This rate does not apply to employees earning more than RM4,000 a month, unless they do manual labour."
+    },
+    "zh": {
+     "summary": "在平常工作日加班，雇主必须支付不少于您每小时工资1.5倍的加班费。",
+     "steps": [
+      "每天记下工作时间（上班和下班时间）。保留工资单。",
+      "把加班时数和工资单上的加班费对照。您的时薪乘以1.5。",
+      "如果没有正确支付，请以书面要求雇主更正。如果仍不理会，请向JTKSM投诉。"
+     ],
+     "warning": "月薪超过4,000令吉的雇员不适用此倍率，从事体力劳动者除外。"
+    },
+    "ta": {
+     "summary": "சாதாரண வேலை நாளில் மிகைநேர வேலைக்கு, உங்கள் மணி நேரக் கூலியைப் போல் குறைந்தது 1.5 மடங்கு முதலாளி தர வேண்டும்.",
+     "steps": [
+      "ஒவ்வொரு நாளும் வேலை நேரத்தை (உள்ளே வந்த, வெளியே சென்ற நேரம்) எழுதி வையுங்கள். சம்பளச் சீட்டுகளை வைத்துக்கொள்ளுங்கள்.",
+      "மிகைநேர மணிநேரங்களையும் சம்பளச் சீட்டில் உள்ள தொகையையும் ஒப்பிடுங்கள். உங்கள் மணி நேரக் கூலி × 1.5.",
+      "சரியாகத் தரவில்லை என்றால், திருத்தும்படி முதலாளியிடம் எழுத்து மூலம் கேளுங்கள். இல்லையெனில் JTKSM-இல் புகார் செய்யுங்கள்."
+     ],
+     "warning": "மாதம் RM4,000-க்கு மேல் சம்பாதிப்பவர்களுக்கு (உடல் உழைப்பு வேலை செய்பவர்கள் தவிர) இந்த விகிதம் பொருந்தாது."
+    },
+    "bn": {
+     "summary": "সাধারণ কাজের দিনে ওভারটাইমের জন্য মালিককে আপনার ঘণ্টাপ্রতি মজুরির কমপক্ষে ১.৫ গুণ দিতে হবে।",
+     "steps": [
+      "প্রতিদিনের কাজের সময় (ঢোকা ও বের হওয়ার সময়) লিখে রাখুন। বেতনের স্লিপ রাখুন।",
+      "ওভারটাইমের ঘণ্টা ও বেতনের স্লিপের টাকা মিলিয়ে দেখুন। আপনার ঘণ্টার মজুরি × ১.৫।",
+      "ঠিকমতো না দিলে মালিককে লিখিতভাবে ঠিক করতে বলুন। না করলে JTKSM-এ অভিযোগ করুন।"
+     ],
+     "warning": "যাদের মাসিক বেতন ৪,০০০ রিঙ্গিতের বেশি, তাদের জন্য এই হার প্রযোজ্য নয়, তবে কায়িক শ্রমিকরা ছাড়া।"
+    },
+    "ne": {
+     "summary": "सामान्य काम गर्ने दिनमा ओभरटाइमका लागि रोजगारदाताले तपाईंको घण्टाको दरको कम्तीमा १.५ गुणा दिनुपर्छ।",
+     "steps": [
+      "हरेक दिनको काम गरेको समय (आएको र गएको समय) लेख्नुहोस्। तलब पर्ची राख्नुहोस्।",
+      "ओभरटाइमका घण्टा र तलब पर्चीको रकम दाँजेर हेर्नुहोस्। तपाईंको घण्टाको दर × १.५।",
+      "ठीकसँग नदिए रोजगारदातालाई लिखित रूपमा सच्याउन भन्नुहोस्। नसच्याए JTKSM मा उजुरी दिनुहोस्।"
+     ],
+     "warning": "मासिक ४,००० रिंगिटभन्दा बढी कमाउनेहरूलाई यो दर लागू हुँदैन, तर शारीरिक श्रम गर्नेहरू बाहेक।"
+    },
+    "my": {
+     "summary": "သာမန်အလုပ်လုပ်ရက်တွင် အချိန်ပိုလုပ်လျှင် သင်၏တစ်နာရီလုပ်ခ၏ အနည်းဆုံး ၁.၅ ဆကို အလုပ်ရှင်က ပေးရမည်။",
+     "steps": [
+      "နေ့စဉ် အလုပ်ချိန် (ဝင်ချိန်နှင့် ထွက်ချိန်) ကို ရေးမှတ်ပါ။ လစာစလစ်များ သိမ်းထားပါ။",
+      "အချိန်ပိုနာရီများနှင့် လစာစလစ်ပါ ငွေပမာဏကို နှိုင်းယှဉ်ပါ။ သင့်တစ်နာရီလုပ်ခ × ၁.၅။",
+      "မှန်ကန်စွာ မပေးလျှင် ပြင်ပေးရန် အလုပ်ရှင်ကို စာဖြင့်တောင်းပါ။ မပြင်လျှင် JTKSM တွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "တစ်လလျှင် ရင်းဂစ် ၄,၀၀၀ ကျော်ရသူများနှင့် ဤနှုန်း မသက်ဆိုင်ပါ (လက်ဖြင့်လုပ်သည့် လုပ်သားများမှလွဲ၍)။"
+    }
+   }
+  },
+  {
+   "id": "working_hours",
+   "cites": [
+    "ea-60a"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "working_hours",
+   "followups": [
+    "overtime",
+    "rest_day",
+    "complain"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Waktu bekerja",
+    "en": "Working hours",
+    "zh": "工作时间",
+    "ta": "வேலை நேரம்",
+    "bn": "কাজের সময়",
+    "ne": "काम गर्ने समय",
+    "my": "အလုပ်ချိန်"
+   },
+   "keywords": {
+    "ms": [
+     "waktu bekerja",
+     "jam bekerja",
+     "jam kerja",
+     "waktu kerja",
+     "8 jam",
+     "45 jam",
+     "12 jam sehari",
+     "kerja 12 jam",
+     "kerja terlalu lama",
+     "berapa jam kerja",
+     "rehat makan",
+     "waktu rehat"
+    ],
+    "en": [
+     "working hours",
+     "hours of work",
+     "how many hours",
+     "8 hours",
+     "45 hours",
+     "12 hours a day",
+     "work 12 hours",
+     "long hours",
+     "meal break",
+     "lunch break",
+     "hours per week"
+    ],
+    "zh": [
+     "工作时间",
+     "工作时数",
+     "上班时间",
+     "每天工作",
+     "工作12小时",
+     "每周45小时",
+     "做太久",
+     "休息时间",
+     "用餐时间"
+    ],
+    "ta": [
+     "வேலை நேரம்",
+     "வேலை மணி",
+     "12 மணி நேரம்",
+     "45 மணி",
+     "அதிக நேரம் வேலை",
+     "சாப்பாட்டு இடைவேளை",
+     "இடைவேளை"
+    ],
+    "bn": [
+     "কাজের সময়",
+     "কাজের ঘণ্টা",
+     "১২ ঘণ্টা",
+     "৪৫ ঘণ্টা",
+     "অনেক ঘণ্টা কাজ",
+     "খাবারের বিরতি",
+     "বিরতি",
+     "kajer shomoy"
+    ],
+    "ne": [
+     "काम गर्ने समय",
+     "कामको घण्टा",
+     "१२ घण्टा",
+     "४५ घण्टा",
+     "धेरै घण्टा काम",
+     "खानाको बिदा",
+     "विश्राम",
+     "kaam ko samaya"
+    ],
+    "my": [
+     "အလုပ်ချိန်",
+     "အလုပ်လုပ်ချိန်",
+     "နာရီ ၁၂",
+     "၁၂ နာရီ",
+     "၄၅ နာရီ",
+     "နာရီရှည်",
+     "ထမင်းစားချိန်",
+     "အနားယူချိန်"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Waktu bekerja biasa ialah tidak lebih 8 jam sehari dan 45 jam seminggu. Anda tidak boleh bekerja lebih 5 jam berturut-turut tanpa rehat sekurang-kurangnya 30 minit.",
+     "steps": [
+      "Catat waktu mula dan tamat kerja anda setiap hari serta masa rehat.",
+      "Jam yang melebihi had biasa dikira kerja lebih masa dan mesti dibayar kadar OT.",
+      "Majikan tidak boleh memaksa anda bekerja lebih 12 jam sehari kecuali kes kecemasan tertentu dalam Akta.",
+      "Jika dipaksa bekerja melebihi had, failkan aduan di pejabat JTKSM."
+     ],
+     "warning": null
+    },
+    "en": {
+     "summary": "Normal working hours are no more than 8 hours a day and 45 hours a week. You may not be made to work more than 5 hours in a row without a break of at least 30 minutes.",
+     "steps": [
+      "Write down your start and finish time and your break time every day.",
+      "Hours above the normal limit count as overtime and must be paid at the overtime rate.",
+      "Your employer may not make you work more than 12 hours in a day, except in certain emergencies listed in the Act.",
+      "If you are forced to work beyond the limits, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": null
+    },
+    "zh": {
+     "summary": "正常工作时间每天不超过8小时，每周不超过45小时。连续工作不得超过5小时，中间至少要有30分钟休息。",
+     "steps": [
+      "每天记下上班和下班时间以及休息时间。",
+      "超过正常限度的时数算加班，必须按加班费率支付。",
+      "雇主不可要求您一天工作超过12小时，法令列明的某些紧急情况除外。",
+      "如果被迫超时工作，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": null
+    },
+    "ta": {
+     "summary": "சாதாரண வேலை நேரம் ஒரு நாளுக்கு 8 மணி நேரத்துக்கும் வாரத்துக்கு 45 மணி நேரத்துக்கும் மேல் இல்லை. குறைந்தது 30 நிமிட இடைவேளை இல்லாமல் தொடர்ந்து 5 மணி நேரத்துக்கு மேல் உங்களை வேலை செய்யச் சொல்லக் கூடாது.",
+     "steps": [
+      "ஒவ்வொரு நாளும் வேலை தொடங்கிய, முடிந்த நேரத்தையும் இடைவேளை நேரத்தையும் எழுதி வையுங்கள்.",
+      "சாதாரண வரம்புக்கு மேற்பட்ட மணிநேரம் மிகைநேரம் ஆகும்; அதற்கு மிகைநேரக் கூலி தர வேண்டும்.",
+      "சட்டத்தில் குறிப்பிட்ட சில அவசர நிலைகள் தவிர, ஒரு நாளில் 12 மணி நேரத்துக்கு மேல் முதலாளி உங்களை வேலை செய்ய வைக்கக் கூடாது.",
+      "வரம்புக்கு மேல் கட்டாயப்படுத்தினால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": null
+    },
+    "bn": {
+     "summary": "সাধারণ কাজের সময় দিনে ৮ ঘণ্টা এবং সপ্তাহে ৪৫ ঘণ্টার বেশি নয়। কমপক্ষে ৩০ মিনিট বিরতি ছাড়া একটানা ৫ ঘণ্টার বেশি কাজ করানো যাবে না।",
+     "steps": [
+      "প্রতিদিন কাজ শুরু ও শেষের সময় এবং বিরতির সময় লিখে রাখুন।",
+      "সাধারণ সীমার বেশি ঘণ্টা ওভারটাইম হিসেবে গণ্য এবং ওভারটাইম হারে বেতন দিতে হবে।",
+      "আইনে উল্লিখিত কিছু জরুরি অবস্থা ছাড়া মালিক আপনাকে দিনে ১২ ঘণ্টার বেশি কাজ করাতে পারেন না।",
+      "সীমার বেশি কাজ করতে বাধ্য করলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": null
+    },
+    "ne": {
+     "summary": "सामान्य काम गर्ने समय दिनमा ८ घण्टा र हप्तामा ४५ घण्टाभन्दा बढी हुँदैन। कम्तीमा ३० मिनेट बिदा बिना लगातार ५ घण्टाभन्दा बढी काम लगाउन पाइँदैन।",
+     "steps": [
+      "हरेक दिन काम सुरु र अन्त्य गरेको समय र बिदाको समय लेख्नुहोस्।",
+      "सामान्य सीमाभन्दा बढी घण्टा ओभरटाइम हो र ओभरटाइम दरमा तलब दिनुपर्छ।",
+      "ऐनमा उल्लेख गरिएका केही आपतकालीन अवस्था बाहेक रोजगारदाताले दिनमा १२ घण्टाभन्दा बढी काम लगाउन पाउँदैन।",
+      "सीमाभन्दा बढी काम गर्न बाध्य पारे नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": null
+    },
+    "my": {
+     "summary": "ပုံမှန်အလုပ်ချိန်မှာ တစ်ရက်လျှင် ၈ နာရီနှင့် တစ်ပတ်လျှင် ၄၅ နာရီထက် မပိုရ။ အနည်းဆုံး ၃၀ မိနစ် အနားမပေးဘဲ ဆက်တိုက် ၅ နာရီထက်ပို၍ အလုပ်မခိုင်းရ။",
+     "steps": [
+      "နေ့စဉ် အလုပ်စချိန်၊ ပြီးချိန်နှင့် အနားယူချိန်ကို ရေးမှတ်ပါ။",
+      "ပုံမှန်ကန့်သတ်ချက်ထက် ကျော်သည့်နာရီများသည် အချိန်ပိုဖြစ်ပြီး အချိန်ပိုနှုန်းဖြင့် ပေးရမည်။",
+      "ဥပဒေပါ အရေးပေါ်အခြေအနေအချို့မှ လွဲ၍ တစ်ရက်လျှင် ၁၂ နာရီထက်ပို၍ အလုပ်ရှင်က မခိုင်းရ။",
+      "ကန့်သတ်ချက်ထက်ကျော်၍ အတင်းခိုင်းလျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": null
+    }
+   }
+  },
+  {
+   "id": "rest_day",
+   "cites": [
+    "ea-59",
+    "ea-60"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "rest_day",
+   "followups": [
+    "public_holiday",
+    "overtime",
+    "working_hours"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Hari rehat",
+    "en": "Weekly rest day",
+    "zh": "休息日",
+    "ta": "ஓய்வு நாள்",
+    "bn": "সাপ্তাহিক ছুটি",
+    "ne": "साप्ताहिक बिदा",
+    "my": "အပတ်စဉ်ရက်လွတ်"
+   },
+   "keywords": {
+    "ms": [
+     "hari rehat",
+     "tak dapat cuti mingguan",
+     "cuti mingguan",
+     "kerja hari rehat",
+     "kerja pada hari rehat",
+     "tak ada hari rehat",
+     "kerja 7 hari",
+     "kerja tujuh hari",
+     "tiada hari cuti"
+    ],
+    "en": [
+     "rest day",
+     "weekly day off",
+     "day off",
+     "no day off",
+     "work on rest day",
+     "work 7 days",
+     "seven days a week",
+     "work every day",
+     "weekly rest"
+    ],
+    "zh": [
+     "休息日",
+     "没有休息日",
+     "每周休息",
+     "休息日上班",
+     "一周七天",
+     "天天上班",
+     "没放假"
+    ],
+    "ta": [
+     "ஓய்வு நாள்",
+     "வார விடுமுறை",
+     "விடுமுறை இல்லை",
+     "7 நாளும் வேலை",
+     "ஓய்வு நாளில் வேலை",
+     "வாரத்துக்கு ஒரு நாள்"
+    ],
+    "bn": [
+     "সাপ্তাহিক ছুটি",
+     "ছুটির দিন",
+     "ছুটি নেই",
+     "৭ দিন কাজ",
+     "সাত দিন কাজ",
+     "ছুটির দিনে কাজ",
+     "রেস্ট ডে"
+    ],
+    "ne": [
+     "साप्ताहिक बिदा",
+     "आराम गर्ने दिन",
+     "बिदा छैन",
+     "७ दिन काम",
+     "सात दिन काम",
+     "बिदाको दिन काम",
+     "हप्ताको बिदा"
+    ],
+    "my": [
+     "အပတ်စဉ်ရက်လွတ်",
+     "ရက်လွတ်",
+     "အနားယူရက်",
+     "၇ ရက်လုံးအလုပ်",
+     "ရက်လွတ်မရ",
+     "အနားရက်မရ",
+     "ရက်လွတ်မှာ အလုပ်"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Setiap pekerja berhak mendapat satu hari penuh rehat dalam seminggu. Majikan tidak boleh memaksa anda bekerja pada hari rehat, kecuali kerja yang memang berterusan secara syif atau kes kecemasan dalam Akta.",
+     "steps": [
+      "Tanya majikan hari rehat anda. Majikan mesti sediakan jadual atau notis hari rehat.",
+      "Jika anda bekerja pada hari rehat dengan persetujuan, bayaran lebih tinggi mesti diberi. Jam melebihi waktu biasa pada hari rehat dibayar tidak kurang 2 kali kadar sejam.",
+      "Jika anda tidak dapat hari rehat atau tidak dibayar, failkan aduan di pejabat JTKSM."
+     ],
+     "warning": "Majikan yang melanggar peruntukan hari rehat melakukan satu kesalahan."
+    },
+    "en": {
+     "summary": "Every employee is entitled to one whole rest day each week. Your employer may not force you to work on a rest day, except for work that runs continuously in shifts or in the emergencies listed in the Act.",
+     "steps": [
+      "Ask your employer which day is your rest day. The employer must prepare a roster or a notice of rest days.",
+      "If you work on a rest day by agreement, higher pay must be given. Hours beyond the normal hours on a rest day are paid at not less than 2 times the hourly rate.",
+      "If you get no rest day or are not paid, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": "An employer who breaks the rest-day rules commits an offence."
+    },
+    "zh": {
+     "summary": "每位雇员每周有权享有一整天的休息日。雇主不可强迫您在休息日工作，必须轮班连续运作的工作或法令列明的紧急情况除外。",
+     "steps": [
+      "询问雇主哪一天是您的休息日。雇主必须准备休息日排班表或通告。",
+      "如果您经同意在休息日工作，必须获得更高的工资。休息日超过正常工作时数的部分，工资不得少于时薪的2倍。",
+      "如果没有休息日或没拿到工资，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": "雇主违反休息日规定属于犯罪。"
+    },
+    "ta": {
+     "summary": "ஒவ்வொரு ஊழியருக்கும் வாரத்தில் ஒரு முழு ஓய்வு நாள் உண்டு. ஷிப்ட் முறையில் தொடர்ந்து நடக்கும் வேலை அல்லது சட்டம் சொல்லும் அவசர நிலை தவிர, ஓய்வு நாளில் வேலை செய்ய முதலாளி கட்டாயப்படுத்தக் கூடாது.",
+     "steps": [
+      "உங்கள் ஓய்வு நாள் எது என்று முதலாளியிடம் கேளுங்கள். முதலாளி ஓய்வு நாள் பட்டியல் அல்லது அறிவிப்பு தர வேண்டும்.",
+      "ஒப்புதலுடன் ஓய்வு நாளில் வேலை செய்தால் அதிகக் கூலி தர வேண்டும். ஓய்வு நாளில் சாதாரண நேரத்துக்கு மேல் செய்த மணிநேரத்துக்கு மணிக் கூலியைப் போல் குறைந்தது 2 மடங்கு.",
+      "ஓய்வு நாள் இல்லை அல்லது கூலி இல்லை என்றால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": "ஓய்வு நாள் விதிகளை மீறும் முதலாளி குற்றம் செய்கிறார்."
+    },
+    "bn": {
+     "summary": "প্রত্যেক কর্মী সপ্তাহে একটি পুরো দিন বিশ্রামের অধিকারী। শিফটে ধারাবাহিকভাবে চলা কাজ বা আইনে উল্লিখিত জরুরি অবস্থা ছাড়া মালিক আপনাকে বিশ্রামের দিনে কাজ করতে বাধ্য করতে পারেন না।",
+     "steps": [
+      "আপনার বিশ্রামের দিন কোনটি মালিককে জিজ্ঞাসা করুন। মালিককে বিশ্রামের দিনের রোস্টার বা নোটিশ দিতে হবে।",
+      "সম্মতিতে বিশ্রামের দিনে কাজ করলে বেশি মজুরি দিতে হবে। বিশ্রামের দিনে সাধারণ সময়ের পরের ঘণ্টার জন্য ঘণ্টা-মজুরির কমপক্ষে ২ গুণ।",
+      "বিশ্রামের দিন না পেলে বা মজুরি না পেলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": "বিশ্রামের দিনের নিয়ম ভাঙলে মালিক অপরাধ করেন।"
+    },
+    "ne": {
+     "summary": "हरेक कर्मचारीले हप्तामा एक पूरा दिन आराम पाउने अधिकार छ। शिफ्टमा निरन्तर चल्ने काम वा ऐनमा उल्लेख भएका आपतकालीन अवस्था बाहेक रोजगारदाताले आराम गर्ने दिनमा काम गर्न बाध्य पार्न पाउँदैन।",
+     "steps": [
+      "तपाईंको आराम गर्ने दिन कुन हो रोजगारदातालाई सोध्नुहोस्। रोजगारदाताले आरामको दिनको तालिका वा सूचना दिनुपर्छ।",
+      "सहमतिमा आराम गर्ने दिनमा काम गर्दा बढी तलब दिनुपर्छ। आरामको दिनमा सामान्य समयभन्दा बढी घण्टाको लागि घण्टाको दरको कम्तीमा २ गुणा।",
+      "आरामको दिन नपाए वा तलब नपाए नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": "आरामको दिनको नियम उल्लङ्घन गर्ने रोजगारदाताले अपराध गर्छ।"
+    },
+    "my": {
+     "summary": "အလုပ်သမားတိုင်း တစ်ပတ်လျှင် တစ်ရက်ပြည့် အနားယူခွင့်ရှိသည်။ အဆက်မပြတ် အလှည့်ကျလုပ်ရသည့်အလုပ် သို့မဟုတ် ဥပဒေပါ အရေးပေါ်အခြေအနေမှလွဲ၍ ရက်လွတ်တွင် အလုပ်ရှင်က အတင်းမခိုင်းရ။",
+     "steps": [
+      "သင့်ရက်လွတ်က ဘယ်နေ့လဲဟု အလုပ်ရှင်ကို မေးပါ။ အလုပ်ရှင်က ရက်လွတ်ဇယား သို့မဟုတ် ကြေညာချက် ပြုလုပ်ရမည်။",
+      "သဘောတူ၍ ရက်လွတ်တွင် အလုပ်လုပ်လျှင် လုပ်ခပိုပေးရမည်။ ရက်လွတ်တွင် ပုံမှန်အချိန်ထက်ကျော်သည့်နာရီများကို တစ်နာရီလုပ်ခ၏ အနည်းဆုံး ၂ ဆဖြင့် ပေးရမည်။",
+      "ရက်လွတ်မရလျှင် သို့မဟုတ် လုပ်ခမရလျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "ရက်လွတ်စည်းမျဉ်းကို ချိုးဖောက်သော အလုပ်ရှင်သည် ပြစ်မှုကျူးလွန်သည်။"
+    }
+   }
+  },
+  {
+   "id": "public_holiday",
+   "cites": [
+    "ea-60d"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "public_holiday",
+   "followups": [
+    "rest_day",
+    "annual_leave",
+    "overtime"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Cuti umum",
+    "en": "Public holidays",
+    "zh": "公共假期",
+    "ta": "பொது விடுமுறை",
+    "bn": "সরকারি ছুটি",
+    "ne": "सार्वजनिक बिदा",
+    "my": "အများပြည်သူပိတ်ရက်"
+   },
+   "keywords": {
+    "ms": [
+     "cuti umum",
+     "cuti public",
+     "cuti peristiwa",
+     "kerja cuti umum",
+     "hari kebangsaan",
+     "hari pekerja",
+     "kerja hari raya",
+     "cuti hari raya",
+     "gaji cuti umum",
+     "public holiday",
+     "cuti perayaan"
+    ],
+    "en": [
+     "public holiday",
+     "public holidays",
+     "paid holiday",
+     "work on public holiday",
+     "holiday pay",
+     "national day",
+     "workers day",
+     "festival holiday",
+     "holiday work"
+    ],
+    "zh": [
+     "公共假期",
+     "公假",
+     "假日上班",
+     "公共假期上班",
+     "节日放假",
+     "国庆日",
+     "劳动节",
+     "假期工资"
+    ],
+    "ta": [
+     "பொது விடுமுறை",
+     "அரசு விடுமுறை",
+     "விடுமுறை நாளில் வேலை",
+     "பண்டிகை விடுமுறை",
+     "விடுமுறை சம்பளம்"
+    ],
+    "bn": [
+     "সরকারি ছুটি",
+     "সরকারি ছুটির দিন",
+     "উৎসবের ছুটি",
+     "ছুটির দিনে কাজ",
+     "ছুটির বেতন",
+     "পাবলিক হলিডে"
+    ],
+    "ne": [
+     "सार्वजनिक बिदा",
+     "सरकारी बिदा",
+     "चाडपर्वको बिदा",
+     "बिदाको दिन काम",
+     "बिदाको तलब",
+     "पब्लिक होलिडे"
+    ],
+    "my": [
+     "အများပြည်သူပိတ်ရက်",
+     "အစိုးရပိတ်ရက်",
+     "ပိတ်ရက်",
+     "ပိတ်ရက်မှာ အလုပ်",
+     "ပွဲတော်ရက်",
+     "ပိတ်ရက်လုပ်ခ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Anda berhak mendapat cuti bergaji pada 11 cuti umum yang diwartakan dalam setahun, termasuk lima cuti wajib: Hari Kebangsaan, Hari Keputeraan Yang di-Pertuan Agong, Hari Keputeraan Sultan negeri atau Hari Wilayah, Hari Pekerja dan Hari Malaysia.",
+     "steps": [
+      "Majikan mesti pamerkan notis enam cuti umum lain sebelum awal tahun.",
+      "Jika anda diminta bekerja pada cuti bergaji, anda dibayar tambahan dua hari gaji pada kadar biasa, selain gaji cuti.",
+      "Kerja lebih masa pada cuti umum dibayar tidak kurang 3 kali kadar gaji sejam.",
+      "Jika tidak dibayar betul, failkan aduan di pejabat JTKSM."
+     ],
+     "warning": null
+    },
+    "en": {
+     "summary": "You are entitled to a paid holiday on 11 gazetted public holidays a year, including five fixed ones: National Day, the Yang di-Pertuan Agong's Birthday, the Ruler's Birthday or Federal Territory Day, Workers' Day and Malaysia Day.",
+     "steps": [
+      "The employer must put up a notice of the other six public holidays before the start of the year.",
+      "If you are asked to work on a paid holiday, you are paid two extra days' wages at the ordinary rate, on top of your holiday pay.",
+      "Overtime on a public holiday is paid at not less than 3 times your hourly rate.",
+      "If you are not paid correctly, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": null
+    },
+    "zh": {
+     "summary": "每年有11天政府宪报公布的公共假期，您有权享有带薪假，其中五天是固定的：国庆日、最高元首诞辰、州元首诞辰或联邦直辖区日、劳动节和马来西亚日。",
+     "steps": [
+      "雇主必须在年初之前张贴另外六天公共假期的通告。",
+      "如果被要求在带薪假日工作，除了假日工资之外，还要按正常工资率额外获得两天的工资。",
+      "公共假期的加班费不得少于时薪的3倍。",
+      "如果没有正确支付，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": null
+    },
+    "ta": {
+     "summary": "ஆண்டுக்கு 11 அரசிதழ் பொது விடுமுறைகளில் சம்பளத்துடன் விடுமுறை பெற உங்களுக்கு உரிமை உண்டு. அவற்றில் ஐந்து நிலையானவை: தேசிய தினம், மாமன்னர் பிறந்தநாள், மாநில ஆட்சியாளர் பிறந்தநாள் அல்லது கூட்டரசுப் பிரதேச தினம், தொழிலாளர் தினம், மலேசிய தினம்.",
+     "steps": [
+      "மற்ற ஆறு பொது விடுமுறைகளின் அறிவிப்பை ஆண்டு தொடங்குவதற்கு முன் முதலாளி காட்சிப்படுத்த வேண்டும்.",
+      "சம்பளத்துடன் கூடிய விடுமுறையில் வேலை செய்யச் சொன்னால், விடுமுறைச் சம்பளத்துடன் கூடுதலாக சாதாரணக் கூலியில் இரண்டு நாள் சம்பளம் கிடைக்கும்.",
+      "பொது விடுமுறையில் மிகைநேர வேலைக்கு மணிக் கூலியைப் போல் குறைந்தது 3 மடங்கு தர வேண்டும்.",
+      "சரியாகத் தரவில்லை என்றால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": null
+    },
+    "bn": {
+     "summary": "বছরে ১১টি গেজেটভুক্ত সরকারি ছুটিতে আপনি বেতনসহ ছুটির অধিকারী। এর মধ্যে পাঁচটি নির্দিষ্ট: জাতীয় দিবস, মহামান্য আগোংয়ের জন্মদিন, রাজ্যের শাসকের জন্মদিন বা ফেডারেল টেরিটরি দিবস, শ্রমিক দিবস ও মালয়েশিয়া দিবস।",
+     "steps": [
+      "বছর শুরুর আগে বাকি ছয়টি সরকারি ছুটির নোটিশ মালিককে টাঙিয়ে দিতে হবে।",
+      "বেতনসহ ছুটির দিনে কাজ করতে বললে ছুটির বেতনের বাইরে সাধারণ হারে আরও দুই দিনের মজুরি পাবেন।",
+      "সরকারি ছুটির দিনে ওভারটাইমের জন্য ঘণ্টা-মজুরির কমপক্ষে ৩ গুণ দিতে হবে।",
+      "ঠিকমতো না পেলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": null
+    },
+    "ne": {
+     "summary": "वर्षमा सरकारी राजपत्रमा प्रकाशित ११ वटा सार्वजनिक बिदामा तपाईंलाई तलबसहितको बिदा पाउने अधिकार छ, जसमा पाँच निश्चित छन्: राष्ट्रिय दिवस, यांग दी-पर्तुआन अगोंगको जन्मदिन, राज्यका शासकको जन्मदिन वा संघीय क्षेत्र दिवस, श्रमिक दिवस र मलेसिया दिवस।",
+     "steps": [
+      "बाँकी छ वटा सार्वजनिक बिदाको सूचना रोजगारदाताले वर्ष सुरु हुनुअघि टाँस्नुपर्छ।",
+      "तलबसहितको बिदामा काम गर्न लगाए बिदाको तलबको अतिरिक्त सामान्य दरमा थप दुई दिनको ज्याला पाउनुहुन्छ।",
+      "सार्वजनिक बिदामा ओभरटाइमको लागि घण्टाको दरको कम्तीमा ३ गुणा दिनुपर्छ।",
+      "ठीकसँग नपाए नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": null
+    },
+    "my": {
+     "summary": "တစ်နှစ်လျှင် အစိုးရမှ ကြေညာသော အများပြည်သူပိတ်ရက် ၁၁ ရက်တွင် လစာနှင့်အတူ ပိတ်ရက်ရပိုင်ခွင့်ရှိသည်။ ထိုအထဲတွင် ပုံသေ ငါးရက်မှာ- အမျိုးသားနေ့၊ ရှင်ဘုရင်မင်းမြတ်၏ မွေးနေ့၊ ပြည်နယ်အုပ်ချုပ်သူ၏ မွေးနေ့ သို့မဟုတ် ဖက်ဒရယ်နယ်မြေနေ့၊ အလုပ်သမားနေ့နှင့် မလေးရှားနေ့။",
+     "steps": [
+      "ကျန်ပိတ်ရက် ခြောက်ရက်ကို နှစ်စမတိုင်မီ အလုပ်ရှင်က ကြေညာရမည်။",
+      "လစာပါသော ပိတ်ရက်တွင် အလုပ်ခိုင်းလျှင် ပိတ်ရက်လစာအပြင် ပုံမှန်နှုန်းဖြင့် နှစ်ရက်စာလုပ်ခ ထပ်ရမည်။",
+      "အများပြည်သူပိတ်ရက်တွင် အချိန်ပိုလုပ်လျှင် တစ်နာရီလုပ်ခ၏ အနည်းဆုံး ၃ ဆ ပေးရမည်။",
+      "မှန်ကန်စွာ မပေးလျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": null
+    }
+   }
+  },
+  {
+   "id": "annual_leave",
+   "cites": [
+    "ea-60e"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "annual_leave",
+   "followups": [
+    "sick_leave",
+    "public_holiday",
+    "notice"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Cuti tahunan",
+    "en": "Annual leave",
+    "zh": "年假",
+    "ta": "ஆண்டு விடுப்பு",
+    "bn": "বার্ষিক ছুটি",
+    "ne": "वार्षिक बिदा",
+    "my": "နှစ်စဉ်ခွင့်"
+   },
+   "keywords": {
+    "ms": [
+     "cuti tahunan",
+     "cuti tahun",
+     "baki cuti",
+     "tak bagi cuti",
+     "tak kasi cuti",
+     "majikan tak bagi cuti",
+     "berapa hari cuti",
+     "hari cuti setahun",
+     "cuti rehat",
+     "annual leave"
+    ],
+    "en": [
+     "annual leave",
+     "paid leave",
+     "vacation",
+     "how many days leave",
+     "no leave",
+     "not allowed leave",
+     "leave days",
+     "leave balance",
+     "holiday leave",
+     "take leave"
+    ],
+    "zh": [
+     "年假",
+     "年休",
+     "带薪假",
+     "有薪假",
+     "不给放假",
+     "请假",
+     "有多少天假",
+     "休假"
+    ],
+    "ta": [
+     "ஆண்டு விடுப்பு",
+     "வருடாந்திர விடுப்பு",
+     "விடுப்பு தரவில்லை",
+     "லீவ்",
+     "சம்பளத்துடன் விடுப்பு",
+     "எத்தனை நாள் விடுப்பு"
+    ],
+    "bn": [
+     "বার্ষিক ছুটি",
+     "ছুটি দেয় না",
+     "ছুটি পাই না",
+     "বেতনসহ ছুটি",
+     "কত দিন ছুটি",
+     "ছুটি দেয়নি",
+     "annual leave"
+    ],
+    "ne": [
+     "वार्षिक बिदा",
+     "बिदा दिँदैन",
+     "बिदा दिएन",
+     "तलबसहितको बिदा",
+     "कति दिन बिदा",
+     "बिदा पाउँदैन",
+     "annual leave"
+    ],
+    "my": [
+     "နှစ်စဉ်ခွင့်",
+     "ခွင့်မပေး",
+     "ခွင့်မရ",
+     "လစာပါခွင့်",
+     "ခွင့်ဘယ်နှစ်ရက်",
+     "ခွင့်ယူ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Cuti tahunan bergaji: 8 hari jika bekerja kurang 2 tahun, 12 hari jika 2 hingga kurang 5 tahun, dan 16 hari jika 5 tahun atau lebih, untuk setiap 12 bulan perkhidmatan berterusan.",
+     "steps": [
+      "Kira tempoh anda bekerja dengan majikan yang sama (bulan dan tahun).",
+      "Mohon cuti secara bertulis. Majikan mesti beri cuti dan anda mesti mengambilnya dalam masa 12 bulan selepas layak.",
+      "Jika perkhidmatan ditamatkan, anda masih berhak ke atas cuti yang terkumpul. Majikan juga boleh bayar ganti jika anda bersetuju secara bertulis tidak mengambil cuti.",
+      "Jika cuti dinafikan, failkan aduan di pejabat JTKSM."
+     ],
+     "warning": null
+    },
+    "en": {
+     "summary": "Paid annual leave: 8 days if you have worked less than 2 years, 12 days for 2 years to less than 5 years, and 16 days for 5 years or more, for each 12 months of continuous service.",
+     "steps": [
+      "Count how long you have worked for the same employer (months and years).",
+      "Ask for leave in writing. The employer must grant it, and you must take it within 12 months after you become entitled.",
+      "If your service ends, you are still entitled to the leave you have earned. The employer may pay instead of leave if you agree in writing not to take it.",
+      "If leave is refused, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": null
+    },
+    "zh": {
+     "summary": "带薪年假：为同一雇主服务不足2年，每满12个月有8天；2年至不满5年有12天；5年或以上有16天。",
+     "steps": [
+      "计算您为同一雇主工作了多久（几个月、几年）。",
+      "以书面申请休假。雇主必须批准，您必须在有资格后的12个月内休完。",
+      "如果服务终止，您仍有权享有已累积的假期。如果您书面同意不休假，雇主也可以用金钱代替。",
+      "如果被拒绝休假，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": null
+    },
+    "ta": {
+     "summary": "சம்பளத்துடன் ஆண்டு விடுப்பு: தொடர்ச்சியான ஒவ்வொரு 12 மாத சேவைக்கும் 2 ஆண்டுக்குக் குறைவாக வேலை செய்திருந்தால் 8 நாள், 2 முதல் 5 ஆண்டுக்குக் குறைவாக 12 நாள், 5 ஆண்டு அல்லது அதற்கு மேல் 16 நாள்.",
+     "steps": [
+      "ஒரே முதலாளியிடம் எவ்வளவு காலம் வேலை செய்தீர்கள் (மாதம், ஆண்டு) என்று கணக்கிடுங்கள்.",
+      "விடுப்புக்கு எழுத்து மூலம் விண்ணப்பியுங்கள். முதலாளி தர வேண்டும்; நீங்கள் உரிமை பெற்ற 12 மாதத்துக்குள் எடுக்க வேண்டும்.",
+      "சேவை முடிந்தாலும் சேர்ந்த விடுப்புக்கு உங்களுக்கு உரிமை உண்டு. விடுப்பு எடுக்க மாட்டேன் என்று நீங்கள் எழுத்து மூலம் ஒப்புக்கொண்டால், விடுப்புக்குப் பதிலாக முதலாளி பணம் தரலாம்.",
+      "விடுப்பு மறுக்கப்பட்டால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": null
+    },
+    "bn": {
+     "summary": "বেতনসহ বার্ষিক ছুটি: প্রতি ১২ মাস একটানা কাজের জন্য ২ বছরের কম কাজ করলে ৮ দিন, ২ থেকে ৫ বছরের কম হলে ১২ দিন, আর ৫ বছর বা বেশি হলে ১৬ দিন।",
+     "steps": [
+      "একই মালিকের কাছে কতদিন কাজ করেছেন (মাস ও বছর) গুনে দেখুন।",
+      "লিখিতভাবে ছুটি চান। মালিককে ছুটি দিতে হবে এবং অধিকার পাওয়ার ১২ মাসের মধ্যে আপনাকে তা নিতে হবে।",
+      "চাকরি শেষ হলেও জমে থাকা ছুটির অধিকার থাকে। ছুটি না নিতে আপনি লিখিতভাবে রাজি হলে মালিক ছুটির বদলে টাকা দিতে পারেন।",
+      "ছুটি না দিলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": null
+    },
+    "ne": {
+     "summary": "तलबसहितको वार्षिक बिदा: लगातार हरेक १२ महिनाको सेवाको लागि २ वर्षभन्दा कम काम गरेको भए ८ दिन, २ देखि ५ वर्षभन्दा कम भए १२ दिन, र ५ वर्ष वा बढी भए १६ दिन।",
+     "steps": [
+      "एउटै रोजगारदातासँग कति समय काम गर्नुभयो (महिना र वर्ष) गणना गर्नुहोस्।",
+      "लिखित रूपमा बिदा माग्नुहोस्। रोजगारदाताले दिनुपर्छ र हक पाएको १२ महिनाभित्र तपाईंले लिनुपर्छ।",
+      "सेवा सकिए पनि जम्मा भएको बिदाको हक रहन्छ। बिदा नलिन तपाईं लिखित रूपमा सहमत हुनुभयो भने रोजगारदाताले बिदाको सट्टा पैसा दिन सक्छ।",
+      "बिदा नदिए नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": null
+    },
+    "my": {
+     "summary": "လစာပါ နှစ်စဉ်ခွင့်- ဆက်တိုက် ၁၂ လလုပ်ကိုင်မှုတိုင်းအတွက် ၂ နှစ်အောက်ဆိုလျှင် ၈ ရက်၊ ၂ နှစ်မှ ၅ နှစ်အောက်ဆိုလျှင် ၁၂ ရက်၊ ၅ နှစ်နှင့်အထက်ဆိုလျှင် ၁၆ ရက်။",
+     "steps": [
+      "အလုပ်ရှင်တစ်ဦးတည်းထံ ဘယ်လောက်ကြာအောင်လုပ်ခဲ့သလဲ (လနှင့်နှစ်) ကို ရေတွက်ပါ။",
+      "ခွင့်ကို စာဖြင့်တောင်းပါ။ အလုပ်ရှင်က ပေးရမည်။ ရပိုင်ခွင့်ရပြီး ၁၂ လအတွင်း သင်က ယူရမည်။",
+      "အလုပ်ပြီးဆုံးသွားလျှင်ပင် စုမိထားသောခွင့်ကို ရပိုင်ခွင့်ရှိသည်။ ခွင့်မယူရန် သင်က စာဖြင့်သဘောတူလျှင် အလုပ်ရှင်က ခွင့်အစား ငွေပေးနိုင်သည်။",
+      "ခွင့်မပေးလျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": null
+    }
+   }
+  },
+  {
+   "id": "sick_leave",
+   "cites": [
+    "ea-60f"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "sick_leave",
+   "followups": [
+    "annual_leave",
+    "accident",
+    "perkeso"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Cuti sakit",
+    "en": "Sick leave",
+    "zh": "病假",
+    "ta": "நோய் விடுப்பு",
+    "bn": "অসুস্থতার ছুটি",
+    "ne": "बिरामी बिदा",
+    "my": "ဝေဒနာခွင့်"
+   },
+   "keywords": {
+    "ms": [
+     "cuti sakit",
+     "mc",
+     "sijil sakit",
+     "sakit tak boleh kerja",
+     "tak bagi mc",
+     "tak kasi mc",
+     "majikan tak terima mc",
+     "dimasukkan hospital",
+     "sakit kena potong gaji",
+     "berapa hari cuti sakit"
+    ],
+    "en": [
+     "sick leave",
+     "medical leave",
+     "medical certificate",
+     "mc",
+     "sick pay",
+     "sick and cannot work",
+     "hospitalisation leave",
+     "doctor's note",
+     "ill",
+     "fell sick"
+    ],
+    "zh": [
+     "病假",
+     "病假工资",
+     "医药证明",
+     "看医生",
+     "生病不能上班",
+     "住院假",
+     "医生证明"
+    ],
+    "ta": [
+     "நோய் விடுப்பு",
+     "மருத்துவ விடுப்பு",
+     "உடல்நிலை சரியில்லை",
+     "மருத்துவச் சான்றிதழ்",
+     "மருத்துவமனை விடுப்பு",
+     "எம்சி"
+    ],
+    "bn": [
+     "অসুস্থতার ছুটি",
+     "অসুস্থ",
+     "মেডিকেল ছুটি",
+     "ডাক্তারের সার্টিফিকেট",
+     "অসুখ",
+     "হাসপাতালে ভর্তি",
+     "sick leave"
+    ],
+    "ne": [
+     "बिरामी बिदा",
+     "बिरामी",
+     "मेडिकल बिदा",
+     "डाक्टरको प्रमाणपत्र",
+     "अस्पताल भर्ना",
+     "sick leave"
+    ],
+    "my": [
+     "ဝေဒနာခွင့်",
+     "နေမကောင်း",
+     "ဆေးခွင့်",
+     "ဆရာဝန်ထောက်ခံစာ",
+     "ဆေးရုံတင်",
+     "ဆေးခွင့်မပေး"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Cuti sakit bergaji: 14 hari setahun jika bekerja kurang 2 tahun, 18 hari jika 2 hingga kurang 5 tahun, 22 hari jika 5 tahun atau lebih. Jika dimasukkan ke hospital: sehingga 60 hari setahun.",
+     "steps": [
+      "Jumpa doktor yang dilantik majikan. Jika tidak boleh, jumpa mana-mana doktor berdaftar atau pegawai perubatan. Minta sijil sakit (MC).",
+      "Beritahu majikan dalam masa 48 jam sejak mula sakit, walaupun melalui mesej.",
+      "Majikan mesti bayar gaji biasa untuk hari cuti sakit anda.",
+      "Jika majikan tidak terima MC atau potong gaji, failkan aduan di pejabat JTKSM."
+     ],
+     "warning": "Jika anda tidak memberitahu majikan dalam masa 48 jam, anda boleh dianggap tidak hadir tanpa kebenaran."
+    },
+    "en": {
+     "summary": "Paid sick leave: 14 days a year if you have worked less than 2 years, 18 days for 2 years to less than 5 years, 22 days for 5 years or more. If you are admitted to hospital: up to 60 days a year.",
+     "steps": [
+      "See the doctor appointed by your employer. If that is not possible, see any registered doctor or medical officer. Ask for a medical certificate (MC).",
+      "Tell your employer within 48 hours of the start of your illness, even by message.",
+      "Your employer must pay your normal wages for your sick leave days.",
+      "If your employer refuses your MC or cuts your pay, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": "If you do not tell your employer within 48 hours, you may be treated as absent without permission."
+    },
+    "zh": {
+     "summary": "带薪病假：服务不足2年，每年14天；2年至不满5年，18天；5年或以上，22天。如果住院：每年最多60天。",
+     "steps": [
+      "去看雇主指定的医生。如果无法去，可以看任何注册医生或医务官，并索取病假证明（MC）。",
+      "在开始生病的48小时内通知雇主，用信息也可以。",
+      "雇主必须按正常工资支付您的病假日工资。",
+      "如果雇主不接受病假证明或扣工资，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": "如果您没有在48小时内通知雇主，可能会被视为未经许可缺勤。"
+    },
+    "ta": {
+     "summary": "சம்பளத்துடன் நோய் விடுப்பு: 2 ஆண்டுக்குக் குறைவாக வேலை செய்திருந்தால் ஆண்டுக்கு 14 நாள், 2 முதல் 5 ஆண்டுக்குக் குறைவாக 18 நாள், 5 ஆண்டு அல்லது அதற்கு மேல் 22 நாள். மருத்துவமனையில் அனுமதிக்கப்பட்டால்: ஆண்டுக்கு 60 நாள் வரை.",
+     "steps": [
+      "முதலாளி நியமித்த மருத்துவரைப் பாருங்கள். முடியாவிட்டால் பதிவுபெற்ற எந்த மருத்துவரையோ மருத்துவ அதிகாரியையோ பாருங்கள். மருத்துவச் சான்றிதழ் (MC) கேளுங்கள்.",
+      "நோய் தொடங்கிய 48 மணி நேரத்துக்குள் முதலாளிக்குத் தெரிவியுங்கள்; செய்தி மூலம் கூட போதும்.",
+      "நோய் விடுப்பு நாட்களுக்கு முதலாளி உங்கள் வழக்கமான சம்பளத்தைத் தர வேண்டும்.",
+      "MC-ஐ ஏற்கவில்லை அல்லது சம்பளத்தை வெட்டினால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": "48 மணி நேரத்துக்குள் முதலாளிக்குத் தெரிவிக்காவிட்டால், அனுமதியின்றி வராதவராகக் கருதப்படலாம்."
+    },
+    "bn": {
+     "summary": "বেতনসহ অসুস্থতার ছুটি: ২ বছরের কম কাজ করলে বছরে ১৪ দিন, ২ থেকে ৫ বছরের কম হলে ১৮ দিন, ৫ বছর বা বেশি হলে ২২ দিন। হাসপাতালে ভর্তি হলে বছরে ৬০ দিন পর্যন্ত।",
+     "steps": [
+      "মালিকের নিযুক্ত ডাক্তারকে দেখান। সম্ভব না হলে যেকোনো নিবন্ধিত ডাক্তার বা মেডিকেল অফিসারকে দেখান। মেডিকেল সার্টিফিকেট (MC) চান।",
+      "অসুস্থ হওয়ার ৪৮ ঘণ্টার মধ্যে মালিককে জানান, মেসেজে হলেও চলবে।",
+      "অসুস্থতার ছুটির দিনগুলোর জন্য মালিককে আপনার স্বাভাবিক বেতন দিতে হবে।",
+      "মালিক MC না মানলে বা বেতন কাটলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": "৪৮ ঘণ্টার মধ্যে মালিককে না জানালে আপনাকে অনুমতি ছাড়া অনুপস্থিত ধরা হতে পারে।"
+    },
+    "ne": {
+     "summary": "तलबसहितको बिरामी बिदा: २ वर्षभन्दा कम काम गरेको भए वर्षमा १४ दिन, २ देखि ५ वर्षभन्दा कम भए १८ दिन, ५ वर्ष वा बढी भए २२ दिन। अस्पताल भर्ना भए वर्षमा ६० दिनसम्म।",
+     "steps": [
+      "रोजगारदाताले तोकेको डाक्टरलाई देखाउनुहोस्। सम्भव नभए कुनै दर्ता भएको डाक्टर वा मेडिकल अधिकृतलाई देखाउनुहोस्। मेडिकल प्रमाणपत्र (MC) माग्नुहोस्।",
+      "बिरामी भएको ४८ घण्टाभित्र रोजगारदातालाई जानकारी दिनुहोस्, म्यासेजबाट भए पनि हुन्छ।",
+      "बिरामी बिदाका दिनको लागि रोजगारदाताले तपाईंको सामान्य तलब दिनुपर्छ।",
+      "रोजगारदाताले MC नमानेमा वा तलब काटेमा नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": "४८ घण्टाभित्र रोजगारदातालाई नभनेमा तपाईंलाई अनुमति बिना अनुपस्थित मानिन सक्छ।"
+    },
+    "my": {
+     "summary": "လစာပါ ဝေဒနာခွင့်- ၂ နှစ်အောက်လုပ်ကိုင်ခဲ့လျှင် တစ်နှစ်လျှင် ၁၄ ရက်၊ ၂ နှစ်မှ ၅ နှစ်အောက်ဆိုလျှင် ၁၈ ရက်၊ ၅ နှစ်နှင့်အထက်ဆိုလျှင် ၂၂ ရက်။ ဆေးရုံတင်ရလျှင် တစ်နှစ်လျှင် ၆၀ ရက်အထိ။",
+     "steps": [
+      "အလုပ်ရှင်ခန့်ထားသော ဆရာဝန်ထံ သွားပါ။ မရနိုင်လျှင် မှတ်ပုံတင်ထားသော မည်သည့်ဆရာဝန် သို့မဟုတ် ဆေးအရာရှိထံမဆို သွားပါ။ ဆေးစစ်ချက်လက်မှတ် (MC) တောင်းပါ။",
+      "နေမကောင်းဖြစ်ပြီး ၄၈ နာရီအတွင်း အလုပ်ရှင်ကို အကြောင်းကြားပါ။ မက်ဆေ့ချ်ဖြင့်လည်း ရသည်။",
+      "ဝေဒနာခွင့်ရက်များအတွက် အလုပ်ရှင်က သင်၏ပုံမှန်လစာကို ပေးရမည်။",
+      "အလုပ်ရှင်က MC ကို မလက်ခံလျှင် သို့မဟုတ် လစာဖြတ်လျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "၄၈ နာရီအတွင်း အလုပ်ရှင်ကို မအကြောင်းကြားလျှင် ခွင့်မပြုဘဲ ပျက်ကွက်သည်ဟု သတ်မှတ်ခံရနိုင်သည်။"
+    }
+   }
+  },
+  {
+   "id": "maternity",
+   "cites": [
+    "ea-37",
+    "ea-60fa"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "maternity",
+   "followups": [
+    "sick_leave",
+    "dismissal",
+    "complain"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Cuti bersalin dan paterniti",
+    "en": "Maternity and paternity leave",
+    "zh": "产假和陪产假",
+    "ta": "மகப்பேறு மற்றும் தந்தையர் விடுப்பு",
+    "bn": "মাতৃত্বকালীন ও পিতৃত্বকালীন ছুটি",
+    "ne": "प्रसूति र पितृत्व बिदा",
+    "my": "မီးဖွားခွင့်နှင့် ဖခင်ခွင့်"
+   },
+   "keywords": {
+    "ms": [
+     "cuti bersalin",
+     "cuti paterniti",
+     "cuti isteri bersalin",
+     "cuti mengandung",
+     "hamil",
+     "mengandung",
+     "bersalin",
+     "98 hari",
+     "elaun bersalin",
+     "dibuang kerja kerana mengandung",
+     "cuti suami"
+    ],
+    "en": [
+     "maternity leave",
+     "paternity leave",
+     "pregnant",
+     "pregnancy",
+     "maternity",
+     "give birth",
+     "newborn",
+     "98 days",
+     "maternity allowance",
+     "wife gave birth",
+     "fired for being pregnant",
+     "paternity"
+    ],
+    "zh": [
+     "产假",
+     "陪产假",
+     "怀孕",
+     "生孩子",
+     "生产",
+     "98天",
+     "孕妇",
+     "老婆生孩子",
+     "因怀孕被辞退"
+    ],
+    "ta": [
+     "மகப்பேறு விடுப்பு",
+     "பிரசவ விடுப்பு",
+     "கர்ப்பம்",
+     "கர்ப்பிணி",
+     "தந்தையர் விடுப்பு",
+     "குழந்தை பிறப்பு",
+     "98 நாள்"
+    ],
+    "bn": [
+     "মাতৃত্বকালীন ছুটি",
+     "পিতৃত্বকালীন ছুটি",
+     "গর্ভবতী",
+     "প্রসব",
+     "বাচ্চা হবে",
+     "সন্তান জন্ম",
+     "৯৮ দিন",
+     "maternity leave"
+    ],
+    "ne": [
+     "प्रसूति बिदा",
+     "पितृत्व बिदा",
+     "गर्भवती",
+     "सुत्केरी",
+     "बच्चा जन्म",
+     "९८ दिन",
+     "maternity leave"
+    ],
+    "my": [
+     "မီးဖွားခွင့်",
+     "ဖခင်ခွင့်",
+     "ကိုယ်ဝန်",
+     "ကလေးမွေး",
+     "မီးဖွား",
+     "၉၈ ရက်",
+     "ကိုယ်ဝန်ရှိ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Pekerja wanita berhak cuti bersalin sekurang-kurangnya 98 hari berturut-turut bagi setiap kelahiran. Pekerja lelaki yang berkahwin berhak cuti paterniti bergaji 7 hari berturut-turut bagi setiap kelahiran.",
+     "steps": [
+      "Beritahu majikan secara bertulis tentang kehamilan anda dan tarikh jangkaan bersalin. Simpan surat doktor.",
+      "Elaun bersalin dibayar jika anda bekerja dengan majikan sekurang-kurangnya 90 hari dalam 9 bulan sebelum bersalin.",
+      "Cuti paterniti: anda mesti bekerja dengan majikan yang sama sekurang-kurangnya 12 bulan, dan memaklumkan majikan tentang kehamilan isteri sekurang-kurangnya 30 hari sebelum tarikh jangkaan, atau secepat mungkin selepas kelahiran.",
+      "Jika cuti dinafikan atau anda dibuang kerja semasa cuti bersalin, failkan aduan di JTKSM."
+     ],
+     "warning": "Majikan yang menamatkan perkhidmatan pekerja wanita semasa dia layak cuti bersalin melakukan satu kesalahan (kecuali jika perniagaan ditutup)."
+    },
+    "en": {
+     "summary": "A female employee is entitled to at least 98 consecutive days of maternity leave for each birth. A married male employee is entitled to 7 consecutive days of paid paternity leave for each birth.",
+     "steps": [
+      "Tell your employer in writing about your pregnancy and the expected date of birth. Keep your doctor's letter.",
+      "Maternity allowance is paid if you worked for the employer at least 90 days in the 9 months before the birth.",
+      "Paternity leave: you must have worked for the same employer at least 12 months, and told the employer of your wife's pregnancy at least 30 days before the expected date, or as soon as possible after the birth.",
+      "If leave is refused, or you are dismissed during maternity leave, file a complaint at JTKSM."
+     ],
+     "warning": "An employer who ends the service of a female employee while she is entitled to maternity leave commits an offence (unless the business is closing down)."
+    },
+    "zh": {
+     "summary": "女雇员每次生产有权享有至少连续98天的产假。已婚男雇员每次妻子生产有权享有连续7天的带薪陪产假。",
+     "steps": [
+      "以书面通知雇主您怀孕及预产期。保留医生证明信。",
+      "如果您在分娩前9个月内为雇主工作至少90天，可获得产假津贴。",
+      "陪产假：您必须为同一雇主工作至少12个月，并在预产期前至少30天，或在孩子出生后尽快通知雇主妻子怀孕。",
+      "如果被拒绝休假，或在产假期间被辞退，请向JTKSM投诉。"
+     ],
+     "warning": "雇主在女雇员有权休产假期间终止其服务，属于犯罪（业务结束的情况除外）。"
+    },
+    "ta": {
+     "summary": "பெண் ஊழியருக்கு ஒவ்வொரு பிரசவத்துக்கும் குறைந்தது தொடர்ச்சியாக 98 நாள் மகப்பேறு விடுப்பு உண்டு. திருமணமான ஆண் ஊழியருக்கு ஒவ்வொரு பிரசவத்துக்கும் தொடர்ச்சியாக 7 நாள் சம்பளத்துடன் தந்தையர் விடுப்பு உண்டு.",
+     "steps": [
+      "உங்கள் கர்ப்பம் மற்றும் எதிர்பார்க்கும் பிரசவ தேதியை முதலாளிக்கு எழுத்து மூலம் தெரிவியுங்கள். மருத்துவரின் கடிதத்தை வைத்துக்கொள்ளுங்கள்.",
+      "பிரசவத்துக்கு முந்தைய 9 மாதத்தில் குறைந்தது 90 நாள் அந்த முதலாளியிடம் வேலை செய்திருந்தால் மகப்பேறு படி கிடைக்கும்.",
+      "தந்தையர் விடுப்பு: அதே முதலாளியிடம் குறைந்தது 12 மாதம் வேலை செய்திருக்க வேண்டும்; எதிர்பார்க்கும் தேதிக்கு குறைந்தது 30 நாள் முன்பு, அல்லது பிறந்த பின் முடிந்தவரை விரைவாக, மனைவியின் கர்ப்பத்தை முதலாளிக்குத் தெரிவிக்க வேண்டும்.",
+      "விடுப்பு மறுக்கப்பட்டால் அல்லது மகப்பேறு விடுப்பில் இருக்கும்போது வேலையிலிருந்து நீக்கப்பட்டால், JTKSM-இல் புகார் செய்யுங்கள்."
+     ],
+     "warning": "பெண் ஊழியர் மகப்பேறு விடுப்புக்குத் தகுதியுள்ள காலத்தில் அவரது சேவையை முடிக்கும் முதலாளி குற்றம் செய்கிறார் (வணிகம் மூடப்படும் நிலை தவிர)."
+    },
+    "bn": {
+     "summary": "একজন নারী কর্মী প্রতিটি সন্তান জন্মের জন্য কমপক্ষে টানা ৯৮ দিনের মাতৃত্বকালীন ছুটির অধিকারী। বিবাহিত পুরুষ কর্মী প্রতিটি সন্তান জন্মের জন্য টানা ৭ দিনের বেতনসহ পিতৃত্বকালীন ছুটির অধিকারী।",
+     "steps": [
+      "আপনার গর্ভাবস্থা ও সম্ভাব্য প্রসবের তারিখ মালিককে লিখিতভাবে জানান। ডাক্তারের চিঠি রাখুন।",
+      "প্রসবের আগের ৯ মাসে ওই মালিকের কাছে কমপক্ষে ৯০ দিন কাজ করলে মাতৃত্বকালীন ভাতা পাবেন।",
+      "পিতৃত্বকালীন ছুটি: একই মালিকের কাছে কমপক্ষে ১২ মাস কাজ করতে হবে এবং সম্ভাব্য তারিখের অন্তত ৩০ দিন আগে, বা জন্মের পর যত তাড়াতাড়ি সম্ভব, স্ত্রীর গর্ভাবস্থার কথা মালিককে জানাতে হবে।",
+      "ছুটি না দিলে বা মাতৃত্বকালীন ছুটির সময় ছাঁটাই করলে JTKSM-এ অভিযোগ করুন।"
+     ],
+     "warning": "নারী কর্মী মাতৃত্বকালীন ছুটির অধিকারী থাকাকালীন তার চাকরি শেষ করলে মালিক অপরাধ করেন (ব্যবসা বন্ধ হলে ছাড়া)।"
+    },
+    "ne": {
+     "summary": "महिला कर्मचारीले हरेक प्रसूतिको लागि कम्तीमा लगातार ९८ दिनको प्रसूति बिदा पाउने अधिकार छ। विवाहित पुरुष कर्मचारीले हरेक जन्मको लागि लगातार ७ दिनको तलबसहितको पितृत्व बिदा पाउँछ।",
+     "steps": [
+      "आफ्नो गर्भ र अनुमानित प्रसूति मिति रोजगारदातालाई लिखित रूपमा जानकारी दिनुहोस्। डाक्टरको चिठी राख्नुहोस्।",
+      "प्रसूति हुनुअघिका ९ महिनामा उही रोजगारदातासँग कम्तीमा ९० दिन काम गरेको भए प्रसूति भत्ता पाइन्छ।",
+      "पितृत्व बिदा: उही रोजगारदातासँग कम्तीमा १२ महिना काम गरेको हुनुपर्छ र अनुमानित मितिभन्दा कम्तीमा ३० दिन अगाडि, वा जन्मपछि सकेसम्म चाँडो, श्रीमतीको गर्भबारे रोजगारदातालाई जानकारी दिनुपर्छ।",
+      "बिदा नदिए वा प्रसूति बिदामा हुँदा कामबाट निकाले JTKSM मा उजुरी दिनुहोस्।"
+     ],
+     "warning": "महिला कर्मचारी प्रसूति बिदाको हकदार रहेको बेला उसको सेवा समाप्त गर्ने रोजगारदाताले अपराध गर्छ (व्यवसाय बन्द हुने अवस्था बाहेक)।"
+    },
+    "my": {
+     "summary": "အမျိုးသမီးဝန်ထမ်းသည် ကလေးမွေးတစ်ကြိမ်လျှင် အနည်းဆုံး ဆက်တိုက် ၉၈ ရက် မီးဖွားခွင့်ရပိုင်ခွင့်ရှိသည်။ အိမ်ထောင်ရှိ အမျိုးသားဝန်ထမ်းသည် ကလေးမွေးတစ်ကြိမ်လျှင် ဆက်တိုက် ၇ ရက် လစာပါ ဖခင်ခွင့်ရပိုင်ခွင့်ရှိသည်။",
+     "steps": [
+      "သင့်ကိုယ်ဝန်နှင့် မွေးဖွားရန်မျှော်လင့်ရက်ကို အလုပ်ရှင်ထံ စာဖြင့်အကြောင်းကြားပါ။ ဆရာဝန်စာ သိမ်းထားပါ။",
+      "မီးမဖွားမီ ၉ လအတွင်း ထိုအလုပ်ရှင်ထံ အနည်းဆုံး ၉၀ ရက် အလုပ်လုပ်ခဲ့လျှင် မီးဖွားစရိတ်ရမည်။",
+      "ဖခင်ခွင့်- အလုပ်ရှင်တစ်ဦးတည်းထံ အနည်းဆုံး ၁၂ လ လုပ်ကိုင်ထားရမည်။ မျှော်လင့်ရက်မတိုင်မီ အနည်းဆုံး ရက် ၃၀ ၊ သို့မဟုတ် မွေးပြီးနောက် တတ်နိုင်သမျှ အမြန်ဆုံး ဇနီး၏ကိုယ်ဝန်အကြောင်း အလုပ်ရှင်ကို အကြောင်းကြားရမည်။",
+      "ခွင့်မပေးလျှင် သို့မဟုတ် မီးဖွားခွင့်အတွင်း အလုပ်ထုတ်လျှင် JTKSM တွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "အမျိုးသမီးဝန်ထမ်း မီးဖွားခွင့်ရပိုင်ခွင့်ရှိစဉ် သူမ၏ ဝန်ဆောင်မှုကို အဆုံးသတ်သည့် အလုပ်ရှင်သည် ပြစ်မှုကျူးလွန်သည် (လုပ်ငန်းပိတ်သိမ်းခြင်းမှလွဲ၍)။"
+    }
+   }
+  },
+  {
+   "id": "notice",
+   "cites": [
+    "ea-12",
+    "ea-20"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "termination_notice",
+   "followups": [
+    "dismissal",
+    "unpaid_wages",
+    "eis"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Notis penamatan kerja",
+    "en": "Notice of termination",
+    "zh": "辞职和解雇通知期",
+    "ta": "வேலை முடிவு அறிவிப்பு",
+    "bn": "চাকরি শেষের নোটিশ",
+    "ne": "काम समाप्ति सूचना",
+    "my": "အလုပ်ဖြတ်ခြင်းသတိပေးချိန်"
+   },
+   "keywords": {
+    "ms": [
+     "notis penamatan",
+     "notis berhenti",
+     "notis 24 jam",
+     "berhenti kerja",
+     "letak jawatan",
+     "diberhentikan tanpa notis",
+     "dibuang tanpa notis",
+     "tempoh notis",
+     "berapa lama notis",
+     "majikan suruh berhenti",
+     "surat berhenti"
+    ],
+    "en": [
+     "notice period",
+     "termination notice",
+     "resign",
+     "resignation",
+     "quit my job",
+     "fired without notice",
+     "terminated without notice",
+     "how long notice",
+     "notice of termination",
+     "last day of work",
+     "laid off"
+    ],
+    "zh": [
+     "通知期",
+     "辞职",
+     "离职",
+     "没有提前通知",
+     "被辞退没通知",
+     "解雇通知",
+     "要提前多久通知"
+    ],
+    "ta": [
+     "அறிவிப்புக் காலம்",
+     "நோட்டீஸ்",
+     "வேலையை விட்டு",
+     "ராஜினாமா",
+     "நோட்டீஸ் இல்லாமல்",
+     "திடீரென வேலை"
+    ],
+    "bn": [
+     "নোটিশ পিরিয়ড",
+     "নোটিশ",
+     "চাকরি ছাড়া",
+     "পদত্যাগ",
+     "নোটিশ ছাড়া",
+     "চাকরি শেষ",
+     "notice period"
+    ],
+    "ne": [
+     "सूचना अवधि",
+     "नोटिस",
+     "काम छोड्न",
+     "राजीनामा",
+     "नोटिस बिना",
+     "काम समाप्त",
+     "notice period"
+    ],
+    "my": [
+     "သတိပေးချိန်",
+     "နိုတစ်စ်",
+     "အလုပ်ထွက်",
+     "နုတ်ထွက်",
+     "သတိမပေးဘဲ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Kontrak kerja boleh ditamatkan oleh majikan atau pekerja dengan notis bertulis. Panjang notis sama untuk kedua-dua pihak. Jika kontrak tidak menyatakan: 4 minggu (kurang 2 tahun bekerja), 6 minggu (2 hingga kurang 5 tahun), 8 minggu (5 tahun atau lebih).",
+     "steps": [
+      "Semak kontrak anda. Jika kontrak ada tempoh notis, itulah yang terpakai.",
+      "Beri atau minta notis secara bertulis. Hari notis diberi dikira sebagai sebahagian tempoh notis.",
+      "Gaji yang belum dibayar mesti dibayar selewat-lewatnya pada hari kontrak berakhir.",
+      "Jika anda dibuang kerja tanpa sebab, anda mungkin boleh mewakili dalam masa 60 hari. Tanya \"dibuang kerja tidak adil\"."
+     ],
+     "warning": "Majikan boleh membuang pekerja tanpa notis hanya selepas siasatan dan atas sebab salah laku yang serius."
+    },
+    "en": {
+     "summary": "An employer or employee can end the contract of service with written notice. The notice period is the same for both. If the contract says nothing: 4 weeks (worked under 2 years), 6 weeks (2 to under 5 years), 8 weeks (5 years or more).",
+     "steps": [
+      "Check your contract. If it states a notice period, that applies.",
+      "Give or ask for notice in writing. The day the notice is given counts as part of the notice period.",
+      "Unpaid wages must be paid by the day the contract ends.",
+      "If you were dismissed without good reason, you may have only 60 days to act. Ask about \"unfair dismissal\"."
+     ],
+     "warning": "An employer may dismiss without notice only after an inquiry and for serious misconduct."
+    },
+    "zh": {
+     "summary": "雇主或雇员都可以用书面通知终止劳动合约，通知期对双方相同。如果合约没有规定：工作不满2年为4周，2年至不满5年为6周，5年或以上为8周。",
+     "steps": [
+      "查看您的合约。如果合约有通知期，就按合约。",
+      "以书面发出或要求通知。发出通知当天算在通知期内。",
+      "未发的工资必须在合约结束当天之前付清。",
+      "如果您被无故解雇，可能只有60天可以申诉。请询问“不公平解雇”。"
+     ],
+     "warning": "雇主只有在调查之后，并因严重不当行为，才可以不给通知而解雇员工。"
+    },
+    "ta": {
+     "summary": "முதலாளி அல்லது ஊழியர் எழுத்து மூலமான அறிவிப்புடன் வேலை ஒப்பந்தத்தை முடிக்கலாம். இரு தரப்புக்கும் அறிவிப்புக் காலம் ஒன்றே. ஒப்பந்தத்தில் இல்லையெனில்: 2 ஆண்டுக்குக் குறைவாக வேலை செய்தால் 4 வாரம், 2 முதல் 5 ஆண்டுக்குக் குறைவாக 6 வாரம், 5 ஆண்டு அல்லது அதற்கு மேல் 8 வாரம்.",
+     "steps": [
+      "உங்கள் ஒப்பந்தத்தைப் பாருங்கள். அதில் அறிவிப்புக் காலம் இருந்தால் அதுவே பொருந்தும்.",
+      "அறிவிப்பை எழுத்து மூலம் கொடுங்கள் அல்லது கேளுங்கள். அறிவிப்புக் கொடுத்த நாளும் அறிவிப்புக் காலத்தில் சேரும்.",
+      "கொடுக்கப்படாத சம்பளத்தை ஒப்பந்தம் முடியும் நாளுக்குள் தர வேண்டும்.",
+      "நல்ல காரணம் இல்லாமல் நீக்கப்பட்டால், நடவடிக்கை எடுக்க உங்களுக்கு 60 நாள் மட்டுமே இருக்கலாம். \"நியாயமற்ற வேலை நீக்கம்\" பற்றிக் கேளுங்கள்."
+     ],
+     "warning": "விசாரணைக்குப் பிறகு, கடுமையான தவறான நடத்தைக்காக மட்டுமே முதலாளி அறிவிப்பு இல்லாமல் நீக்கலாம்."
+    },
+    "bn": {
+     "summary": "মালিক বা কর্মী লিখিত নোটিশ দিয়ে চাকরির চুক্তি শেষ করতে পারেন। দুই পক্ষের নোটিশের সময় একই। চুক্তিতে কিছু না থাকলে: ২ বছরের কম কাজ করলে ৪ সপ্তাহ, ২ থেকে ৫ বছরের কম হলে ৬ সপ্তাহ, ৫ বছর বা বেশি হলে ৮ সপ্তাহ।",
+     "steps": [
+      "আপনার চুক্তি দেখুন। চুক্তিতে নোটিশের সময় থাকলে সেটাই প্রযোজ্য।",
+      "নোটিশ লিখিতভাবে দিন বা চান। নোটিশ দেওয়ার দিনও নোটিশ সময়ের অংশ।",
+      "বকেয়া বেতন চুক্তি শেষ হওয়ার দিনের মধ্যে দিতে হবে।",
+      "কারণ ছাড়া ছাঁটাই হলে ব্যবস্থা নেওয়ার জন্য আপনার মাত্র ৬০ দিন থাকতে পারে। \"অন্যায্য বরখাস্ত\" সম্পর্কে জিজ্ঞাসা করুন।"
+     ],
+     "warning": "তদন্তের পরে এবং গুরুতর অসদাচরণের জন্যই কেবল মালিক নোটিশ ছাড়া বরখাস্ত করতে পারেন।"
+    },
+    "ne": {
+     "summary": "रोजगारदाता वा कर्मचारी दुवैले लिखित सूचना दिएर कामको सम्झौता समाप्त गर्न सक्छन्। सूचना अवधि दुवै पक्षलाई उही हुन्छ। सम्झौतामा नलेखिएको भए: २ वर्षभन्दा कम काम गरेको भए ४ हप्ता, २ देखि ५ वर्षभन्दा कम भए ६ हप्ता, ५ वर्ष वा बढी भए ८ हप्ता।",
+     "steps": [
+      "आफ्नो सम्झौता हेर्नुहोस्। सम्झौतामा सूचना अवधि लेखिएको छ भने त्यही लागू हुन्छ।",
+      "सूचना लिखित रूपमा दिनुहोस् वा माग्नुहोस्। सूचना दिइएको दिन पनि सूचना अवधिमै गनिन्छ।",
+      "बाँकी तलब सम्झौता सकिने दिनभित्र दिनुपर्छ।",
+      "राम्रो कारण बिना निकालिएको भए कारबाही गर्न तपाईंसँग ६० दिन मात्र हुन सक्छ। \"अन्यायपूर्ण बर्खास्त\" बारे सोध्नुहोस्।"
+     ],
+     "warning": "जाँचपछि र गम्भीर दुर्व्यवहारको कारणले मात्र रोजगारदाताले सूचना बिना बर्खास्त गर्न सक्छ।"
+    },
+    "my": {
+     "summary": "အလုပ်ရှင် သို့မဟုတ် အလုပ်သမားက စာဖြင့်အကြောင်းကြားပြီး အလုပ်စာချုပ်ကို အဆုံးသတ်နိုင်သည်။ အကြောင်းကြားချိန်သည် နှစ်ဖက်စလုံးအတွက် တူညီသည်။ စာချုပ်တွင် မပါလျှင်- ၂ နှစ်အောက်ဆိုလျှင် ၄ ပတ်၊ ၂ နှစ်မှ ၅ နှစ်အောက်ဆိုလျှင် ၆ ပတ်၊ ၅ နှစ်နှင့်အထက်ဆိုလျှင် ၈ ပတ်။",
+     "steps": [
+      "သင့်စာချုပ်ကို စစ်ကြည့်ပါ။ စာချုပ်တွင် အကြောင်းကြားချိန်ပါလျှင် ထိုအတိုင်းဖြစ်သည်။",
+      "အကြောင်းကြားစာကို စာဖြင့် ပေးပါ သို့မဟုတ် တောင်းပါ။ အကြောင်းကြားသည့်နေ့ကိုလည်း ကာလထဲတွင် ထည့်တွက်သည်။",
+      "မပေးရသေးသော လစာကို စာချုပ်ပြီးဆုံးသည့်နေ့အထိ ပေးရမည်။",
+      "အကြောင်းမရှိဘဲ အလုပ်ထုတ်ခံရလျှင် ဆောင်ရွက်ရန် ၆၀ ရက်သာ ရှိနိုင်သည်။ \"မတရားအလုပ်ထုတ်ခြင်း\" အကြောင်း မေးပါ။"
+     ],
+     "warning": "စုံစမ်းမှုပြုလုပ်ပြီးနောက် ကြီးလေးသောအမှားကြောင့်သာ အကြောင်းမကြားဘဲ အလုပ်ရှင်က အလုပ်ထုတ်နိုင်သည်။"
+    }
+   }
+  },
+  {
+   "id": "dismissal",
+   "cites": [
+    "ira-20"
+   ],
+   "agencies": [
+    "jppm",
+    "mp",
+    "jtksm"
+   ],
+   "complaint": true,
+   "category": "unfair_dismissal",
+   "followups": [
+    "notice",
+    "eis",
+    "complain"
+   ],
+   "urgent": true,
+   "title": {
+    "ms": "Dibuang kerja tidak adil (60 hari)",
+    "en": "Unfair dismissal (60 days)",
+    "zh": "被不公平解雇（60天）",
+    "ta": "நியாயமற்ற வேலை நீக்கம் (60 நாள்)",
+    "bn": "অন্যায্য বরখাস্ত (৬০ দিন)",
+    "ne": "अन्यायपूर्ण बर्खास्त (६० दिन)",
+    "my": "မတရားအလုပ်ထုတ်ခြင်း (၆၀ ရက်)"
+   },
+   "keywords": {
+    "ms": [
+     "dibuang kerja",
+     "dibuang kerja tidak adil",
+     "dibuang kerja tanpa sebab",
+     "diberhentikan",
+     "dipecat",
+     "pecat",
+     "majikan pecat",
+     "buang kerja",
+     "tidak adil",
+     "kena pecat",
+     "kena buang kerja",
+     "60 hari",
+     "pembuangan kerja",
+     "pembuangan kerja tidak adil"
+    ],
+    "en": [
+     "dismissed",
+     "dismissal",
+     "unfair dismissal",
+     "fired",
+     "sacked",
+     "terminated",
+     "wrongful dismissal",
+     "dismissed without reason",
+     "dismissed unfairly",
+     "reinstated",
+     "reinstatement",
+     "60 days",
+     "lost my job unfairly"
+    ],
+    "zh": [
+     "被解雇",
+     "被开除",
+     "开除",
+     "被无故",
+     "被炒",
+     "不公平解雇",
+     "无故解雇",
+     "被辞退",
+     "复职",
+     "60天",
+     "无理由开除"
+    ],
+    "ta": [
+     "வேலையிலிருந்து நீக்கப்பட்டேன்",
+     "வேலை நீக்கம்",
+     "நீக்கிவிட்டார்",
+     "நியாயமற்ற நீக்கம்",
+     "வேலையை விட்டு நீக்கி",
+     "பணி நீக்கம்",
+     "60 நாள்"
+    ],
+    "bn": [
+     "চাকরি থেকে বের",
+     "বরখাস্ত",
+     "ছাঁটাই",
+     "অন্যায্য বরখাস্ত",
+     "কাজ থেকে তাড়িয়ে",
+     "চাকরিচ্যুত",
+     "৬০ দিন",
+     "চাকরি চলে গেছে"
+    ],
+    "ne": [
+     "कामबाट निकाल",
+     "बर्खास्त",
+     "अन्यायपूर्ण",
+     "निकालिदियो",
+     "काम खोसे",
+     "जागिरबाट हटाए",
+     "६० दिन"
+    ],
+    "my": [
+     "အလုပ်ထုတ်",
+     "အလုပ်ဖြုတ်",
+     "အလုပ်ထုတ်ခံရ",
+     "မတရား",
+     "အလုပ်မှ ထုတ်ပယ်",
+     "၆၀ ရက်",
+     "အလုပ်ပြန်ရ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Jika anda dibuang kerja tanpa sebab atau alasan yang adil, anda boleh membuat representasi bertulis kepada Ketua Pengarah Perhubungan Perusahaan supaya dikembalikan ke dalam pekerjaan. Mesti dalam masa 60 hari dari tarikh dibuang kerja.",
+     "steps": [
+      "Tulis tarikh anda dibuang kerja. Kira 60 hari dari tarikh itu. Jika diberi notis, anda boleh failkan sepanjang tempoh notis tetapi tidak lewat 60 hari selepas tempoh notis tamat.",
+      "Simpan surat penamatan, kontrak, slip gaji dan mesej majikan.",
+      "Failkan representasi di pejabat Jabatan Perhubungan Perusahaan (JPPM) yang terdekat dengan tempat kerja anda.",
+      "JPPM akan cuba menyelesaikan kes. Jika tidak selesai, kes boleh dirujuk kepada Mahkamah Perusahaan."
+     ],
+     "warning": "Jangan tunggu. Selepas 60 hari, JPPM tidak boleh menerima representasi anda."
+    },
+    "en": {
+     "summary": "If you were dismissed without just cause or excuse, you can make written representations to the Director General for Industrial Relations to be reinstated in your job. You must do this within 60 days of the dismissal.",
+     "steps": [
+      "Write down the date you were dismissed. Count 60 days from that date. If you were given notice, you can file during the notice period but no later than 60 days after the notice ends.",
+      "Keep your termination letter, contract, payslips and messages from your employer.",
+      "File your representation at the Department of Industrial Relations (JPPM) office nearest your workplace.",
+      "JPPM will try to settle the case. If it is not settled, the case can be referred to the Industrial Court."
+     ],
+     "warning": "Do not wait. After 60 days, JPPM cannot accept your representation."
+    },
+    "zh": {
+     "summary": "如果您被无正当理由解雇，可以向劳资关系总监提交书面陈述，要求复职。必须在被解雇之日起60天内提出。",
+     "steps": [
+      "记下您被解雇的日期，从那天起算60天。如果您有通知期，可以在通知期内提出，但最迟不得超过通知期结束后60天。",
+      "保留解雇信、合约、工资单和雇主的信息记录。",
+      "到离您工作地点最近的劳资关系局（JPPM）办事处提交陈述。",
+      "JPPM会尝试解决。如果无法解决，案件可以转交劳资法庭。"
+     ],
+     "warning": "不要拖延。超过60天，JPPM不能受理您的陈述。"
+    },
+    "ta": {
+     "summary": "நியாயமான காரணம் இல்லாமல் நீங்கள் நீக்கப்பட்டால், மீண்டும் வேலையில் சேர்க்கும்படி தொழில் உறவுத் தலைமை இயக்குநருக்கு எழுத்து மூலம் கோரிக்கை அனுப்பலாம். நீக்கப்பட்ட நாளிலிருந்து 60 நாளுக்குள் இதைச் செய்ய வேண்டும்.",
+     "steps": [
+      "நீக்கப்பட்ட தேதியை எழுதி வையுங்கள். அந்தத் தேதியிலிருந்து 60 நாள் கணக்கிடுங்கள். அறிவிப்புக் காலம் தரப்பட்டிருந்தால், அந்தக் காலத்திலேயே மனு செய்யலாம்; அறிவிப்புக் காலம் முடிந்து 60 நாளுக்குள் செய்ய வேண்டும்.",
+      "பணி நீக்கக் கடிதம், ஒப்பந்தம், சம்பளச் சீட்டுகள், முதலாளியின் செய்திகளை வைத்துக்கொள்ளுங்கள்.",
+      "உங்கள் வேலை இடத்துக்கு அருகிலுள்ள தொழில் உறவுத் துறை (JPPM) அலுவலகத்தில் கோரிக்கையைப் பதிவு செய்யுங்கள்.",
+      "JPPM தீர்வு காண முயலும். தீராவிட்டால் வழக்கு தொழில் நீதிமன்றத்துக்கு அனுப்பப்படலாம்."
+     ],
+     "warning": "காத்திருக்க வேண்டாம். 60 நாளுக்குப் பிறகு JPPM உங்கள் கோரிக்கையை ஏற்காது."
+    },
+    "bn": {
+     "summary": "ন্যায্য কারণ ছাড়া বরখাস্ত হলে, চাকরিতে ফিরিয়ে নেওয়ার জন্য আপনি শিল্প সম্পর্ক মহাপরিচালকের কাছে লিখিত আবেদন করতে পারেন। বরখাস্তের দিন থেকে ৬০ দিনের মধ্যে এটি করতে হবে।",
+     "steps": [
+      "বরখাস্তের তারিখ লিখে রাখুন। সেই দিন থেকে ৬০ দিন গুনুন। নোটিশ পেলে নোটিশ চলাকালীন আবেদন করা যায়, তবে নোটিশ শেষ হওয়ার ৬০ দিনের মধ্যে করতে হবে।",
+      "বরখাস্তের চিঠি, চুক্তি, বেতনের স্লিপ ও মালিকের মেসেজ রাখুন।",
+      "আপনার কাজের জায়গার সবচেয়ে কাছের শিল্প সম্পর্ক বিভাগ (JPPM) অফিসে আবেদন জমা দিন।",
+      "JPPM মীমাংসার চেষ্টা করবে। না হলে মামলা শিল্প আদালতে পাঠানো যেতে পারে।"
+     ],
+     "warning": "দেরি করবেন না। ৬০ দিন পরে JPPM আপনার আবেদন নিতে পারে না।"
+    },
+    "ne": {
+     "summary": "उचित कारण बिना बर्खास्त गरिएको भए तपाईंले पुनः काममा फर्काउन औद्योगिक सम्बन्ध महानिर्देशकलाई लिखित निवेदन दिन सक्नुहुन्छ। बर्खास्त भएको दिनदेखि ६० दिनभित्र यो गर्नुपर्छ।",
+     "steps": [
+      "बर्खास्त भएको मिति लेख्नुहोस्। त्यस दिनदेखि ६० दिन गन्नुहोस्। सूचना दिइएको भए सूचना अवधिमै निवेदन दिन सकिन्छ, तर सूचना अवधि सकिएको ६० दिनभित्र दिनुपर्छ।",
+      "बर्खास्त पत्र, सम्झौता, तलब पर्ची र रोजगारदाताका म्यासेज राख्नुहोस्।",
+      "तपाईंको कार्यस्थलको नजिकको औद्योगिक सम्बन्ध विभाग (JPPM) कार्यालयमा निवेदन दर्ता गर्नुहोस्।",
+      "JPPM ले मिलाउने प्रयास गर्छ। नमिले मुद्दा औद्योगिक अदालतमा पठाउन सकिन्छ।"
+     ],
+     "warning": "ढिलो नगर्नुहोस्। ६० दिनपछि JPPM ले तपाईंको निवेदन स्वीकार गर्न सक्दैन।"
+    },
+    "my": {
+     "summary": "မျှတသောအကြောင်းမရှိဘဲ အလုပ်ထုတ်ခံရလျှင် အလုပ်ပြန်ရရန် အလုပ်သမားဆက်ဆံရေးညွှန်ကြားရေးမှူးချုပ်ထံ စာဖြင့် လျှောက်ထားနိုင်သည်။ အလုပ်ထုတ်ခံရသည့်နေ့မှ ၆၀ ရက်အတွင်း လျှောက်ထားရမည်။",
+     "steps": [
+      "အလုပ်ထုတ်ခံရသည့်ရက်စွဲကို ရေးမှတ်ပါ။ ထိုနေ့မှ ၆၀ ရက် ရေတွက်ပါ။ သတိပေးချိန်ပေးထားလျှင် ထိုကာလအတွင်း လျှောက်နိုင်သည်၊ သို့သော် သတိပေးချိန်ပြီးဆုံးပြီး ၆၀ ရက်ထက် မနောက်ကျစေရ။",
+      "အလုပ်ထုတ်စာ၊ စာချုပ်၊ လစာစလစ်နှင့် အလုပ်ရှင်၏ မက်ဆေ့ချ်များ သိမ်းထားပါ။",
+      "သင့်အလုပ်ခွင်နှင့် အနီးဆုံး အလုပ်သမားဆက်ဆံရေးဦးစီးဌာန (JPPM) ရုံးတွင် လျှောက်ထားပါ။",
+      "JPPM က ဖြေရှင်းရန် ကြိုးစားမည်။ မပြီးပြတ်လျှင် အမှုကို စက်မှုခုံရုံးသို့ လွှဲပို့နိုင်သည်။"
+     ],
+     "warning": "မစောင့်ပါနှင့်။ ၆၀ ရက်ကျော်လျှင် JPPM က သင့်လျှောက်ထားမှုကို လက်မခံနိုင်ပါ။"
+    }
+   }
+  },
+  {
+   "id": "accident",
+   "cites": [
+    "osha-32",
+    "nadopod-5",
+    "essa-15"
+   ],
+   "agencies": [
+    "jkkp",
+    "perkeso",
+    "jtksm"
+   ],
+   "complaint": true,
+   "category": "workplace_accident",
+   "followups": [
+    "perkeso",
+    "sick_leave",
+    "complain"
+   ],
+   "urgent": true,
+   "title": {
+    "ms": "Kemalangan di tempat kerja",
+    "en": "Accident at work",
+    "zh": "工作场所意外",
+    "ta": "வேலை இடத்தில் விபத்து",
+    "bn": "কর্মক্ষেত্রে দুর্ঘটনা",
+    "ne": "कार्यस्थलमा दुर्घटना",
+    "my": "အလုပ်ခွင်တွင် မတော်တဆထိခိုက်မှု"
+   },
+   "keywords": {
+    "ms": [
+     "kemalangan",
+     "kemalangan di tempat kerja",
+     "kemalangan kerja",
+     "cedera semasa bekerja",
+     "cedera kerja",
+     "tercedera",
+     "terjatuh semasa kerja",
+     "tangan terputus",
+     "mesin potong",
+     "kecederaan pekerjaan",
+     "kena mesin",
+     "jatuh dari tangga"
+    ],
+    "en": [
+     "accident",
+     "accident at work",
+     "workplace accident",
+     "work accident",
+     "injured at work",
+     "injury at work",
+     "hurt at work",
+     "work injury",
+     "machine cut",
+     "fell at work",
+     "industrial accident",
+     "injured while working",
+     "machine"
+    ],
+    "zh": [
+     "意外",
+     "工伤",
+     "工作受伤",
+     "工作时受伤",
+     "工厂意外",
+     "机器夹到",
+     "机器",
+     "夹伤",
+     "职业伤害",
+     "上班受伤",
+     "工作场所意外",
+     "受伤"
+    ],
+    "ta": [
+     "விபத்து",
+     "வேலை இடத்தில் விபத்து",
+     "வேலையில் காயம்",
+     "காயம்",
+     "இயந்திரம்",
+     "வேலையின் போது காயம்",
+     "தொழிற்சாலை விபத்து"
+    ],
+    "bn": [
+     "দুর্ঘটনা",
+     "কাজের সময় আহত",
+     "কর্মক্ষেত্রে দুর্ঘটনা",
+     "আহত",
+     "মেশিনে হাত",
+     "কাজ করতে গিয়ে আহত",
+     "আঘাত",
+     "কারখানায় দুর্ঘটনা"
+    ],
+    "ne": [
+     "दुर्घटना",
+     "कामको क्रममा घाइते",
+     "कार्यस्थलमा दुर्घटना",
+     "घाइते",
+     "मेसिनले",
+     "काम गर्दा चोट",
+     "चोटपटक",
+     "कारखानामा दुर्घटना"
+    ],
+    "my": [
+     "မတော်တဆ",
+     "ထိခိုက်ဒဏ်ရာ",
+     "အလုပ်ခွင်တွင် ထိခိုက်",
+     "ဒဏ်ရာရ",
+     "စက်ကြောင့်",
+     "အလုပ်လုပ်စဉ် ဒဏ်ရာ",
+     "စက်ရုံတွင် မတော်တဆ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Majikan mesti memberitahu pejabat JKKP yang terdekat dengan serta-merta tentang kemalangan di tempat kerja, dan menghantar laporan dalam masa 7 hari. Pekerja yang cedera berhak mendapat rawatan dan faedah di bawah PERKESO.",
+     "steps": [
+      "Dapatkan rawatan perubatan dahulu. Minta sijil sakit (MC) dan simpan semua resit.",
+      "Beritahu majikan. Majikan mesti melaporkan kemalangan kepada JKKP.",
+      "Jika majikan tidak melaporkan, hubungi JKKP sendiri. Tanya PERKESO cara membuat tuntutan faedah.",
+      "Simpan bukti: gambar tempat kejadian, nama saksi, tarikh dan masa."
+     ],
+     "warning": "Jangan terima apa-apa bayaran untuk \"mendiamkan\" kes tanpa bertanyakan faedah PERKESO anda."
+    },
+    "en": {
+     "summary": "The employer must notify the nearest DOSH (JKKP) office at once about an accident at work, and send a report within 7 days. An injured worker is entitled to treatment and benefits from PERKESO (SOCSO).",
+     "steps": [
+      "Get medical treatment first. Ask for a medical certificate (MC) and keep all receipts.",
+      "Tell your employer. The employer must report the accident to DOSH.",
+      "If the employer does not report it, contact DOSH yourself. Ask PERKESO how to claim your benefits.",
+      "Keep proof: photos of the place, names of witnesses, the date and time."
+     ],
+     "warning": "Do not accept any payment to keep quiet before you ask about your PERKESO benefits."
+    },
+    "zh": {
+     "summary": "工作场所发生意外时，雇主必须立即通知最近的职业安全与卫生局（JKKP）办事处，并在7天内提交报告。受伤的员工有权获得治疗，以及PERKESO（社险机构）的福利。",
+     "steps": [
+      "先接受治疗。索取病假证明（MC），保留所有收据。",
+      "告知雇主。雇主必须向JKKP报告这次意外。",
+      "如果雇主没有报告，请自己联系JKKP。向PERKESO询问如何申请福利。",
+      "保留证据：现场照片、证人姓名、日期和时间。"
+     ],
+     "warning": "在问清楚您的PERKESO福利之前，不要接受任何“私了”的钱。"
+    },
+    "ta": {
+     "summary": "வேலை இடத்தில் விபத்து நடந்தால் முதலாளி உடனடியாக அருகிலுள்ள JKKP (தொழில் பாதுகாப்பு, சுகாதாரத் துறை) அலுவலகத்துக்குத் தெரிவித்து, 7 நாளுக்குள் அறிக்கை அனுப்ப வேண்டும். காயமடைந்த தொழிலாளிக்கு சிகிச்சையும் PERKESO (SOCSO) நன்மைகளும் பெற உரிமை உண்டு.",
+     "steps": [
+      "முதலில் மருத்துவ சிகிச்சை பெறுங்கள். மருத்துவச் சான்றிதழ் (MC) கேளுங்கள்; எல்லா ரசீதுகளையும் வைத்துக்கொள்ளுங்கள்.",
+      "முதலாளிக்குத் தெரிவியுங்கள். முதலாளி விபத்தை JKKP-க்குத் தெரிவிக்க வேண்டும்.",
+      "முதலாளி தெரிவிக்கவில்லை என்றால், நீங்களே JKKP-யைத் தொடர்புகொள்ளுங்கள். நன்மைகளை எப்படிக் கோருவது என்று PERKESO-விடம் கேளுங்கள்.",
+      "ஆதாரங்களை வைத்துக்கொள்ளுங்கள்: இடத்தின் படங்கள், சாட்சிகளின் பெயர்கள், தேதி, நேரம்."
+     ],
+     "warning": "உங்கள் PERKESO நன்மைகளைப் பற்றிக் கேட்பதற்கு முன், வாயை மூடிக்கொள்ளப் பணம் எதுவும் ஏற்காதீர்கள்."
+    },
+    "bn": {
+     "summary": "কর্মক্ষেত্রে দুর্ঘটনা হলে মালিককে অবিলম্বে কাছের JKKP (পেশাগত নিরাপত্তা ও স্বাস্থ্য বিভাগ) অফিসে জানাতে হবে এবং ৭ দিনের মধ্যে রিপোর্ট পাঠাতে হবে। আহত কর্মী চিকিৎসা এবং PERKESO (SOCSO)-র সুবিধা পাওয়ার অধিকারী।",
+     "steps": [
+      "আগে চিকিৎসা নিন। মেডিকেল সার্টিফিকেট (MC) চান এবং সব রসিদ রাখুন।",
+      "মালিককে জানান। মালিককে JKKP-তে দুর্ঘটনার রিপোর্ট করতে হবে।",
+      "মালিক রিপোর্ট না করলে আপনি নিজেই JKKP-তে যোগাযোগ করুন। সুবিধা কীভাবে দাবি করবেন তা PERKESO-কে জিজ্ঞাসা করুন।",
+      "প্রমাণ রাখুন: ঘটনাস্থলের ছবি, সাক্ষীদের নাম, তারিখ ও সময়।"
+     ],
+     "warning": "PERKESO-র সুবিধা সম্পর্কে জিজ্ঞাসা করার আগে চুপ থাকার জন্য কোনো টাকা নেবেন না।"
+    },
+    "ne": {
+     "summary": "कार्यस्थलमा दुर्घटना भए रोजगारदाताले तुरुन्तै नजिकको JKKP (पेसागत सुरक्षा तथा स्वास्थ्य विभाग) कार्यालयलाई जानकारी दिनुपर्छ र ७ दिनभित्र प्रतिवेदन पठाउनुपर्छ। घाइते कामदारले उपचार र PERKESO (SOCSO) का सुविधा पाउने अधिकार राख्छ।",
+     "steps": [
+      "पहिले उपचार गराउनुहोस्। मेडिकल प्रमाणपत्र (MC) माग्नुहोस् र सबै रसिद राख्नुहोस्।",
+      "रोजगारदातालाई जानकारी दिनुहोस्। रोजगारदाताले दुर्घटनाको बारेमा JKKP लाई रिपोर्ट गर्नुपर्छ।",
+      "रोजगारदाताले रिपोर्ट नगरे तपाईं आफैँ JKKP लाई सम्पर्क गर्नुहोस्। सुविधा कसरी दाबी गर्ने PERKESO लाई सोध्नुहोस्।",
+      "प्रमाण राख्नुहोस्: घटनास्थलको फोटो, साक्षीको नाम, मिति र समय।"
+     ],
+     "warning": "PERKESO का सुविधा बारे नसोधी चुप लाग्न दिइने कुनै पैसा नलिनुहोस्।"
+    },
+    "my": {
+     "summary": "အလုပ်ခွင်တွင် မတော်တဆထိခိုက်မှုဖြစ်လျှင် အလုပ်ရှင်က အနီးဆုံး JKKP (လုပ်ငန်းခွင်ဘေးကင်းလုံခြုံရေးနှင့် ကျန်းမာရေးဦးစီးဌာန) ရုံးသို့ ချက်ချင်းအကြောင်းကြားပြီး ၇ ရက်အတွင်း အစီရင်ခံစာပို့ရမည်။ ဒဏ်ရာရအလုပ်သမားသည် ကုသမှုနှင့် PERKESO (SOCSO) ၏ အကျိုးခံစားခွင့်များ ရပိုင်ခွင့်ရှိသည်။",
+     "steps": [
+      "ပထမဦးဆုံး ဆေးကုသပါ။ ဆေးစစ်ချက်လက်မှတ် (MC) တောင်းပြီး ဘောက်ချာအားလုံး သိမ်းထားပါ။",
+      "အလုပ်ရှင်ကို အကြောင်းကြားပါ။ အလုပ်ရှင်က JKKP သို့ မတော်တဆထိခိုက်မှုကို တင်ပြရမည်။",
+      "အလုပ်ရှင်က မတင်ပြလျှင် သင်ကိုယ်တိုင် JKKP ကို ဆက်သွယ်ပါ။ အကျိုးခံစားခွင့်ကို မည်သို့တောင်းခံရမည်ကို PERKESO ကို မေးပါ။",
+      "သက်သေများ သိမ်းထားပါ- အဖြစ်အပျက်နေရာ ဓာတ်ပုံ၊ မျက်မြင်သက်သေအမည်၊ ရက်စွဲနှင့် အချိန်။"
+     ],
+     "warning": "PERKESO အကျိုးခံစားခွင့်အကြောင်း မမေးမီ တိတ်ဆိတ်နေစေရန် ပေးသည့်ငွေကို လက်မခံပါနှင့်။"
+    }
+   }
+  },
+  {
+   "id": "perkeso",
+   "cites": [
+    "essa-5",
+    "essa-15",
+    "essa-53"
+   ],
+   "agencies": [
+    "perkeso"
+   ],
+   "complaint": false,
+   "category": "perkeso",
+   "followups": [
+    "accident",
+    "eis",
+    "sick_leave"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Perlindungan PERKESO",
+    "en": "PERKESO (SOCSO) cover",
+    "zh": "PERKESO社险保障",
+    "ta": "PERKESO பாதுகாப்பு",
+    "bn": "PERKESO সুরক্ষা",
+    "ne": "PERKESO सुरक्षा",
+    "my": "PERKESO အကာအကွယ်"
+   },
+   "keywords": {
+    "ms": [
+     "perkeso",
+     "socso",
+     "caruman perkeso",
+     "caruman socso",
+     "majikan tak bayar perkeso",
+     "tak ada perkeso",
+     "faedah perkeso",
+     "skim keselamatan sosial",
+     "invaliditi",
+     "pencen ilat",
+     "bencana kerja"
+    ],
+    "en": [
+     "perkeso",
+     "socso",
+     "social security",
+     "socso contribution",
+     "no socso",
+     "employer not paying socso",
+     "invalidity pension",
+     "employment injury scheme",
+     "socso benefits",
+     "social security scheme"
+    ],
+    "zh": [
+     "社险",
+     "社会保险",
+     "perkeso",
+     "socso",
+     "没有交社险",
+     "社险金",
+     "社险福利",
+     "社会保障"
+    ],
+    "ta": [
+     "பெர்கேசோ",
+     "சோசோ",
+     "perkeso",
+     "socso",
+     "சமூகப் பாதுகாப்பு",
+     "பெர்கேசோ பங்களிப்பு",
+     "பெர்கேசோ இல்லை"
+    ],
+    "bn": [
+     "পারকেসো",
+     "সোকসো",
+     "perkeso",
+     "socso",
+     "সামাজিক নিরাপত্তা",
+     "পারকেসো চাঁদা",
+     "পারকেসো নেই"
+    ],
+    "ne": [
+     "पर्केसो",
+     "सोक्सो",
+     "perkeso",
+     "socso",
+     "सामाजिक सुरक्षा",
+     "पर्केसो योगदान",
+     "पर्केसो छैन"
+    ],
+    "my": [
+     "ပါကီဆို",
+     "ဆိုခ်ဆို",
+     "perkeso",
+     "socso",
+     "လူမှုဖူလုံရေး",
+     "ပါကီဆို ထည့်ဝင်",
+     "ပါကီဆိုမရှိ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Di bawah Akta Keselamatan Sosial Pekerja 1969, semua pekerja dalam industri yang dilindungi akta ini mesti diinsuranskan dengan PERKESO, tanpa mengira jumlah gaji. Faedah termasuk bayaran berkala untuk hilang upaya akibat kecederaan kerja, faedah tanggungan dan rawatan perubatan.",
+     "steps": [
+      "Semak slip gaji: adakah ada potongan caruman PERKESO? Tanya majikan nombor pendaftaran PERKESO anda.",
+      "Semak status caruman di pejabat atau laman web PERKESO.",
+      "Jika majikan tidak mendaftar atau tidak membayar caruman, laporkan kepada PERKESO.",
+      "Jika anda cedera semasa bekerja, tanya \"kemalangan di tempat kerja\"."
+     ],
+     "warning": "Majikan tidak boleh membuang kerja atau menghukum pekerja semasa dia menerima faedah hilang upaya sementara."
+    },
+    "en": {
+     "summary": "Under the Employees' Social Security Act 1969, all employees in industries covered by the Act must be insured with PERKESO, whatever their wages. Benefits include regular payments for disablement from a work injury, dependants' benefits and medical treatment.",
+     "steps": [
+      "Check your payslip: is there a PERKESO contribution? Ask your employer for your PERKESO registration number.",
+      "Check your contribution status at a PERKESO office or on the PERKESO website.",
+      "If your employer did not register you or does not pay contributions, report it to PERKESO.",
+      "If you were hurt at work, ask about \"accident at work\"."
+     ],
+     "warning": "An employer may not dismiss or punish an employee while the employee receives temporary disablement benefit."
+    },
+    "zh": {
+     "summary": "根据1969年《雇员社会保险法令》，受该法令涵盖行业的所有雇员，不论工资多少，都必须向PERKESO投保。福利包括因工伤致残的定期给付、受养人福利和医疗。",
+     "steps": [
+      "查看工资单：有没有扣除PERKESO缴费？向雇主询问您的PERKESO登记号码。",
+      "到PERKESO办事处或网站查询您的缴费状况。",
+      "如果雇主没有为您登记或没有缴费，请向PERKESO举报。",
+      "如果您在工作中受伤，请询问“工作场所意外”。"
+     ],
+     "warning": "雇员领取暂时伤残津贴期间，雇主不可以解雇或处罚该雇员。"
+    },
+    "ta": {
+     "summary": "1969 ஊழியர் சமூகப் பாதுகாப்புச் சட்டத்தின் கீழ், இந்தச் சட்டம் உள்ளடக்கும் தொழில்களில் உள்ள எல்லா ஊழியர்களும், சம்பளம் எவ்வளவு இருந்தாலும், PERKESO-வில் காப்பீடு செய்யப்பட வேண்டும். வேலைக் காயத்தால் ஏற்படும் இயலாமைக்கான தொடர் கொடுப்பனவு, சார்ந்தோர் நன்மை, மருத்துவ சிகிச்சை ஆகியவை நன்மைகளில் அடங்கும்.",
+     "steps": [
+      "சம்பளச் சீட்டைப் பாருங்கள்: PERKESO பங்களிப்பு பிடிக்கப்படுகிறதா? உங்கள் PERKESO பதிவு எண்ணை முதலாளியிடம் கேளுங்கள்.",
+      "PERKESO அலுவலகத்தில் அல்லது இணையதளத்தில் உங்கள் பங்களிப்பு நிலையைச் சரிபாருங்கள்.",
+      "முதலாளி உங்களைப் பதிவு செய்யவில்லை அல்லது பங்களிப்பு செலுத்தவில்லை என்றால், PERKESO-வுக்குப் புகார் செய்யுங்கள்.",
+      "வேலையில் காயம் ஏற்பட்டிருந்தால், \"வேலை இடத்தில் விபத்து\" பற்றிக் கேளுங்கள்."
+     ],
+     "warning": "தற்காலிக இயலாமை நன்மை பெறும் ஊழியரை முதலாளி வேலையிலிருந்து நீக்கவோ தண்டிக்கவோ கூடாது."
+    },
+    "bn": {
+     "summary": "১৯৬৯ সালের কর্মী সামাজিক নিরাপত্তা আইন অনুযায়ী, এই আইনের আওতাভুক্ত শিল্পের সব কর্মীকে বেতন যাই হোক PERKESO-তে বিমা করাতে হবে। সুবিধার মধ্যে আছে কাজের আঘাতে অক্ষমতার জন্য নিয়মিত অর্থ, নির্ভরশীলদের সুবিধা ও চিকিৎসা।",
+     "steps": [
+      "বেতনের স্লিপ দেখুন: PERKESO চাঁদা কাটা হচ্ছে কি? মালিকের কাছে আপনার PERKESO নিবন্ধন নম্বর চান।",
+      "PERKESO অফিসে বা ওয়েবসাইটে আপনার চাঁদার অবস্থা দেখুন।",
+      "মালিক আপনাকে নিবন্ধন না করলে বা চাঁদা না দিলে PERKESO-তে জানান।",
+      "কাজে আঘাত পেলে \"কর্মক্ষেত্রে দুর্ঘটনা\" সম্পর্কে জিজ্ঞাসা করুন।"
+     ],
+     "warning": "সাময়িক অক্ষমতার সুবিধা পাওয়ার সময় মালিক কর্মীকে বরখাস্ত বা শাস্তি দিতে পারেন না।"
+    },
+    "ne": {
+     "summary": "कर्मचारी सामाजिक सुरक्षा ऐन १९६९ अनुसार यो ऐनले समेटेका उद्योगका सबै कर्मचारी, तलब जतिसुकै भए पनि, PERKESO मा बीमा गरिएका हुनुपर्छ। सुविधामा कामको चोटले भएको अशक्तताको लागि नियमित भुक्तानी, आश्रितको सुविधा र उपचार पर्छन्।",
+     "steps": [
+      "तलब पर्ची हेर्नुहोस्: PERKESO योगदान कटौती भएको छ? रोजगारदातासँग आफ्नो PERKESO दर्ता नम्बर माग्नुहोस्।",
+      "PERKESO कार्यालय वा वेबसाइटमा आफ्नो योगदानको स्थिति जाँच गर्नुहोस्।",
+      "रोजगारदाताले दर्ता नगरेको वा योगदान नतिरेको भए PERKESO मा उजुरी दिनुहोस्।",
+      "कामको क्रममा चोट लागेको भए \"कार्यस्थलमा दुर्घटना\" बारे सोध्नुहोस्।"
+     ],
+     "warning": "अस्थायी अशक्तताको सुविधा पाइरहेको बेला रोजगारदाताले कर्मचारीलाई बर्खास्त वा दण्ड गर्न पाउँदैन।"
+    },
+    "my": {
+     "summary": "၁၉၆၉ ဝန်ထမ်းလူမှုဖူလုံရေးဥပဒေအရ ဤဥပဒေလွှမ်းခြုံသည့် လုပ်ငန်းများရှိ ဝန်ထမ်းအားလုံးကို လစာမည်မျှဖြစ်စေ PERKESO တွင် အာမခံထားရမည်။ အကျိုးခံစားခွင့်တွင် အလုပ်ခွင်ထိခိုက်မှုကြောင့် မသန်စွမ်းလျှင် ပုံမှန်ပေးချေငွေ၊ မှီခိုသူအတွက်အကျိုးခံစားခွင့်နှင့် ဆေးကုသမှုတို့ပါဝင်သည်။",
+     "steps": [
+      "လစာစလစ်ကို စစ်ကြည့်ပါ- PERKESO ထည့်ဝင်ငွေ နှုတ်ထားပါသလား။ သင့် PERKESO မှတ်ပုံတင်နံပါတ်ကို အလုပ်ရှင်ထံ တောင်းပါ။",
+      "PERKESO ရုံး သို့မဟုတ် ဝက်ဘ်ဆိုက်တွင် သင့်ထည့်ဝင်ငွေအခြေအနေကို စစ်ပါ။",
+      "အလုပ်ရှင်က သင့်ကို မှတ်ပုံမတင်ပါက သို့မဟုတ် ထည့်ဝင်ငွေ မပေးပါက PERKESO သို့ တိုင်ကြားပါ။",
+      "အလုပ်လုပ်စဉ် ဒဏ်ရာရခဲ့လျှင် \"အလုပ်ခွင်တွင် မတော်တဆထိခိုက်မှု\" အကြောင်း မေးပါ။"
+     ],
+     "warning": "ယာယီမသန်စွမ်းအကျိုးခံစားခွင့် ရနေစဉ် အလုပ်သမားကို အလုပ်ရှင်က အလုပ်မထုတ်ရ၊ အပြစ်မပေးရ။"
+    }
+   }
+  },
+  {
+   "id": "eis",
+   "cites": [
+    "eisa-30",
+    "eisa-34",
+    "eisa-29"
+   ],
+   "agencies": [
+    "perkeso"
+   ],
+   "complaint": false,
+   "category": "eis",
+   "followups": [
+    "dismissal",
+    "notice",
+    "perkeso"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "SIP: hilang kerja",
+    "en": "EIS: loss of job",
+    "zh": "就业保险（SIP）：失业",
+    "ta": "SIP: வேலை இழப்பு",
+    "bn": "EIS: চাকরি হারানো",
+    "ne": "EIS: जागिर गुमाउनु",
+    "my": "EIS: အလုပ်ဆုံးရှုံးခြင်း"
+   },
+   "keywords": {
+    "ms": [
+     "sip",
+     "sistem insurans pekerjaan",
+     "elaun mencari kerja",
+     "hilang kerja",
+     "kehilangan pekerjaan",
+     "tuntut sip",
+     "faedah sip",
+     "dibuang kerja tuntut",
+     "elaun cari kerja",
+     "eis",
+     "insurans pekerjaan"
+    ],
+    "en": [
+     "eis",
+     "employment insurance",
+     "job search allowance",
+     "lost my job",
+     "loss of job",
+     "claim eis",
+     "eis benefit",
+     "retrenched",
+     "retrenchment",
+     "laid off claim",
+     "unemployment benefit",
+     "unemployment"
+    ],
+    "zh": [
+     "就业保险",
+     "sip",
+     "eis",
+     "失业",
+     "失业金",
+     "找工作津贴",
+     "丢了工作",
+     "被裁员",
+     "裁员金",
+     "失业津贴"
+    ],
+    "ta": [
+     "வேலைவாய்ப்புக் காப்பீடு",
+     "sip",
+     "eis",
+     "வேலை இழந்தேன்",
+     "வேலை தேடும் படி",
+     "வேலையிழப்பு",
+     "வேலையில்லாத"
+    ],
+    "bn": [
+     "কর্মসংস্থান বীমা",
+     "sip",
+     "eis",
+     "চাকরি হারিয়েছি",
+     "চাকরি খোঁজার ভাতা",
+     "বেকার",
+     "বেকার ভাতা",
+     "চাকরি চলে গেছে"
+    ],
+    "ne": [
+     "रोजगार बीमा",
+     "sip",
+     "eis",
+     "जागिर गुमाएँ",
+     "जागिर खोज्ने भत्ता",
+     "बेरोजगार",
+     "बेरोजगार भत्ता"
+    ],
+    "my": [
+     "အလုပ်အကိုင်အာမခံ",
+     "sip",
+     "eis",
+     "အလုပ်ဆုံးရှုံး",
+     "အလုပ်ရှာဖွေရေးစရိတ်",
+     "အလုပ်လက်မဲ့",
+     "အလုပ်လက်မဲ့ စရိတ်"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Sistem Insurans Pekerjaan (SIP) membantu pekerja yang kehilangan pekerjaan. Kehilangan pekerjaan berlaku jika kontrak ditamatkan atas sebab selain peletakan jawatan sukarela, kontrak tamat tempoh, persetujuan bersama tanpa syarat, kerja siap, persaraan atau salah laku. Anda boleh menerima elaun mencari kerja.",
+     "steps": [
+      "Tuntut dengan segera. Tuntutan yang dibuat selepas 60 hari dari tarikh anda hilang kerja akan ditolak.",
+      "Sediakan surat penamatan, kad pengenalan dan maklumat bank. Tuntut melalui PERKESO (pejabat atau laman web).",
+      "Selepas diluluskan, anda mesti mencari kerja dan tidak boleh bekerja semasa menerima elaun. Jika dapat kerja baru, beritahu PERKESO dalam 7 hari."
+     ],
+     "warning": "SIP tidak meliputi kebanyakan pekerja asing (lihat Jadual Pertama Akta Sistem Insurans Pekerjaan 2017) dan pekerja berumur 57 tahun ke atas yang tiada caruman sebelum itu."
+    },
+    "en": {
+     "summary": "The Employment Insurance System (EIS) helps workers who lose their job. Loss of employment occurs when the contract ends for any reason other than voluntary resignation, contract expiry, mutual consent without terms, work completed, retirement or misconduct. You may receive a job search allowance.",
+     "steps": [
+      "Claim without delay. A claim made more than 60 days after the date you lost your job will be rejected.",
+      "Prepare your termination letter, identity card and bank details. Claim through PERKESO (office or website).",
+      "After approval, you must look for work and may not work while receiving the allowance. If you get a new job, tell PERKESO within 7 days."
+     ],
+     "warning": "EIS does not cover most foreign workers (see the First Schedule of the Employment Insurance System Act 2017) or workers aged 57 or above who had no earlier contributions."
+    },
+    "zh": {
+     "summary": "就业保险制度（SIP）帮助失去工作的员工。除了自愿辞职、合约期满、无条件双方同意、工作完成、退休或不当行为之外的原因导致合约终止，都算失业。您可以领取找工作津贴。",
+     "steps": [
+      "尽快申请。在失业日期起60天后提出的申请会被拒绝。",
+      "准备解雇信、身份证和银行资料。到PERKESO办事处或网站申请。",
+      "获批后，您必须积极找工作，领取津贴期间不可以工作。如果找到新工作，要在7天内通知PERKESO。"
+     ],
+     "warning": "SIP不涵盖大部分外籍员工（见《2017年就业保险制度法令》第一附表），也不涵盖57岁或以上且之前没有缴费的员工。"
+    },
+    "ta": {
+     "summary": "வேலைவாய்ப்புக் காப்பீட்டு முறை (SIP) வேலை இழந்தவர்களுக்கு உதவுகிறது. தானாக ராஜினாமா செய்தல், ஒப்பந்தம் காலாவதியாதல், நிபந்தனையின்றி இருவரும் ஒப்புக்கொள்ளுதல், வேலை முடிவடைதல், ஓய்வு, தவறான நடத்தை தவிர வேறு காரணத்தால் ஒப்பந்தம் முடிந்தால் வேலை இழப்பு ஆகும். உங்களுக்கு வேலை தேடும் படி கிடைக்கலாம்.",
+     "steps": [
+      "தாமதிக்காமல் கோருங்கள். வேலை இழந்த தேதியிலிருந்து 60 நாளுக்குப் பிறகு கோரினால் நிராகரிக்கப்படும்.",
+      "பணி நீக்கக் கடிதம், அடையாள அட்டை, வங்கி விவரங்களைத் தயாராக வையுங்கள். PERKESO அலுவலகம் அல்லது இணையதளம் மூலம் கோருங்கள்.",
+      "அனுமதிக்கப்பட்ட பிறகு நீங்கள் வேலை தேட வேண்டும்; படி பெறும்போது வேலை செய்யக் கூடாது. புதிய வேலை கிடைத்தால் 7 நாளுக்குள் PERKESO-வுக்குத் தெரிவியுங்கள்."
+     ],
+     "warning": "SIP பெரும்பாலான வெளிநாட்டுத் தொழிலாளர்களையும் (2017 வேலைவாய்ப்புக் காப்பீட்டு முறைச் சட்டத்தின் முதல் அட்டவணையைப் பாருங்கள்), முன்பு பங்களிப்பு இல்லாத 57 வயது அல்லது அதற்கு மேற்பட்டவர்களையும் உள்ளடக்காது."
+    },
+    "bn": {
+     "summary": "কর্মসংস্থান বীমা ব্যবস্থা (SIP) চাকরি হারানো কর্মীদের সাহায্য করে। স্বেচ্ছায় পদত্যাগ, চুক্তির মেয়াদ শেষ, শর্তহীন পারস্পরিক সম্মতি, কাজ শেষ, অবসর বা অসদাচরণ ছাড়া অন্য কারণে চুক্তি শেষ হলে চাকরি হারানো ধরা হয়। আপনি চাকরি খোঁজার ভাতা পেতে পারেন।",
+     "steps": [
+      "দেরি না করে দাবি করুন। চাকরি হারানোর তারিখের ৬০ দিন পরে দাবি করলে তা বাতিল হবে।",
+      "বরখাস্তের চিঠি, পরিচয়পত্র ও ব্যাংকের তথ্য তৈরি রাখুন। PERKESO অফিস বা ওয়েবসাইটের মাধ্যমে দাবি করুন।",
+      "অনুমোদনের পর আপনাকে কাজ খুঁজতে হবে এবং ভাতা পাওয়ার সময় কাজ করা যাবে না। নতুন কাজ পেলে ৭ দিনের মধ্যে PERKESO-কে জানান।"
+     ],
+     "warning": "SIP বেশিরভাগ বিদেশি কর্মীকে (কর্মসংস্থান বীমা ব্যবস্থা আইন ২০১৭-এর প্রথম তফসিল দেখুন) এবং আগে চাঁদা না দেওয়া ৫৭ বছর বা তার বেশি বয়সী কর্মীকে ধরে না।"
+    },
+    "ne": {
+     "summary": "रोजगार बीमा प्रणाली (SIP) ले जागिर गुमाएका कामदारलाई सहयोग गर्छ। स्वेच्छिक राजीनामा, सम्झौताको अवधि सकिनु, सर्तबिनाको आपसी सहमति, काम सकिनु, अवकाश वा दुर्व्यवहार बाहेक अन्य कारणले सम्झौता समाप्त भए जागिर गुमाएको मानिन्छ। तपाईंले जागिर खोज्ने भत्ता पाउन सक्नुहुन्छ।",
+     "steps": [
+      "ढिलाइ नगरी दाबी गर्नुहोस्। जागिर गुमाएको मितिले ६० दिनपछि दाबी गरे अस्वीकार हुन्छ।",
+      "बर्खास्त पत्र, परिचयपत्र र बैंक विवरण तयार राख्नुहोस्। PERKESO कार्यालय वा वेबसाइट मार्फत दाबी गर्नुहोस्।",
+      "स्वीकृत भएपछि तपाईंले काम खोज्नुपर्छ र भत्ता पाउँदा काम गर्न पाइँदैन। नयाँ काम पाए ७ दिनभित्र PERKESO लाई जानकारी दिनुहोस्।"
+     ],
+     "warning": "SIP ले धेरैजसो विदेशी कामदार (रोजगार बीमा प्रणाली ऐन २०१७ को पहिलो अनुसूची हेर्नुहोस्) र पहिले योगदान नगरेका ५७ वर्ष वा माथिका कामदारलाई समेट्दैन।"
+    },
+    "my": {
+     "summary": "အလုပ်အကိုင်အာမခံစနစ် (SIP) သည် အလုပ်ဆုံးရှုံးသူများကို ကူညီသည်။ ဆန္ဒအလျောက်နုတ်ထွက်ခြင်း၊ စာချုပ်သက်တမ်းကုန်ခြင်း၊ စည်းကမ်းချက်မပါ အပြန်အလှန်သဘောတူညီခြင်း၊ အလုပ်ပြီးစီးခြင်း၊ အနားယူခြင်း သို့မဟုတ် အပြုအမူမကောင်းခြင်း မှလွဲ၍ အခြားအကြောင်းကြောင့် စာချုပ်ပြီးဆုံးလျှင် အလုပ်ဆုံးရှုံးသည်ဟု သတ်မှတ်သည်။ သင်သည် အလုပ်ရှာဖွေရေးစရိတ်ကို ရနိုင်သည်။",
+     "steps": [
+      "ကြန့်ကြာခြင်းမရှိဘဲ တောင်းခံပါ။ အလုပ်ဆုံးရှုံးသည့်ရက်မှ ၆၀ ရက်ကျော်၍ တောင်းခံလျှင် ပယ်ချခံရမည်။",
+      "အလုပ်ထုတ်စာ၊ မှတ်ပုံတင်နှင့် ဘဏ်အချက်အလက်များ ပြင်ဆင်ပါ။ PERKESO ရုံး သို့မဟုတ် ဝက်ဘ်ဆိုက်မှတစ်ဆင့် တောင်းခံပါ။",
+      "အတည်ပြုပြီးနောက် အလုပ်ရှာရမည်ဖြစ်ပြီး စရိတ်ရနေစဉ် အလုပ်မလုပ်ရ။ အလုပ်အသစ်ရလျှင် ၇ ရက်အတွင်း PERKESO ကို အကြောင်းကြားပါ။"
+     ],
+     "warning": "SIP သည် နိုင်ငံခြားအလုပ်သမားအများစုကို (၂၀၁၇ အလုပ်အကိုင်အာမခံစနစ်ဥပဒေ ပထမဇယားကို ကြည့်ပါ) နှင့် ယခင်ထည့်ဝင်မှုမရှိသော အသက် ၅၇ နှစ်နှင့်အထက်သူများကို မလွှမ်းခြုံပါ။"
+    }
+   }
+  },
+  {
+   "id": "gig",
+   "cites": [
+    "gwa-2-gigworker",
+    "gwa-8",
+    "gwa-14",
+    "gwa-33",
+    "gwa-82"
+   ],
+   "agencies": [
+    "tpg",
+    "perkeso"
+   ],
+   "complaint": true,
+   "category": "gig",
+   "followups": [
+    "perkeso",
+    "min_wage",
+    "complain"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Pekerja gig",
+    "en": "Gig workers",
+    "zh": "零工（Gig）工作者",
+    "ta": "கிக் தொழிலாளர்",
+    "bn": "গিগ কর্মী",
+    "ne": "गिग कामदार",
+    "my": "Gig အလုပ်သမား"
+   },
+   "keywords": {
+    "ms": [
+     "pekerja gig",
+     "gig",
+     "penghantar makanan",
+     "rider",
+     "pemandu e-hailing",
+     "grab",
+     "foodpanda",
+     "lalamove",
+     "akaun dinyahaktifkan",
+     "akaun kena block",
+     "tribunal pekerja gig",
+     "platform"
+    ],
+    "en": [
+     "gig worker",
+     "gig workers",
+     "gig",
+     "delivery rider",
+     "food delivery",
+     "e-hailing",
+     "grab driver",
+     "account deactivated",
+     "account blocked",
+     "gig tribunal",
+     "platform worker",
+     "foodpanda",
+     "lalamove"
+    ],
+    "zh": [
+     "零工",
+     "外卖员",
+     "送餐员",
+     "网约车",
+     "账号被停用",
+     "平台工作者",
+     "gig",
+     "Grab司机",
+     "零工法"
+    ],
+    "ta": [
+     "கிக் தொழிலாளர்",
+     "கிக்",
+     "உணவு விநியோகம்",
+     "டெலிவரி",
+     "கணக்கு முடக்கம்",
+     "கிராப் ஓட்டுநர்",
+     "இ-ஹெய்லிங்"
+    ],
+    "bn": [
+     "গিগ কর্মী",
+     "গিগ",
+     "ডেলিভারি রাইডার",
+     "খাবার ডেলিভারি",
+     "অ্যাকাউন্ট বন্ধ",
+     "গ্র্যাব ড্রাইভার",
+     "রাইড শেয়ার"
+    ],
+    "ne": [
+     "गिग कामदार",
+     "गिग",
+     "डेलिभरी राइडर",
+     "खाना डेलिभरी",
+     "खाता बन्द",
+     "ग्र्याब चालक",
+     "राइड सेयर"
+    ],
+    "my": [
+     "Gig အလုပ်သမား",
+     "gig",
+     "ဒေလီဗာရီ",
+     "စားသောက်ကုန်ပို့",
+     "အကောင့်ပိတ်",
+     "ဂရက်ဘ် ဒရိုင်ဘာ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Akta Pekerja Gig 2025 melindungi pekerja gig: individu warganegara atau pemastautin tetap Malaysia yang membuat perjanjian perkhidmatan dengan platform atau entiti kontrak dan menerima pendapatan. Anda berhak diberitahu kadar dan terma, dibayar tepat pada masa, dan tidak dihentikan tanpa sebab yang adil.",
+     "steps": [
+      "Simpan perjanjian perkhidmatan, rekod pendapatan dan mesej dari platform.",
+      "Jika akaun dinyahaktifkan, platform mesti memberitahu anda, memberi peluang didengar dan memberi penjelasan bertulis.",
+      "Pertikaian dimulakan dengan mekanisme aduan dalaman platform, kemudian pendamai. Jika tidak selesai, ia dirujuk kepada Tribunal Pekerja Gig.",
+      "Pendapatan anda juga layak caruman keselamatan sosial yang dibuat oleh platform kepada PERKESO."
+     ],
+     "warning": "Akta ini hanya meliputi warganegara dan pemastautin tetap. Pekerja asing tidak termasuk dalam takrifan pekerja gig."
+    },
+    "en": {
+     "summary": "The Gig Workers Act 2025 protects gig workers: individuals who are Malaysian citizens or permanent residents, have a service agreement with a platform or contracting entity, and receive earnings. You have the right to be told the rate and terms, to be paid on time, and not to be ended without just cause.",
+     "steps": [
+      "Keep your service agreement, earnings records and messages from the platform.",
+      "If your account is deactivated, the platform must notify you, give you a chance to be heard and give a written explanation.",
+      "A dispute starts with the platform's internal grievance process, then a conciliator. If it is not settled, it goes to the Gig Workers Tribunal.",
+      "Social security contributions can be made by the platform to PERKESO from your earnings."
+     ],
+     "warning": "The Act covers only citizens and permanent residents. Foreign workers are not within the definition of a gig worker."
+    },
+    "zh": {
+     "summary": "《2025年零工工作者法令》保护零工工作者：即与平台或合约实体签订服务协议并领取收入的马来西亚公民或永久居民。您有权知道费率和条款、准时获得付款，并且不会无正当理由被终止。",
+     "steps": [
+      "保留服务协议、收入记录和平台发来的信息。",
+      "如果账号被停用，平台必须通知您、给您陈述的机会，并提供书面解释。",
+      "争议先走平台的内部申诉程序，然后是调解员。如果无法解决，就提交零工工作者法庭。",
+      "平台可以从您的收入中，向PERKESO缴纳社会保险。"
+     ],
+     "warning": "这项法令只涵盖公民和永久居民。外籍员工不属于零工工作者的定义。"
+    },
+    "ta": {
+     "summary": "கிக் தொழிலாளர் சட்டம் 2025 கிக் தொழிலாளர்களைப் பாதுகாக்கிறது: தளம் அல்லது ஒப்பந்த நிறுவனத்துடன் சேவை ஒப்பந்தம் செய்து வருமானம் பெறும் மலேசியக் குடிமக்கள் அல்லது நிரந்தரவாசிகள். கட்டணமும் விதிமுறைகளும் தெரிவிக்கப்படுவதற்கும், நேரத்துக்குப் பணம் பெறுவதற்கும், நியாயமான காரணமின்றி நிறுத்தப்படாமல் இருப்பதற்கும் உங்களுக்கு உரிமை உண்டு.",
+     "steps": [
+      "சேவை ஒப்பந்தம், வருமானப் பதிவுகள், தளத்திலிருந்து வந்த செய்திகளை வைத்துக்கொள்ளுங்கள்.",
+      "உங்கள் கணக்கு முடக்கப்பட்டால், தளம் உங்களுக்குத் தெரிவிக்க வேண்டும்; உங்கள் கருத்தைக் கேட்க வாய்ப்பளித்து எழுத்து மூலம் விளக்கம் தர வேண்டும்.",
+      "தகராறு தளத்தின் உள் குறைதீர்ப்பு நடைமுறையில் தொடங்கி, பின்னர் சமரசர் வரை செல்லும். தீராவிட்டால் கிக் தொழிலாளர் தீர்ப்பாயத்துக்குச் செல்லும்.",
+      "உங்கள் வருமானத்திலிருந்து சமூகப் பாதுகாப்புப் பங்களிப்பை தளம் PERKESO-வுக்குச் செலுத்தலாம்."
+     ],
+     "warning": "இந்தச் சட்டம் குடிமக்களையும் நிரந்தரவாசிகளையும் மட்டுமே உள்ளடக்கும். வெளிநாட்டுத் தொழிலாளர்கள் கிக் தொழிலாளர் வரையறைக்குள் வரமாட்டார்கள்."
+    },
+    "bn": {
+     "summary": "গিগ কর্মী আইন ২০২৫ গিগ কর্মীদের সুরক্ষা দেয়: যারা মালয়েশিয়ার নাগরিক বা স্থায়ী বাসিন্দা, কোনো প্ল্যাটফর্ম বা চুক্তিবদ্ধ সংস্থার সঙ্গে সেবা চুক্তি করেন এবং আয় পান। আপনার অধিকার আছে হার ও শর্ত জানার, সময়মতো টাকা পাওয়ার এবং ন্যায্য কারণ ছাড়া বাদ না পড়ার।",
+     "steps": [
+      "সেবা চুক্তি, আয়ের রেকর্ড ও প্ল্যাটফর্মের মেসেজ রাখুন।",
+      "আপনার অ্যাকাউন্ট বন্ধ করা হলে প্ল্যাটফর্মকে আপনাকে জানাতে হবে, আপনার কথা শোনার সুযোগ দিতে হবে এবং লিখিত ব্যাখ্যা দিতে হবে।",
+      "বিরোধ শুরু হয় প্ল্যাটফর্মের অভ্যন্তরীণ অভিযোগ ব্যবস্থায়, তারপর মধ্যস্থতাকারীর কাছে। মীমাংসা না হলে তা গিগ কর্মী ট্রাইব্যুনালে যায়।",
+      "প্ল্যাটফর্ম আপনার আয় থেকে PERKESO-তে সামাজিক নিরাপত্তা চাঁদা দিতে পারে।"
+     ],
+     "warning": "এই আইন শুধু নাগরিক ও স্থায়ী বাসিন্দাদের জন্য। বিদেশি কর্মীরা গিগ কর্মীর সংজ্ঞার মধ্যে পড়েন না।"
+    },
+    "ne": {
+     "summary": "गिग कामदार ऐन २०२५ ले गिग कामदारको संरक्षण गर्छ: मलेसियाका नागरिक वा स्थायी बासिन्दा, जसले प्लेटफर्म वा सम्झौता गर्ने संस्थासँग सेवा सम्झौता गरेका छन् र आम्दानी पाउँछन्। तपाईंलाई दर र सर्त थाहा पाउने, समयमै भुक्तानी पाउने र उचित कारण बिना नहटाइने अधिकार छ।",
+     "steps": [
+      "सेवा सम्झौता, आम्दानीको रेकर्ड र प्लेटफर्मका म्यासेज राख्नुहोस्।",
+      "तपाईंको खाता बन्द गरिए प्लेटफर्मले तपाईंलाई जानकारी दिनुपर्छ, सुन्ने मौका दिनुपर्छ र लिखित स्पष्टीकरण दिनुपर्छ।",
+      "विवाद प्लेटफर्मको आन्तरिक गुनासो प्रक्रियाबाट सुरु हुन्छ, त्यसपछि मेलमिलापकर्ता। नमिले गिग कामदार न्यायाधिकरणमा जान्छ।",
+      "प्लेटफर्मले तपाईंको आम्दानीबाट PERKESO मा सामाजिक सुरक्षा योगदान तिर्न सक्छ।"
+     ],
+     "warning": "यो ऐन नागरिक र स्थायी बासिन्दालाई मात्र लागू हुन्छ। विदेशी कामदार गिग कामदारको परिभाषामा पर्दैनन्।"
+    },
+    "my": {
+     "summary": "၂၀၂၅ Gig အလုပ်သမားဥပဒေသည် Gig အလုပ်သမားများကို ကာကွယ်ပေးသည်- ပလက်ဖောင်း သို့မဟုတ် စာချုပ်ချုပ်ဆိုသည့်အဖွဲ့အစည်းနှင့် ဝန်ဆောင်မှုစာချုပ်ချုပ်ထားပြီး ဝင်ငွေရသော မလေးရှားနိုင်ငံသား သို့မဟုတ် အမြဲတမ်းနေထိုင်သူများ။ နှုန်းထားနှင့်စည်းကမ်းများကို သိခွင့်၊ အချိန်မှန်ငွေရခွင့်နှင့် မျှတသောအကြောင်းမရှိဘဲ မရပ်စဲခံရခွင့်တို့ ရှိသည်။",
+     "steps": [
+      "ဝန်ဆောင်မှုစာချုပ်၊ ဝင်ငွေမှတ်တမ်းများနှင့် ပလက်ဖောင်းမှ မက်ဆေ့ချ်များ သိမ်းထားပါ။",
+      "သင့်အကောင့်ကို ပိတ်လျှင် ပလက်ဖောင်းက သင့်ကို အကြောင်းကြားရမည်၊ ပြောခွင့်ပေးရမည်နှင့် စာဖြင့် ရှင်းလင်းချက်ပေးရမည်။",
+      "အငြင်းပွားမှုသည် ပလက်ဖောင်း၏ ပြည်တွင်းတိုင်ကြားမှုစနစ်မှ စတင်၍ ညှိနှိုင်းရေးဆောင်ထံ ဆက်သွားသည်။ မပြီးပြတ်လျှင် Gig အလုပ်သမားခုံရုံးသို့ တင်သည်။",
+      "ပလက်ဖောင်းက သင့်ဝင်ငွေမှ လူမှုဖူလုံရေးထည့်ဝင်ငွေကို PERKESO သို့ ပေးသွင်းနိုင်သည်။"
+     ],
+     "warning": "ဤဥပဒေသည် နိုင်ငံသားနှင့် အမြဲတမ်းနေထိုင်သူများကိုသာ လွှမ်းခြုံသည်။ နိုင်ငံခြားအလုပ်သမားများသည် Gig အလုပ်သမားအဓိပ္ပာယ်ဖွင့်ဆိုချက်တွင် မပါဝင်ပါ။"
+    }
+   }
+  },
+  {
+   "id": "forced_labour",
+   "cites": [
+    "ea-90b",
+    "pa-12-1-f"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "forced_labour",
+   "followups": [
+    "passport",
+    "complain",
+    "unpaid_wages"
+   ],
+   "urgent": true,
+   "title": {
+    "ms": "Buruh paksa, ugutan, kurungan, hutang",
+    "en": "Forced labour, threats, confinement, debt",
+    "zh": "强迫劳动、威胁、禁闭、债务",
+    "ta": "கட்டாய உழைப்பு, மிரட்டல், அடைத்து வைத்தல், கடன்",
+    "bn": "জোরপূর্বক শ্রম, হুমকি, আটকে রাখা, ঋণ",
+    "ne": "जबरजस्ती श्रम, धम्की, थुना, ऋण",
+    "my": "အတင်းအဓမ္မလုပ်ခိုင်းခြင်း၊ ခြိမ်းခြောက်ခြင်း၊ ချုပ်ကိုင်ခြင်း၊ ကြွေးမြီ"
+   },
+   "keywords": {
+    "ms": [
+     "buruh paksa",
+     "dipaksa kerja",
+     "paksa kerja",
+     "diugut",
+     "ugut",
+     "dikurung",
+     "kurung",
+     "tak boleh keluar",
+     "tidak dibenarkan keluar",
+     "hutang kepada majikan",
+     "bayar hutang",
+     "perdagangan manusia",
+     "diperhambakan",
+     "diancam",
+     "dikunci",
+     "tak boleh balik"
+    ],
+    "en": [
+     "forced labour",
+     "forced labor",
+     "forced to work",
+     "threatened",
+     "threatens me",
+     "locked in",
+     "locked up",
+     "confined",
+     "can't leave",
+     "cannot leave",
+     "not allowed to leave",
+     "debt bondage",
+     "owe money to employer",
+     "human trafficking",
+     "trafficked",
+     "slavery",
+     "debt to agent"
+    ],
+    "zh": [
+     "强迫劳动",
+     "被迫工作",
+     "被威胁",
+     "被关起来",
+     "不让出去",
+     "不准离开",
+     "债务奴役",
+     "人口贩卖",
+     "被锁",
+     "欠债做工",
+     "被软禁"
+    ],
+    "ta": [
+     "கட்டாய உழைப்பு",
+     "கட்டாயப்படுத்தி வேலை",
+     "மிரட்டுகிறார்",
+     "மிரட்டல்",
+     "அடைத்து வைத்து",
+     "வெளியே போக விடமாட்டார்",
+     "கடன் அடிமை",
+     "ஆள் கடத்தல்",
+     "பூட்டி வைத்து"
+    ],
+    "bn": [
+     "জোরপূর্বক শ্রম",
+     "জোর করে কাজ",
+     "হুমকি",
+     "আটকে রেখেছে",
+     "বের হতে দেয় না",
+     "ঘরে তালা",
+     "ঋণের দাস",
+     "মানব পাচার",
+     "তালা দিয়ে রাখে",
+     "বের হতে দেয়না"
+    ],
+    "ne": [
+     "जबरजस्ती श्रम",
+     "जबरजस्ती काम",
+     "धम्की",
+     "थुनेर राखेको",
+     "बाहिर जान दिँदैन",
+     "ताला",
+     "ऋणको दास",
+     "मानव तस्करी",
+     "बाहिर निस्कन दिंदैन"
+    ],
+    "my": [
+     "အတင်းအဓမ္မလုပ်ခိုင်း",
+     "အတင်းလုပ်ခိုင်း",
+     "ခြိမ်းခြောက်",
+     "ချုပ်ထား",
+     "အပြင်မထွက်ခိုင်း",
+     "ကြွေးမြီကြောင့်",
+     "လူကုန်ကူး",
+     "ပိတ်လှောင်ထား"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Majikan yang mengugut, menipu atau memaksa pekerja bekerja dan menghalangnya meninggalkan tempat kerja melakukan kesalahan buruh paksa di bawah Akta Kerja 1955. Anda tidak perlu bekerja dalam keadaan takut.",
+     "steps": [
+      "Jika anda dalam bahaya sekarang, hubungi polis dengan segera.",
+      "Simpan bukti jika selamat: mesej ugutan, gambar tempat anda dikurung, nama orang yang terlibat dan tarikh.",
+      "Hubungi Jabatan Tenaga Kerja (JTKSM) dan buat laporan polis. Beritahu jika majikan juga menahan pasport anda atau menuntut hutang.",
+      "Beritahu seseorang yang anda percaya, seperti rakan, keluarga atau kedutaan negara anda."
+     ],
+     "warning": "Hukuman buruh paksa: denda sehingga RM100,000 atau penjara sehingga 2 tahun, atau kedua-duanya."
+    },
+    "en": {
+     "summary": "An employer who threatens, deceives or forces a worker to work and stops the worker from leaving the place of work commits the offence of forced labour under the Employment Act 1955. You do not have to work in fear.",
+     "steps": [
+      "If you are in danger now, call the police at once.",
+      "If it is safe, keep proof: threatening messages, photos of where you were locked in, names of the people involved and dates.",
+      "Contact the Labour Department (JTKSM) and make a police report. Say if the employer also holds your passport or demands a debt.",
+      "Tell someone you trust, such as a friend, family or your embassy."
+     ],
+     "warning": "Penalty for forced labour: a fine of up to RM100,000 or prison for up to 2 years, or both."
+    },
+    "zh": {
+     "summary": "雇主威胁、欺骗或强迫员工工作，并阻止员工离开工作场所，就触犯了1955年《雇佣法令》下的强迫劳动罪。您不需要在恐惧中工作。",
+     "steps": [
+      "如果您现在有危险，请立即报警。",
+      "如果安全，请保留证据：威胁的信息、被关的地方的照片、涉事人员姓名和日期。",
+      "联系劳工局（JTKSM）并向警方报案。请说明雇主是否也扣留您的护照或逼您还债。",
+      "告诉您信任的人，例如朋友、家人或您国家的大使馆。"
+     ],
+     "warning": "强迫劳动的刑罚：罚款最高100,000令吉，或监禁最高2年，或两者兼施。"
+    },
+    "ta": {
+     "summary": "ஒரு தொழிலாளியை மிரட்டி, ஏமாற்றி அல்லது கட்டாயப்படுத்தி வேலை செய்ய வைத்து, வேலை இடத்தை விட்டுப் போக விடாமல் தடுக்கும் முதலாளி 1955 வேலைவாய்ப்புச் சட்டத்தின் கீழ் கட்டாய உழைப்புக் குற்றம் செய்கிறார். நீங்கள் பயந்துகொண்டு வேலை செய்ய வேண்டியதில்லை.",
+     "steps": [
+      "இப்போது உங்களுக்கு ஆபத்து இருந்தால், உடனே காவல்துறையை அழையுங்கள்.",
+      "பாதுகாப்பாக இருந்தால் ஆதாரங்களை வைத்துக்கொள்ளுங்கள்: மிரட்டல் செய்திகள், அடைத்து வைக்கப்பட்ட இடத்தின் படங்கள், சம்பந்தப்பட்டவர்களின் பெயர்கள், தேதிகள்.",
+      "தொழிலாளர் துறையை (JTKSM) தொடர்புகொண்டு காவல்துறையில் புகார் செய்யுங்கள். முதலாளி உங்கள் கடவுச்சீட்டையும் வைத்திருந்தால் அல்லது கடன் கேட்டால் சொல்லுங்கள்.",
+      "நண்பர், குடும்பத்தினர் அல்லது உங்கள் நாட்டுத் தூதரகம் போன்ற நீங்கள் நம்பும் ஒருவரிடம் சொல்லுங்கள்."
+     ],
+     "warning": "கட்டாய உழைப்புக்கான தண்டனை: RM100,000 வரை அபராதம் அல்லது 2 ஆண்டுகள் வரை சிறை, அல்லது இரண்டும்."
+    },
+    "bn": {
+     "summary": "যে মালিক কোনো কর্মীকে হুমকি দিয়ে, প্রতারণা করে বা জোর করে কাজ করান এবং কর্মক্ষেত্র ছেড়ে যেতে বাধা দেন, তিনি ১৯৫৫ সালের কর্মসংস্থান আইনে জোরপূর্বক শ্রমের অপরাধ করেন। আপনাকে ভয়ে ভয়ে কাজ করতে হবে না।",
+     "steps": [
+      "আপনি এখন বিপদে থাকলে সঙ্গে সঙ্গে পুলিশকে ফোন করুন।",
+      "নিরাপদ হলে প্রমাণ রাখুন: হুমকির মেসেজ, যেখানে আটকে রাখা হয়েছিল তার ছবি, জড়িতদের নাম ও তারিখ।",
+      "শ্রম বিভাগে (JTKSM) যোগাযোগ করুন এবং পুলিশে রিপোর্ট করুন। মালিক পাসপোর্টও রেখে দিলে বা ঋণ দাবি করলে তা বলুন।",
+      "বন্ধু, পরিবার বা আপনার দেশের দূতাবাসের মতো কাউকে বিশ্বাস করলে তাকে জানান।"
+     ],
+     "warning": "জোরপূর্বক শ্রমের শাস্তি: ১,০০,০০০ রিঙ্গিত পর্যন্ত জরিমানা বা ২ বছর পর্যন্ত জেল, বা দুটোই।"
+    },
+    "ne": {
+     "summary": "जसले कामदारलाई धम्की दिएर, ठगेर वा जबरजस्ती काम लगाउँछ र कार्यस्थल छोड्न रोक्छ, त्यस रोजगारदाताले रोजगार ऐन १९५५ अन्तर्गत जबरजस्ती श्रमको अपराध गर्छ। तपाईंले डरमा काम गर्नुपर्दैन।",
+     "steps": [
+      "तपाईं अहिले खतरामा हुनुहुन्छ भने तुरुन्तै प्रहरीलाई फोन गर्नुहोस्।",
+      "सुरक्षित भए प्रमाण राख्नुहोस्: धम्कीका म्यासेज, थुनिएको ठाउँको फोटो, संलग्न व्यक्तिको नाम र मिति।",
+      "श्रम विभाग (JTKSM) लाई सम्पर्क गर्नुहोस् र प्रहरीमा उजुरी दिनुहोस्। रोजगारदाताले राहदानी पनि राखेको वा ऋण माग्दै भए भन्नुहोस्।",
+      "साथी, परिवार वा आफ्नो देशको दूतावास जस्ता विश्वास गर्ने कसैलाई भन्नुहोस्।"
+     ],
+     "warning": "जबरजस्ती श्रमको सजाय: १,००,००० रिंगिटसम्म जरिवाना वा २ वर्षसम्म जेल, वा दुवै।"
+    },
+    "my": {
+     "summary": "အလုပ်သမားကို ခြိမ်းခြောက်၍၊ လိမ်လည်၍ သို့မဟုတ် အတင်းခိုင်း၍ အလုပ်ခွင်မှ မထွက်စေရန် တားဆီးသော အလုပ်ရှင်သည် ၁၉၅၅ အလုပ်အကိုင်ဥပဒေအရ အတင်းအဓမ္မလုပ်ခိုင်းသည့် ပြစ်မှုကျူးလွန်သည်။ သင်သည် ကြောက်ရွံ့စွာ အလုပ်လုပ်စရာမလိုပါ။",
+     "steps": [
+      "ယခု အန္တရာယ်ရှိနေလျှင် ရဲကို ချက်ချင်းခေါ်ပါ။",
+      "လုံခြုံလျှင် သက်သေများ သိမ်းထားပါ- ခြိမ်းခြောက်သည့်မက်ဆေ့ချ်၊ ပိတ်လှောင်ခံရသည့်နေရာ ဓာတ်ပုံ၊ ပါဝင်သူများ၏အမည်နှင့် ရက်စွဲ။",
+      "အလုပ်သမားဦးစီးဌာန (JTKSM) ကို ဆက်သွယ်၍ ရဲတိုင်ကြားပါ။ အလုပ်ရှင်က ပတ်စပို့လည်း သိမ်းထားလျှင် သို့မဟုတ် ကြွေးမြီတောင်းလျှင် ပြောပါ။",
+      "သူငယ်ချင်း၊ မိသားစု သို့မဟုတ် သင့်နိုင်ငံ သံရုံးကဲ့သို့ ယုံကြည်ရသူထံ ပြောပြပါ။"
+     ],
+     "warning": "အတင်းအဓမ္မလုပ်ခိုင်းခြင်း၏ ပြစ်ဒဏ်- ရင်းဂစ် ၁၀၀,၀၀၀ အထိ ဒဏ်ငွေ သို့မဟုတ် ၂ နှစ်အထိ ထောင်ဒဏ်၊ သို့မဟုတ် နှစ်ခုလုံး။"
+    }
+   }
+  },
+  {
+   "id": "housing",
+   "cites": [
+    "emshaa-24d",
+    "emshaa-24f",
+    "emshaa-24g"
+   ],
+   "agencies": [
+    "jtksm"
+   ],
+   "complaint": true,
+   "category": "housing",
+   "followups": [
+    "deductions",
+    "complain",
+    "forced_labour"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Rumah pekerja (penginapan)",
+    "en": "Workers' housing",
+    "zh": "员工宿舍",
+    "ta": "தொழிலாளர் தங்குமிடம்",
+    "bn": "কর্মীদের থাকার জায়গা",
+    "ne": "कामदारको बसोबास",
+    "my": "အလုပ်သမားနေထိုင်စရာ"
+   },
+   "keywords": {
+    "ms": [
+     "rumah pekerja",
+     "penginapan pekerja",
+     "asrama pekerja",
+     "kongsi",
+     "rumah kongsi",
+     "penginapan sesak",
+     "tempat tinggal pekerja",
+     "kuarters",
+     "bilik sempit",
+     "tandas kotor",
+     "perakuan penginapan",
+     "sewa rumah majikan",
+     "tempat tidur"
+    ],
+    "en": [
+     "workers housing",
+     "worker housing",
+     "accommodation",
+     "dormitory",
+     "hostel",
+     "overcrowded",
+     "crowded room",
+     "quarters",
+     "bad living conditions",
+     "dirty toilet",
+     "no water",
+     "certificate for accommodation",
+     "rent deducted housing"
+    ],
+    "zh": [
+     "员工宿舍",
+     "宿舍",
+     "住宿",
+     "太挤",
+     "住的地方",
+     "厕所很脏",
+     "没有水",
+     "住宿证书",
+     "宿舍费"
+    ],
+    "ta": [
+     "தொழிலாளர் தங்குமிடம்",
+     "தங்குமிடம்",
+     "விடுதி",
+     "நெரிசல்",
+     "கழிவறை",
+     "தண்ணீர் இல்லை",
+     "தங்கும் இடம்"
+    ],
+    "bn": [
+     "কর্মীদের থাকার জায়গা",
+     "থাকার জায়গা",
+     "ডরমিটরি",
+     "হোস্টেল",
+     "গাদাগাদি",
+     "বাথরুম নোংরা",
+     "পানি নেই",
+     "আবাসন",
+     "বাসস্থান"
+    ],
+    "ne": [
+     "कामदारको बसोबास",
+     "बस्ने ठाउँ",
+     "डर्मिटरी",
+     "होस्टल",
+     "भीडभाड",
+     "शौचालय फोहोर",
+     "पानी छैन",
+     "आवास"
+    ],
+    "my": [
+     "အလုပ်သမားနေထိုင်စရာ",
+     "နေစရာ",
+     "အဆောင်",
+     "ကျဉ်းကျပ်",
+     "အိမ်သာ ညစ်ပတ်",
+     "ရေမရှိ",
+     "အဆောင်ခ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Penginapan yang disediakan untuk pekerja mesti diperakukan dengan Perakuan Penginapan dan mematuhi standard minimum di bawah Akta Standard Minimum Perumahan, Penginapan dan Kemudahan Pekerja 1990 (Akta 446).",
+     "steps": [
+      "Ambil gambar bilik, tandas, dapur, sumber air dan bilangan orang dalam satu bilik.",
+      "Minta majikan tunjukkan Perakuan Penginapan.",
+      "Jika majikan memotong gaji untuk sewa penginapan, minta pecahan bertulis. Potongan hanya sah mengikut syarat Akta.",
+      "Jika penginapan tidak selamat atau tidak bersih, failkan aduan di pejabat JTKSM."
+     ],
+     "warning": "Majikan atau penyedia penginapan yang melanggar syarat Perakuan Penginapan boleh didakwa."
+    },
+    "en": {
+     "summary": "Accommodation that an employer provides for workers must be certified with a Certificate for Accommodation and meet the minimum standards under the Employees' Minimum Standards of Housing, Accommodations and Amenities Act 1990 (Act 446).",
+     "steps": [
+      "Take photos of the room, toilets, kitchen, water supply and the number of people in one room.",
+      "Ask your employer to show the Certificate for Accommodation.",
+      "If your employer deducts wages for accommodation rent, ask for a written breakdown. A deduction is lawful only under the conditions in the Act.",
+      "If the accommodation is unsafe or unclean, file a complaint at the nearest JTKSM office."
+     ],
+     "warning": "An employer or accommodation provider who breaks the Certificate for Accommodation rules can be prosecuted."
+    },
+    "zh": {
+     "summary": "雇主为员工提供的住宿，必须持有住宿证书，并符合1990年《雇员住房、住宿及设施最低标准法令》（第446号法令）的最低标准。",
+     "steps": [
+      "拍下房间、厕所、厨房、供水，以及一间房住了多少人。",
+      "要求雇主出示住宿证书。",
+      "如果雇主因住宿租金扣工资，请要求提供书面明细。扣款只有符合法令的条件才合法。",
+      "如果住宿不安全或不卫生，请到最近的JTKSM办事处投诉。"
+     ],
+     "warning": "雇主或住宿提供者违反住宿证书规定，可被检控。"
+    },
+    "ta": {
+     "summary": "முதலாளி தொழிலாளர்களுக்கு வழங்கும் தங்குமிடம் தங்குமிடச் சான்றிதழ் பெற்றிருக்க வேண்டும்; 1990 ஊழியர் குறைந்தபட்ச வீட்டுவசதி, தங்குமிடம், வசதிகள் தரநிலைச் சட்டத்தின் (சட்டம் 446) குறைந்தபட்சத் தரத்தை எட்ட வேண்டும்.",
+     "steps": [
+      "அறை, கழிவறை, சமையலறை, தண்ணீர் வசதி, ஓர் அறையில் எத்தனை பேர் என்பதைப் படம் எடுங்கள்.",
+      "தங்குமிடச் சான்றிதழைக் காட்டுமாறு முதலாளியிடம் கேளுங்கள்.",
+      "தங்குமிட வாடகைக்காக முதலாளி சம்பளத்தில் பிடித்தால், எழுத்து மூலம் விவரம் கேளுங்கள். சட்டத்தின் நிபந்தனைப்படி மட்டுமே பிடித்தம் சட்டப்பூர்வம்.",
+      "தங்குமிடம் பாதுகாப்பற்றதாக அல்லது அசுத்தமாக இருந்தால், அருகிலுள்ள JTKSM அலுவலகத்தில் புகார் செய்யுங்கள்."
+     ],
+     "warning": "தங்குமிடச் சான்றிதழ் விதிகளை மீறும் முதலாளி அல்லது தங்குமிட வழங்குநர் மீது வழக்குத் தொடரலாம்."
+    },
+    "bn": {
+     "summary": "মালিক কর্মীদের জন্য যে থাকার ব্যবস্থা দেন, তার জন্য আবাসন সনদ থাকতে হবে এবং ১৯৯০ সালের কর্মীদের ন্যূনতম আবাসন, থাকার ব্যবস্থা ও সুযোগ-সুবিধা মানদণ্ড আইন (আইন ৪৪৬)-এর ন্যূনতম মান মানতে হবে।",
+     "steps": [
+      "ঘর, বাথরুম, রান্নাঘর, পানির ব্যবস্থা এবং এক ঘরে কতজন থাকে তার ছবি তুলুন।",
+      "মালিককে আবাসন সনদ দেখাতে বলুন।",
+      "থাকার ভাড়ার জন্য মালিক বেতন কাটলে লিখিত হিসাব চান। আইনের শর্ত মেনে হলেই কর্তন বৈধ।",
+      "থাকার জায়গা অনিরাপদ বা নোংরা হলে কাছের JTKSM অফিসে অভিযোগ করুন।"
+     ],
+     "warning": "আবাসন সনদের নিয়ম ভাঙলে মালিক বা আবাসন প্রদানকারীর বিরুদ্ধে মামলা হতে পারে।"
+    },
+    "ne": {
+     "summary": "रोजगारदाताले कामदारलाई दिने बसोबासको लागि बसोबास प्रमाणपत्र हुनुपर्छ र कर्मचारीको न्यूनतम आवास, बसोबास तथा सुविधा मापदण्ड ऐन १९९० (ऐन ४४६) को न्यूनतम मापदण्ड पूरा गर्नुपर्छ।",
+     "steps": [
+      "कोठा, शौचालय, भान्सा, पानीको आपूर्ति र एउटा कोठामा कति जना बस्छन् फोटो खिच्नुहोस्।",
+      "रोजगारदातालाई बसोबास प्रमाणपत्र देखाउन भन्नुहोस्।",
+      "बस्ने भाडाका लागि रोजगारदाताले तलब काटे लिखित विवरण माग्नुहोस्। ऐनका सर्त अनुसार भए मात्र कटौती वैध हुन्छ।",
+      "बसोबास असुरक्षित वा फोहोर भए नजिकको JTKSM कार्यालयमा उजुरी दिनुहोस्।"
+     ],
+     "warning": "बसोबास प्रमाणपत्रका नियम उल्लङ्घन गर्ने रोजगारदाता वा बसोबास उपलब्ध गराउनेलाई मुद्दा चलाउन सकिन्छ।"
+    },
+    "my": {
+     "summary": "အလုပ်ရှင်က အလုပ်သမားများအတွက် ပေးသည့် နေထိုင်စရာသည် နေထိုင်ခွင့်လက်မှတ်ရှိရမည်ဖြစ်ပြီး ၁၉၉၀ ဝန်ထမ်းအနည်းဆုံးအိမ်ရာ၊ နေထိုင်စရာနှင့် အဆောက်အအုံစံနှုန်းဥပဒေ (ဥပဒေ ၄၄၆) ၏ အနည်းဆုံးစံနှုန်းများနှင့် ကိုက်ညီရမည်။",
+     "steps": [
+      "အခန်း၊ အိမ်သာ၊ မီးဖိုချောင်၊ ရေရရှိမှုနှင့် အခန်းတစ်ခန်းတွင် လူဘယ်နှစ်ယောက်နေသည်ကို ဓာတ်ပုံရိုက်ပါ။",
+      "နေထိုင်ခွင့်လက်မှတ်ကို ပြရန် အလုပ်ရှင်ကို တောင်းပါ။",
+      "နေစရာလခအတွက် အလုပ်ရှင်က လစာမှ နှုတ်လျှင် စာဖြင့် အသေးစိတ်တောင်းပါ။ ဥပဒေပါ အခြေအနေများနှင့်ကိုက်ညီမှသာ နှုတ်ယူမှုမှာ တရားဝင်သည်။",
+      "နေစရာ မလုံခြုံလျှင် သို့မဟုတ် မသန့်ရှင်းလျှင် အနီးဆုံး JTKSM ရုံးတွင် တိုင်ကြားပါ။"
+     ],
+     "warning": "နေထိုင်ခွင့်လက်မှတ်စည်းမျဉ်းကို ချိုးဖောက်သော အလုပ်ရှင် သို့မဟုတ် နေစရာပေးသူကို တရားစွဲနိုင်သည်။"
+    }
+   }
+  },
+  {
+   "id": "harassment",
+   "cites": [
+    "ea-81b"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk"
+   ],
+   "complaint": true,
+   "category": "sexual_harassment",
+   "followups": [
+    "complain",
+    "dismissal",
+    "eis"
+   ],
+   "urgent": true,
+   "title": {
+    "ms": "Gangguan seksual di tempat kerja",
+    "en": "Sexual harassment at work",
+    "zh": "职场性骚扰",
+    "ta": "பணியிடப் பாலியல் தொல்லை",
+    "bn": "কর্মক্ষেত্রে যৌন হয়রানি",
+    "ne": "कार्यस्थलमा यौन उत्पीडन",
+    "my": "အလုပ်ခွင်တွင် လိင်ပိုင်းဆိုင်ရာ နှောင့်ယှက်ခြင်း"
+   },
+   "keywords": {
+    "ms": [
+     "gangguan seksual",
+     "diganggu secara seksual",
+     "dilecehkan",
+     "cabul",
+     "sentuh saya",
+     "bos gatal",
+     "majikan gatal",
+     "kata-kata lucah",
+     "ugut seks",
+     "gangguan seks"
+    ],
+    "en": [
+     "sexual harassment",
+     "harassed",
+     "harassment at work",
+     "touched me",
+     "inappropriate touching",
+     "boss touches",
+     "lewd",
+     "sexual advances",
+     "sexually harassed",
+     "unwanted advances",
+     "molest"
+    ],
+    "zh": [
+     "性骚扰",
+     "骚扰",
+     "被摸",
+     "老板摸我",
+     "咸猪手",
+     "猥亵",
+     "色眯眯",
+     "性侵"
+    ],
+    "ta": [
+     "பாலியல் தொல்லை",
+     "தொல்லை",
+     "தவறாகத் தொட்டார்",
+     "பாலியல் துன்புறுத்தல்",
+     "முதலாளி தொடுகிறார்"
+    ],
+    "bn": [
+     "যৌন হয়রানি",
+     "হয়রানি",
+     "গায়ে হাত",
+     "যৌন নির্যাতন",
+     "মালিক ছুঁয়েছে",
+     "কু-প্রস্তাব",
+     "খারাপ ইঙ্গিত"
+    ],
+    "ne": [
+     "यौन उत्पीडन",
+     "उत्पीडन",
+     "छोयो",
+     "यौन दुर्व्यवहार",
+     "मालिकले छोयो",
+     "यौन प्रस्ताव"
+    ],
+    "my": [
+     "လိင်ပိုင်းဆိုင်ရာ နှောင့်ယှက်",
+     "နှောင့်ယှက်",
+     "ထိတွေ့",
+     "လိင်ပိုင်းဆိုင်ရာ အနိုင်ကျင့်",
+     "အလုပ်ရှင်က ထိ",
+     "ကျူးလွန်"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Majikan mesti menyiasat aduan gangguan seksual selepas menerimanya. Jika majikan enggan menyiasat, dia mesti memberitahu anda secara bertulis dalam masa 30 hari, dengan sebabnya. Anda boleh merujuk perkara itu kepada Ketua Pengarah Jabatan Tenaga Kerja.",
+     "steps": [
+      "Tulis apa yang berlaku: tarikh, masa, tempat, apa dikata atau dibuat, dan saksi. Simpan mesej atau gambar.",
+      "Buat aduan bertulis kepada majikan atau pegawai yang bertanggungjawab.",
+      "Jika majikan enggan menyiasat atau anda tidak berpuas hati, rujuk kepada JTKSM.",
+      "Jika anda diserang atau dalam bahaya, hubungi polis dengan segera."
+     ],
+     "warning": null
+    },
+    "en": {
+     "summary": "An employer must inquire into a complaint of sexual harassment after receiving it. If the employer refuses to inquire, the employer must tell you in writing within 30 days, with the reasons. You can refer the matter to the Director General of Labour.",
+     "steps": [
+      "Write down what happened: date, time, place, what was said or done, and any witnesses. Keep messages or photos.",
+      "Make a written complaint to your employer or the responsible officer.",
+      "If the employer refuses to inquire, or you are not satisfied, refer it to JTKSM.",
+      "If you were attacked or are in danger, call the police at once."
+     ],
+     "warning": null
+    },
+    "zh": {
+     "summary": "雇主收到性骚扰投诉后，必须展开调查。如果雇主拒绝调查，必须在30天内以书面通知您，并说明理由。您可以把这件事交给劳工总监处理。",
+     "steps": [
+      "写下发生的事：日期、时间、地点、说了什么或做了什么，以及目击者。保留信息或照片。",
+      "向雇主或负责的人员提出书面投诉。",
+      "如果雇主拒绝调查，或您不满意，请向JTKSM申诉。",
+      "如果您被攻击或有危险，请立即报警。"
+     ],
+     "warning": null
+    },
+    "ta": {
+     "summary": "பாலியல் தொல்லைப் புகாரைப் பெற்ற பிறகு முதலாளி அதை விசாரிக்க வேண்டும். விசாரிக்க மறுத்தால், காரணங்களுடன் 30 நாளுக்குள் எழுத்து மூலம் உங்களுக்குத் தெரிவிக்க வேண்டும். இந்த விஷயத்தை தொழிலாளர் துறைத் தலைமை இயக்குநரிடம் கொண்டு செல்லலாம்.",
+     "steps": [
+      "நடந்ததை எழுதி வையுங்கள்: தேதி, நேரம், இடம், என்ன சொல்லப்பட்டது அல்லது செய்யப்பட்டது, சாட்சிகள். செய்திகள் அல்லது படங்களை வைத்துக்கொள்ளுங்கள்.",
+      "முதலாளி அல்லது பொறுப்பான அதிகாரிக்கு எழுத்து மூலம் புகார் செய்யுங்கள்.",
+      "முதலாளி விசாரிக்க மறுத்தாலோ உங்களுக்குத் திருப்தி இல்லையென்றாலோ, JTKSM-க்குக் கொண்டு செல்லுங்கள்.",
+      "நீங்கள் தாக்கப்பட்டாலோ ஆபத்தில் இருந்தாலோ உடனே காவல்துறையை அழையுங்கள்."
+     ],
+     "warning": null
+    },
+    "bn": {
+     "summary": "যৌন হয়রানির অভিযোগ পাওয়ার পর মালিককে তদন্ত করতে হবে। মালিক তদন্ত করতে অস্বীকার করলে ৩০ দিনের মধ্যে কারণসহ লিখিতভাবে আপনাকে জানাতে হবে। আপনি বিষয়টি শ্রম বিভাগের মহাপরিচালকের কাছে পাঠাতে পারেন।",
+     "steps": [
+      "কী ঘটেছে লিখে রাখুন: তারিখ, সময়, জায়গা, কী বলা বা করা হয়েছে এবং সাক্ষী। মেসেজ বা ছবি রাখুন।",
+      "মালিক বা দায়িত্বপ্রাপ্ত কর্মকর্তার কাছে লিখিত অভিযোগ করুন।",
+      "মালিক তদন্ত করতে না চাইলে বা আপনি সন্তুষ্ট না হলে JTKSM-এ পাঠান।",
+      "আক্রমণ বা বিপদের মধ্যে থাকলে এখনই পুলিশকে ফোন করুন।"
+     ],
+     "warning": null
+    },
+    "ne": {
+     "summary": "यौन उत्पीडनको उजुरी पाएपछि रोजगारदाताले छानबिन गर्नुपर्छ। रोजगारदाताले छानबिन गर्न अस्वीकार गरे ३० दिनभित्र कारणसहित लिखित रूपमा तपाईंलाई जानकारी दिनुपर्छ। तपाईं यो विषय श्रम विभागका महानिर्देशकसमक्ष लैजान सक्नुहुन्छ।",
+     "steps": [
+      "के भयो लेख्नुहोस्: मिति, समय, ठाउँ, के भनियो वा गरियो र साक्षी। म्यासेज वा फोटो राख्नुहोस्।",
+      "रोजगारदाता वा जिम्मेवार अधिकारीलाई लिखित उजुरी दिनुहोस्।",
+      "रोजगारदाताले छानबिन गर्न नमाने वा तपाईं सन्तुष्ट हुनुभएन भने JTKSM मा पठाउनुहोस्।",
+      "तपाईंमाथि आक्रमण भएको वा खतरामा हुनुहुन्छ भने तुरुन्तै प्रहरीलाई फोन गर्नुहोस्।"
+     ],
+     "warning": null
+    },
+    "my": {
+     "summary": "လိင်ပိုင်းဆိုင်ရာနှောင့်ယှက်မှုတိုင်ကြားချက်ကို လက်ခံရရှိပြီးနောက် အလုပ်ရှင်က စုံစမ်းရမည်။ အလုပ်ရှင်က စုံစမ်းရန် ငြင်းဆန်လျှင် ရက် ၃၀ အတွင်း အကြောင်းပြချက်နှင့်အတူ သင့်ကို စာဖြင့်အကြောင်းကြားရမည်။ ဤကိစ္စကို အလုပ်သမားညွှန်ကြားရေးမှူးချုပ်ထံ တင်နိုင်သည်။",
+     "steps": [
+      "ဖြစ်ပျက်ခဲ့သည်ကို ရေးမှတ်ပါ- ရက်စွဲ၊ အချိန်၊ နေရာ၊ ပြောခဲ့သည့်စကား သို့မဟုတ် လုပ်ခဲ့သည့်အရာနှင့် မျက်မြင်သက်သေ။ မက်ဆေ့ချ် သို့မဟုတ် ဓာတ်ပုံ သိမ်းထားပါ။",
+      "အလုပ်ရှင် သို့မဟုတ် တာဝန်ရှိသူထံ စာဖြင့်တိုင်ကြားပါ။",
+      "အလုပ်ရှင်က စုံစမ်းရန်ငြင်းလျှင် သို့မဟုတ် သင်မကျေနပ်လျှင် JTKSM သို့ တင်ပါ။",
+      "သင်ကို တိုက်ခိုက်ခံရလျှင် သို့မဟုတ် အန္တရာယ်ရှိလျှင် ရဲကို ချက်ချင်းခေါ်ပါ။"
+     ],
+     "warning": null
+    }
+   }
+  },
+  {
+   "id": "change_employer",
+   "cites": [],
+   "agencies": [
+    "jtksm"
+   ],
+   "complaint": false,
+   "category": "change_employer",
+   "followups": [
+    "passport",
+    "forced_labour",
+    "unpaid_wages"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Tukar majikan (pekerja asing)",
+    "en": "Changing employer (foreign workers)",
+    "zh": "更换雇主（外籍员工）",
+    "ta": "முதலாளியை மாற்றுதல் (வெளிநாட்டுத் தொழிலாளர்)",
+    "bn": "মালিক বদল (বিদেশি কর্মী)",
+    "ne": "रोजगारदाता परिवर्तन (विदेशी कामदार)",
+    "my": "အလုပ်ရှင်ပြောင်းခြင်း (နိုင်ငံခြားအလုပ်သမား)"
+   },
+   "keywords": {
+    "ms": [
+     "tukar majikan",
+     "pertukaran majikan",
+     "tukar syarikat",
+     "tukar kerja",
+     "nak tukar majikan",
+     "pindah majikan",
+     "ganti majikan",
+     "majikan baru",
+     "permit kerja tukar",
+     "plks tukar",
+     "tukar sektor"
+    ],
+    "en": [
+     "change employer",
+     "changing employer",
+     "change my employer",
+     "transfer employer",
+     "new employer",
+     "switch employer",
+     "change job",
+     "change company",
+     "work permit change",
+     "transfer to another company",
+     "change sector"
+    ],
+    "zh": [
+     "换雇主",
+     "更换雇主",
+     "转换雇主",
+     "换公司",
+     "换工作",
+     "转公司",
+     "更换工作准证",
+     "转换行业"
+    ],
+    "ta": [
+     "முதலாளியை மாற்ற",
+     "முதலாளி மாற்றம்",
+     "வேறு நிறுவனம்",
+     "வேலை மாற்ற",
+     "புதிய முதலாளி",
+     "வேலை அனுமதி மாற்றம்"
+    ],
+    "bn": [
+     "মালিক বদল",
+     "মালিক পরিবর্তন",
+     "অন্য কোম্পানিতে",
+     "নতুন মালিক",
+     "কাজ বদল",
+     "কোম্পানি বদলাতে",
+     "ওয়ার্ক পারমিট বদল"
+    ],
+    "ne": [
+     "रोजगारदाता परिवर्तन",
+     "रोजगारदाता बदल",
+     "अर्को कम्पनी",
+     "नयाँ रोजगारदाता",
+     "काम परिवर्तन",
+     "कम्पनी बदल्न",
+     "वर्क परमिट परिवर्तन"
+    ],
+    "my": [
+     "အလုပ်ရှင်ပြောင်း",
+     "အလုပ်ရှင်အသစ်",
+     "ကုမ္ပဏီပြောင်း",
+     "အလုပ်ပြောင်း",
+     "အလုပ်ခွင့်ပြောင်း",
+     "တခြားကုမ္ပဏီ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Permit kerja pekerja asing biasanya dikaitkan dengan majikan dan sektor tertentu. Pertukaran majikan memerlukan kelulusan pihak berkuasa imigresen. Jangan tinggalkan majikan atau bayar ejen sebelum anda pasti.",
+     "steps": [
+      "Tanya JTKSM dan Jabatan Imigresen Malaysia sama ada pertukaran majikan dibenarkan untuk kes anda.",
+      "Jangan bayar wang kepada ejen yang menjanjikan majikan baru tanpa kelulusan rasmi.",
+      "Jika majikan menahan pasport anda, tidak membayar gaji atau memaksa anda bekerja, anda boleh membuat aduan. Tanya \"majikan tahan pasport\" atau \"gaji tidak dibayar\".",
+      "Simpan salinan pasport, permit kerja, kontrak dan slip gaji."
+     ],
+     "warning": "Maklumat ini am. Tiada seksyen Akta dipetik kerana peraturan permit kerja ditetapkan oleh pihak imigresen. Sahkan dengan pegawai."
+    },
+    "en": {
+     "summary": "A foreign worker's work permit is usually tied to one employer and sector. Changing employer needs approval from the immigration authorities. Do not leave your employer or pay an agent until you are sure.",
+     "steps": [
+      "Ask JTKSM and the Immigration Department of Malaysia whether a change of employer is allowed in your case.",
+      "Do not pay money to an agent who promises a new employer without official approval.",
+      "If your employer holds your passport, does not pay wages or forces you to work, you can make a complaint. Ask about \"employer holds my passport\" or \"wages not paid\".",
+      "Keep copies of your passport, work permit, contract and payslips."
+     ],
+     "warning": "This is general information. No section of an Act is quoted because work permit rules are set by the immigration authorities. Confirm with an officer."
+    },
+    "zh": {
+     "summary": "外籍员工的工作准证通常与特定雇主和行业挂钩。更换雇主需要移民当局批准。在您确定之前，不要离开雇主，也不要付钱给中介。",
+     "steps": [
+      "向JTKSM和马来西亚移民局询问，您的情况是否可以更换雇主。",
+      "不要付钱给没有官方批准就承诺帮您换新雇主的中介。",
+      "如果雇主扣留您的护照、不发工资或强迫您工作，您可以投诉。请询问“雇主扣留护照”或“没发工资”。",
+      "保留护照、工作准证、合约和工资单的复印件。"
+     ],
+     "warning": "这是一般资料。因为工作准证的规定由移民当局制定，所以没有引用法令条文。请向官员确认。"
+    },
+    "ta": {
+     "summary": "வெளிநாட்டுத் தொழிலாளரின் வேலை அனுமதி பொதுவாக ஒரு முதலாளி மற்றும் ஒரு துறையுடன் இணைக்கப்பட்டிருக்கும். முதலாளியை மாற்ற குடிநுழைவு அதிகாரிகளின் அனுமதி தேவை. உறுதியாகத் தெரியும் வரை முதலாளியை விட்டுப் போகவோ முகவருக்குப் பணம் கொடுக்கவோ வேண்டாம்.",
+     "steps": [
+      "உங்கள் நிலையில் முதலாளியை மாற்ற அனுமதி உண்டா என்று JTKSM-இடமும் மலேசிய குடிநுழைவுத் துறையிடமும் கேளுங்கள்.",
+      "அதிகாரப்பூர்வ அனுமதி இல்லாமல் புதிய முதலாளியை வாங்கித் தருவதாகச் சொல்லும் முகவருக்குப் பணம் கொடுக்காதீர்கள்.",
+      "முதலாளி உங்கள் கடவுச்சீட்டை வைத்திருந்தால், சம்பளம் தரவில்லை என்றால் அல்லது கட்டாயப்படுத்தினால் புகார் செய்யலாம். \"முதலாளி கடவுச்சீட்டை வைத்திருக்கிறார்\" அல்லது \"சம்பளம் கொடுக்கப்படவில்லை\" பற்றிக் கேளுங்கள்.",
+      "கடவுச்சீட்டு, வேலை அனுமதி, ஒப்பந்தம், சம்பளச் சீட்டுகளின் நகல்களை வைத்துக்கொள்ளுங்கள்."
+     ],
+     "warning": "இது பொதுவான தகவல். வேலை அனுமதி விதிகளை குடிநுழைவு அதிகாரிகள் நிர்ணயிப்பதால் சட்டப் பிரிவு எதுவும் மேற்கோள் காட்டப்படவில்லை. அதிகாரியிடம் உறுதிசெய்யுங்கள்."
+    },
+    "bn": {
+     "summary": "বিদেশি কর্মীর ওয়ার্ক পারমিট সাধারণত একজন নির্দিষ্ট মালিক ও খাতের সঙ্গে বাঁধা থাকে। মালিক বদলাতে অভিবাসন কর্তৃপক্ষের অনুমোদন লাগে। নিশ্চিত না হওয়া পর্যন্ত মালিককে ছেড়ে যাবেন না বা দালালকে টাকা দেবেন না।",
+     "steps": [
+      "আপনার ক্ষেত্রে মালিক বদল করা যাবে কি না তা JTKSM ও মালয়েশিয়ার অভিবাসন বিভাগকে জিজ্ঞাসা করুন।",
+      "সরকারি অনুমোদন ছাড়া নতুন মালিক জোগাড় করে দেওয়ার প্রতিশ্রুতি দেওয়া দালালকে টাকা দেবেন না।",
+      "মালিক পাসপোর্ট রেখে দিলে, বেতন না দিলে বা জোর করে কাজ করালে আপনি অভিযোগ করতে পারেন। \"মালিক পাসপোর্ট আটকে রেখেছে\" বা \"বেতন দেয়নি\" সম্পর্কে জিজ্ঞাসা করুন।",
+      "পাসপোর্ট, ওয়ার্ক পারমিট, চুক্তি ও বেতনের স্লিপের কপি রাখুন।"
+     ],
+     "warning": "এটি সাধারণ তথ্য। ওয়ার্ক পারমিটের নিয়ম অভিবাসন কর্তৃপক্ষ ঠিক করে, তাই কোনো আইনের ধারা উদ্ধৃত করা হয়নি। একজন কর্মকর্তার কাছে নিশ্চিত হয়ে নিন।"
+    },
+    "ne": {
+     "summary": "विदेशी कामदारको वर्क परमिट प्रायः एक रोजगारदाता र क्षेत्रसँग बाँधिएको हुन्छ। रोजगारदाता परिवर्तन गर्न अध्यागमन अधिकारीको स्वीकृति चाहिन्छ। पक्का नभएसम्म रोजगारदातालाई नछोड्नुहोस् र एजेन्टलाई पैसा नदिनुहोस्।",
+     "steps": [
+      "तपाईंको अवस्थामा रोजगारदाता परिवर्तन गर्न मिल्छ कि मिल्दैन भनेर JTKSM र मलेसियाको अध्यागमन विभागलाई सोध्नुहोस्।",
+      "आधिकारिक स्वीकृति बिना नयाँ रोजगारदाता दिलाउने भन्ने एजेन्टलाई पैसा नदिनुहोस्।",
+      "रोजगारदाताले राहदानी राखेको, तलब नदिएको वा जबरजस्ती काम लगाएको भए उजुरी गर्न सक्नुहुन्छ। \"रोजगारदाताले राहदानी राखेको छ\" वा \"तलब दिएको छैन\" बारे सोध्नुहोस्।",
+      "राहदानी, वर्क परमिट, सम्झौता र तलब पर्चीका प्रतिलिपि राख्नुहोस्।"
+     ],
+     "warning": "यो सामान्य जानकारी हो। वर्क परमिटका नियम अध्यागमन अधिकारीले तोक्ने भएकाले ऐनको कुनै दफा उद्धृत गरिएको छैन। अधिकारीसँग पुष्टि गर्नुहोस्।"
+    },
+    "my": {
+     "summary": "နိုင်ငံခြားအလုပ်သမား၏ အလုပ်လုပ်ခွင့်ကတ်သည် များသောအားဖြင့် အလုပ်ရှင်တစ်ဦးနှင့် ကဏ္ဍတစ်ခုနှင့် ချိတ်ဆက်ထားသည်။ အလုပ်ရှင်ပြောင်းလိုလျှင် လူဝင်မှုကြီးကြပ်ရေးအာဏာပိုင်၏ ခွင့်ပြုချက်လိုသည်။ သေချာမသိမီ အလုပ်ရှင်ကို မစွန့်ခွာပါနှင့်၊ ကိုယ်စားလှယ်ကို ငွေမပေးပါနှင့်။",
+     "steps": [
+      "သင့်အခြေအနေတွင် အလုပ်ရှင်ပြောင်းခွင့်ရှိမရှိ JTKSM နှင့် မလေးရှားလူဝင်မှုကြီးကြပ်ရေးဦးစီးဌာနကို မေးပါ။",
+      "တရားဝင်ခွင့်ပြုချက်မရှိဘဲ အလုပ်ရှင်အသစ်ရှာပေးမည်ဟု ကတိပေးသည့် ကိုယ်စားလှယ်ကို ငွေမပေးပါနှင့်။",
+      "အလုပ်ရှင်က ပတ်စပို့သိမ်းထားလျှင်၊ လစာမပေးလျှင် သို့မဟုတ် အတင်းခိုင်းလျှင် တိုင်ကြားနိုင်သည်။ \"အလုပ်ရှင်က ပတ်စပို့ သိမ်းထားသည်\" သို့မဟုတ် \"လစာမပေးပါ\" အကြောင်း မေးပါ။",
+      "ပတ်စပို့၊ အလုပ်လုပ်ခွင့်ကတ်၊ စာချုပ်နှင့် လစာစလစ်တို့၏ မိတ္တူများ သိမ်းထားပါ။"
+     ],
+     "warning": "ဤသည်မှာ ယေဘုယျအချက်အလက်ဖြစ်သည်။ အလုပ်လုပ်ခွင့်စည်းမျဉ်းများကို လူဝင်မှုကြီးကြပ်ရေးအာဏာပိုင်က သတ်မှတ်သဖြင့် ဥပဒေပုဒ်မ မကိုးကားထားပါ။ အရာရှိနှင့် အတည်ပြုပါ။"
+    }
+   }
+  },
+  {
+   "id": "complain",
+   "cites": [
+    "ea-69"
+   ],
+   "agencies": [
+    "jtksm",
+    "jtksbh",
+    "jtkswk",
+    "kesuma"
+   ],
+   "complaint": true,
+   "category": "general",
+   "followups": [
+    "unpaid_wages",
+    "dismissal",
+    "accident"
+   ],
+   "urgent": false,
+   "title": {
+    "ms": "Cara membuat aduan",
+    "en": "How to make a complaint",
+    "zh": "如何投诉",
+    "ta": "புகார் செய்வது எப்படி",
+    "bn": "কীভাবে অভিযোগ করবেন",
+    "ne": "उजुरी कसरी गर्ने",
+    "my": "တိုင်ကြားနည်း"
+   },
+   "keywords": {
+    "ms": [
+     "buat aduan",
+     "cara aduan",
+     "macam mana nak adu",
+     "nak adu",
+     "nak buat aduan",
+     "di mana nak adu",
+     "aduan majikan",
+     "mengadu",
+     "failkan aduan",
+     "hantar aduan",
+     "adu majikan",
+     "tolong saya",
+     "saya perlu bantuan",
+     "aduan"
+    ],
+    "en": [
+     "make a complaint",
+     "how to complain",
+     "file a complaint",
+     "lodge a complaint",
+     "where to complain",
+     "report my employer",
+     "complain about employer",
+     "need help",
+     "help me",
+     "complaint",
+     "complain"
+    ],
+    "zh": [
+     "怎么投诉",
+     "如何投诉",
+     "我要投诉",
+     "投诉",
+     "举报雇主",
+     "向谁投诉",
+     "我需要帮助",
+     "帮帮我"
+    ],
+    "ta": [
+     "புகார் செய்வது எப்படி",
+     "புகார் செய்ய",
+     "புகார்",
+     "முதலாளி மீது புகார்",
+     "எங்கே புகார்",
+     "உதவி வேண்டும்",
+     "எனக்கு உதவுங்கள்"
+    ],
+    "bn": [
+     "কীভাবে অভিযোগ",
+     "অভিযোগ করব",
+     "অভিযোগ",
+     "মালিকের বিরুদ্ধে অভিযোগ",
+     "কোথায় অভিযোগ",
+     "সাহায্য চাই",
+     "আমাকে সাহায্য করুন"
+    ],
+    "ne": [
+     "उजुरी कसरी",
+     "उजुरी गर्न",
+     "उजुरी",
+     "रोजगारदाता विरुद्ध उजुरी",
+     "कहाँ उजुरी",
+     "मद्दत चाहियो",
+     "मलाई मद्दत गर्नुहोस्"
+    ],
+    "my": [
+     "တိုင်ကြားနည်း",
+     "တိုင်ကြားချင်",
+     "တိုင်ကြား",
+     "အလုပ်ရှင်ကို တိုင်",
+     "ဘယ်မှာတိုင်ကြား",
+     "အကူအညီလိုပါတယ်",
+     "ကူညီပါ"
+    ]
+   },
+   "answer": {
+    "ms": {
+     "summary": "Anda boleh membuat aduan tentang gaji atau hak pekerjaan kepada Jabatan Tenaga Kerja. Ketua Pengarah boleh menyiasat dan membuat keputusan tentang pertikaian gaji dan bayaran lain yang kena dibayar kepada anda.",
+     "steps": [
+      "Kumpulkan bukti: kontrak, slip gaji, penyata bank, mesej, kad kerja, gambar.",
+      "Tulis ringkas apa masalah anda, siapa majikan anda, alamat tempat kerja dan tarikh penting.",
+      "Pergi ke pejabat Jabatan Tenaga Kerja yang terdekat (Semenanjung: JTKSM; Sabah: JTK Sabah; Sarawak: JTK Sarawak), atau gunakan laman aduan KESUMA.",
+      "Untuk bermula dengan pantas, tekan \"Buat aduan\" di bawah. Pembantu akan isikan borang untuk anda."
+     ],
+     "warning": "Dibuang kerja? Mesti dalam 60 hari. Kemalangan kerja? Hubungi JKKP dan PERKESO."
+    },
+    "en": {
+     "summary": "You can complain about wages or work rights to the Labour Department. The Director General can inquire into and decide disputes about wages and other payments due to you.",
+     "steps": [
+      "Collect proof: contract, payslips, bank statements, messages, work card, photos.",
+      "Write briefly what your problem is, who your employer is, the workplace address and the important dates.",
+      "Go to the nearest Labour Department office (Peninsular: JTKSM; Sabah: JTK Sabah; Sarawak: JTK Sarawak), or use the KESUMA complaint site.",
+      "To start quickly, press \"Make a complaint\" below. The assistant will fill in the form for you."
+     ],
+     "warning": "Dismissed? You must act within 60 days. Hurt at work? Contact DOSH and PERKESO."
+    },
+    "zh": {
+     "summary": "您可以就工资或工作权益向劳工局投诉。总监可以调查并裁决工资和其他应付给您的款项的纠纷。",
+     "steps": [
+      "收集证据：合约、工资单、银行记录、信息记录、工作证、照片。",
+      "简单写下您的问题、雇主是谁、工作地点地址和重要日期。",
+      "到最近的劳工局办事处（半岛：JTKSM；沙巴：JTK Sabah；砂拉越：JTK Sarawak），或使用KESUMA的投诉网站。",
+      "想快速开始，请按下面的“提出投诉”。助手会替您填写表格。"
+     ],
+     "warning": "被解雇？必须在60天内行动。工作受伤？请联系JKKP和PERKESO。"
+    },
+    "ta": {
+     "summary": "சம்பளம் அல்லது வேலை உரிமைகள் குறித்து தொழிலாளர் துறையிடம் புகார் செய்யலாம். சம்பளம் மற்றும் உங்களுக்குச் சேர வேண்டிய பிற கொடுப்பனவுகள் பற்றிய தகராறுகளைத் தலைமை இயக்குநர் விசாரித்து முடிவு செய்யலாம்.",
+     "steps": [
+      "ஆதாரங்களைச் சேகரியுங்கள்: ஒப்பந்தம், சம்பளச் சீட்டுகள், வங்கி அறிக்கைகள், செய்திகள், வேலை அட்டை, படங்கள்.",
+      "உங்கள் பிரச்சினை என்ன, முதலாளி யார், வேலை இடத்தின் முகவரி, முக்கியமான தேதிகள் ஆகியவற்றைச் சுருக்கமாக எழுதுங்கள்.",
+      "அருகிலுள்ள தொழிலாளர் துறை அலுவலகத்துக்குச் செல்லுங்கள் (தீபகற்பம்: JTKSM; சபா: JTK Sabah; சரவாக்: JTK Sarawak), அல்லது KESUMA புகார் இணையதளத்தைப் பயன்படுத்துங்கள்.",
+      "விரைவாகத் தொடங்க கீழே உள்ள \"புகார் செய்\" பொத்தானை அழுத்துங்கள். உதவியாளர் உங்களுக்காகப் படிவத்தை நிரப்புவார்."
+     ],
+     "warning": "வேலையிலிருந்து நீக்கப்பட்டீர்களா? 60 நாளுக்குள் செயல்பட வேண்டும். வேலையில் காயமா? JKKP, PERKESO-வைத் தொடர்புகொள்ளுங்கள்."
+    },
+    "bn": {
+     "summary": "মজুরি বা কাজের অধিকার নিয়ে আপনি শ্রম বিভাগে অভিযোগ করতে পারেন। মজুরি ও আপনার প্রাপ্য অন্যান্য অর্থ নিয়ে বিরোধ মহাপরিচালক তদন্ত করে সিদ্ধান্ত দিতে পারেন।",
+     "steps": [
+      "প্রমাণ জোগাড় করুন: চুক্তি, বেতনের স্লিপ, ব্যাংক স্টেটমেন্ট, মেসেজ, কাজের কার্ড, ছবি।",
+      "আপনার সমস্যা কী, মালিক কে, কাজের জায়গার ঠিকানা এবং গুরুত্বপূর্ণ তারিখ সংক্ষেপে লিখুন।",
+      "কাছের শ্রম বিভাগ অফিসে যান (উপদ্বীপ: JTKSM; সাবাহ: JTK Sabah; সারাওয়াক: JTK Sarawak), অথবা KESUMA-র অভিযোগ ওয়েবসাইট ব্যবহার করুন।",
+      "দ্রুত শুরু করতে নিচের \"অভিযোগ করুন\" চাপুন। সহকারী আপনার জন্য ফর্ম পূরণ করে দেবে।"
+     ],
+     "warning": "বরখাস্ত হয়েছেন? ৬০ দিনের মধ্যে ব্যবস্থা নিতে হবে। কাজে আঘাত পেয়েছেন? JKKP ও PERKESO-তে যোগাযোগ করুন।"
+    },
+    "ne": {
+     "summary": "तलब वा कामका अधिकारबारे तपाईं श्रम विभागमा उजुरी दिन सक्नुहुन्छ। तलब र तपाईंलाई तिर्नुपर्ने अन्य रकमबारेको विवादमा महानिर्देशकले जाँच गरेर निर्णय गर्न सक्छन्।",
+     "steps": [
+      "प्रमाण जम्मा गर्नुहोस्: सम्झौता, तलब पर्ची, बैंक स्टेटमेन्ट, म्यासेज, कामको कार्ड, फोटो।",
+      "तपाईंको समस्या के हो, रोजगारदाता को हो, कार्यस्थलको ठेगाना र महत्त्वपूर्ण मितिहरू छोटकरीमा लेख्नुहोस्।",
+      "नजिकको श्रम विभाग कार्यालयमा जानुहोस् (प्रायद्वीप: JTKSM; साबा: JTK Sabah; सारावाक: JTK Sarawak), वा KESUMA को उजुरी वेबसाइट प्रयोग गर्नुहोस्।",
+      "छिटो सुरु गर्न तलको \"उजुरी गर्नुहोस्\" थिच्नुहोस्। सहायकले तपाईंको लागि फारम भरिदिन्छ।"
+     ],
+     "warning": "बर्खास्त हुनुभयो? ६० दिनभित्र कारबाही गर्नुपर्छ। कामको क्रममा चोट लाग्यो? JKKP र PERKESO लाई सम्पर्क गर्नुहोस्।"
+    },
+    "my": {
+     "summary": "လုပ်ခလစာ သို့မဟုတ် အလုပ်သမားအခွင့်အရေးများအတွက် အလုပ်သမားဦးစီးဌာနသို့ တိုင်ကြားနိုင်သည်။ လုပ်ခလစာနှင့် သင့်အားပေးရန်ရှိသည့် အခြားငွေကြေးများနှင့်ပတ်သက်သည့် အငြင်းပွားမှုများကို ညွှန်ကြားရေးမှူးချုပ်က စုံစမ်း၍ ဆုံးဖြတ်နိုင်သည်။",
+     "steps": [
+      "သက်သေများ စုဆောင်းပါ- စာချုပ်၊ လစာစလစ်၊ ဘဏ်စာရင်း၊ မက်ဆေ့ချ်၊ အလုပ်ကတ်၊ ဓာတ်ပုံ။",
+      "သင့်ပြဿနာ၊ အလုပ်ရှင်၊ အလုပ်ခွင်လိပ်စာနှင့် အရေးကြီးရက်စွဲများကို အတိုချုပ်ရေးပါ။",
+      "အနီးဆုံး အလုပ်သမားဦးစီးဌာနရုံးသို့ သွားပါ (ကျွန်းဆွယ်- JTKSM; ဆာဘာ- JTK Sabah; ဆာရာဝက်- JTK Sarawak)၊ သို့မဟုတ် KESUMA တိုင်ကြားရေးဝက်ဘ်ဆိုက်ကို သုံးပါ။",
+      "မြန်မြန်စရန် အောက်ပါ \"တိုင်ကြားမည်\" ကို နှိပ်ပါ။ အကူအညီပေးသူက သင့်အတွက် ဖောင်ဖြည့်ပေးမည်။"
+     ],
+     "warning": "အလုပ်ထုတ်ခံရပြီလား။ ၆၀ ရက်အတွင်း ဆောင်ရွက်ရမည်။ အလုပ်ခွင်တွင် ဒဏ်ရာရခဲ့လျှင် JKKP နှင့် PERKESO ကို ဆက်သွယ်ပါ။"
+    }
+   }
+  }
+ ],
+ "gists": {
+  "pa-12-1-f": {
+   "ms": "Memegang pasport orang lain tanpa kuasa yang sah ialah kesalahan. Denda sehingga RM10,000 atau penjara sehingga 5 tahun, atau kedua-duanya.",
+   "en": "Having someone else's passport without lawful authority is an offence. Fine up to RM10,000, or prison up to 5 years, or both.",
+   "zh": "没有合法授权而持有他人的护照是犯罪。罚款最高10,000令吉，或监禁最高5年，或两者兼施。",
+   "ta": "சட்டப்பூர்வ அதிகாரம் இல்லாமல் வேறொருவரின் கடவுச்சீட்டை வைத்திருப்பது குற்றம். RM10,000 வரை அபராதம், அல்லது 5 ஆண்டுகள் வரை சிறை, அல்லது இரண்டும்.",
+   "bn": "আইনি ক্ষমতা ছাড়া অন্যের পাসপোর্ট রাখা অপরাধ। ১০,০০০ রিঙ্গিত পর্যন্ত জরিমানা, বা ৫ বছর পর্যন্ত জেল, বা দুটোই।",
+   "ne": "कानुनी अधिकार बिना अर्काको राहदानी राख्नु अपराध हो। १०,००० रिंगिटसम्म जरिवाना, वा ५ वर्षसम्म जेल, वा दुवै।",
+   "my": "တရားဝင်အခွင့်အာဏာမရှိဘဲ အခြားသူ၏ ပတ်စပို့ကို ကိုင်ထားခြင်းသည် ပြစ်မှုဖြစ်သည်။ ရင်းဂစ် ၁၀,၀၀၀ အထိ ဒဏ်ငွေ၊ သို့မဟုတ် ၅ နှစ်အထိ ထောင်ဒဏ်၊ သို့မဟုတ် နှစ်ခုလုံး။"
+  },
+  "ea-19": {
+   "ms": "Upah mesti dibayar selewat-lewatnya hari ke-7 selepas tamat tempoh upah.",
+   "en": "Wages must be paid by the 7th day after the end of the wage period.",
+   "zh": "工资必须在工资期结束后第7天之前支付。",
+   "ta": "சம்பளக் காலம் முடிந்த 7-ஆம் நாளுக்குள் சம்பளம் தர வேண்டும்.",
+   "bn": "মজুরির সময় শেষ হওয়ার পর ৭ম দিনের মধ্যে বেতন দিতে হবে।",
+   "ne": "तलब अवधि सकिएको ७औं दिनभित्र तलब दिनुपर्छ।",
+   "my": "လုပ်ခလစာကာလ ပြီးဆုံးပြီး ၇ ရက်မြောက်နေ့အထိ လစာပေးရမည်။"
+  },
+  "ea-20": {
+   "ms": "Upah yang belum dibayar mesti dibayar selewat-lewatnya pada hari kontrak berakhir.",
+   "en": "Unpaid wages must be paid by the day the contract ends.",
+   "zh": "未发的工资必须在合约结束当天之前付清。",
+   "ta": "கொடுக்கப்படாத சம்பளத்தை ஒப்பந்தம் முடியும் நாளுக்குள் தர வேண்டும்.",
+   "bn": "বকেয়া বেতন চুক্তি শেষ হওয়ার দিনের মধ্যে দিতে হবে।",
+   "ne": "बाँकी तलब सम्झौता सकिने दिनभित्र दिनुपर्छ।",
+   "my": "မပေးရသေးသော လစာကို စာချုပ်ပြီးဆုံးသည့်နေ့အထိ ပေးရမည်။"
+  },
+  "ea-24": {
+   "ms": "Potongan gaji hanya sah jika dibenarkan oleh Akta. Jumlah potongan sebulan tidak boleh melebihi 50% gaji bulan itu, kecuali kes tertentu.",
+   "en": "Wage deductions are lawful only if the Act allows them. All deductions in a month may not exceed 50% of that month's wages, except in certain cases.",
+   "zh": "只有法令允许的扣款才合法。一个月的扣款总额不可超过当月工资的50%，特定情况除外。",
+   "ta": "சட்டம் அனுமதிக்கும் பிடித்தங்கள் மட்டுமே சட்டப்பூர்வம். ஒரு மாதப் பிடித்தங்கள் மொத்தம் அந்த மாதச் சம்பளத்தின் 50%-ஐத் தாண்டக் கூடாது (சில நிலைகள் தவிர).",
+   "bn": "আইনে অনুমোদিত কর্তনই শুধু বৈধ। এক মাসের মোট কর্তন সেই মাসের বেতনের ৫০%-এর বেশি হতে পারে না (কিছু ক্ষেত্র ছাড়া)।",
+   "ne": "ऐनले अनुमति दिएको कटौती मात्र वैध हुन्छ। एक महिनाको कुल कटौती त्यस महिनाको तलबको ५०% भन्दा बढी हुनु हुँदैन (केही अवस्था बाहेक)।",
+   "my": "ဥပဒေက ခွင့်ပြုသော နှုတ်ယူမှုသာ တရားဝင်သည်။ တစ်လအတွင်း နှုတ်ယူမှုအားလုံးပေါင်း ထိုလ၏လစာ၏ ၅၀% ထက် မကျော်ရ (အချို့ကိစ္စမှလွဲ၍)။"
+  },
+  "ea-37": {
+   "ms": "Pekerja wanita berhak cuti bersalin sekurang-kurangnya 98 hari berturut-turut. Majikan tidak boleh menamatkan perkhidmatannya semasa cuti bersalin.",
+   "en": "A female employee is entitled to at least 98 consecutive days of maternity leave. The employer may not end her service during that leave.",
+   "zh": "女雇员有权享有至少连续98天的产假。雇主不可在产假期间终止她的服务。",
+   "ta": "பெண் ஊழியருக்கு குறைந்தது தொடர்ச்சியாக 98 நாள் மகப்பேறு விடுப்பு உண்டு. அந்த விடுப்பில் முதலாளி அவரது சேவையை முடிக்கக் கூடாது.",
+   "bn": "নারী কর্মী কমপক্ষে টানা ৯৮ দিনের মাতৃত্বকালীন ছুটির অধিকারী। ওই ছুটির সময় মালিক তার চাকরি শেষ করতে পারেন না।",
+   "ne": "महिला कर्मचारीले कम्तीमा लगातार ९८ दिनको प्रसूति बिदा पाउँछिन्। त्यस बिदाको बेला रोजगारदाताले उनको सेवा समाप्त गर्न पाउँदैन।",
+   "my": "အမျိုးသမီးဝန်ထမ်းသည် အနည်းဆုံး ဆက်တိုက် ၉၈ ရက် မီးဖွားခွင့်ရပိုင်ခွင့်ရှိသည်။ ထိုခွင့်အတွင်း အလုပ်ရှင်က သူမကို အလုပ်မထုတ်ရ။"
+  },
+  "ea-59": {
+   "ms": "Setiap pekerja berhak satu hari penuh rehat dalam seminggu.",
+   "en": "Every employee is entitled to one whole rest day a week.",
+   "zh": "每位雇员每周享有一整天休息日。",
+   "ta": "ஒவ்வொரு ஊழியருக்கும் வாரத்தில் ஒரு முழு ஓய்வு நாள் உண்டு.",
+   "bn": "প্রত্যেক কর্মী সপ্তাহে একটি পুরো দিন বিশ্রামের অধিকারী।",
+   "ne": "हरेक कर्मचारीले हप्तामा एक पूरा दिन आराम पाउँछ।",
+   "my": "အလုပ်သမားတိုင်း တစ်ပတ်လျှင် တစ်ရက်ပြည့် အနားယူခွင့်ရှိသည်။"
+  },
+  "ea-60": {
+   "ms": "Pekerja tidak boleh dipaksa bekerja pada hari rehat (kecuali kerja syif berterusan atau kecemasan). Jam melebihi waktu biasa pada hari rehat dibayar sekurang-kurangnya 2 kali kadar sejam.",
+   "en": "An employee cannot be forced to work on a rest day (except continuous shift work or an emergency). Hours beyond the normal hours on a rest day are paid at least 2 times the hourly rate.",
+   "zh": "不可强迫员工在休息日工作（连续轮班工作或紧急情况除外）。休息日超过正常工作时数的部分，工资至少是时薪的2倍。",
+   "ta": "ஓய்வு நாளில் ஊழியரைக் கட்டாயப்படுத்தி வேலை வாங்கக் கூடாது (தொடர் ஷிப்ட் வேலை அல்லது அவசர நிலை தவிர). ஓய்வு நாளில் சாதாரண நேரத்துக்கு மேற்பட்ட மணிநேரத்துக்கு மணிக் கூலியின் குறைந்தது 2 மடங்கு.",
+   "bn": "বিশ্রামের দিনে কর্মীকে কাজ করতে বাধ্য করা যায় না (ধারাবাহিক শিফট বা জরুরি অবস্থা ছাড়া)। বিশ্রামের দিনে সাধারণ সময়ের পরের ঘণ্টায় ঘণ্টা-মজুরির কমপক্ষে ২ গুণ।",
+   "ne": "आरामको दिनमा कर्मचारीलाई काम गर्न बाध्य पार्न पाइँदैन (निरन्तर शिफ्ट काम वा आपतकाल बाहेक)। आरामको दिनमा सामान्य समयभन्दा बढी घण्टाको लागि घण्टाको दरको कम्तीमा २ गुणा।",
+   "my": "ရက်လွတ်တွင် အလုပ်သမားကို အတင်းမခိုင်းရ (အဆက်မပြတ်အလှည့်ကျအလုပ် သို့မဟုတ် အရေးပေါ်မှလွဲ၍)။ ရက်လွတ်တွင် ပုံမှန်အချိန်ထက်ကျော်သည့်နာရီများကို တစ်နာရီလုပ်ခ၏ အနည်းဆုံး ၂ ဆ ပေးရမည်။"
+  },
+  "ea-60a": {
+   "ms": "Waktu bekerja biasa: tidak lebih 8 jam sehari dan 45 jam seminggu. Kerja lebih masa dibayar sekurang-kurangnya 1.5 kali kadar sejam.",
+   "en": "Normal hours: no more than 8 hours a day and 45 hours a week. Overtime is paid at least 1.5 times the hourly rate.",
+   "zh": "正常工作时间：每天不超过8小时，每周不超过45小时。加班费至少是时薪的1.5倍。",
+   "ta": "சாதாரண வேலை நேரம்: நாளுக்கு 8 மணி நேரம், வாரத்துக்கு 45 மணி நேரத்துக்கு மேல் இல்லை. மிகைநேரத்துக்கு மணிக் கூலியின் குறைந்தது 1.5 மடங்கு.",
+   "bn": "সাধারণ কাজের সময়: দিনে ৮ ঘণ্টা ও সপ্তাহে ৪৫ ঘণ্টার বেশি নয়। ওভারটাইমে ঘণ্টা-মজুরির কমপক্ষে ১.৫ গুণ।",
+   "ne": "सामान्य काम गर्ने समय: दिनमा ८ घण्टा र हप्तामा ४५ घण्टाभन्दा बढी हुँदैन। ओभरटाइममा घण्टाको दरको कम्तीमा १.५ गुणा।",
+   "my": "ပုံမှန်အလုပ်ချိန်- တစ်ရက်လျှင် ၈ နာရီ၊ တစ်ပတ်လျှင် ၄၅ နာရီထက် မပိုရ။ အချိန်ပိုကို တစ်နာရီလုပ်ခ၏ အနည်းဆုံး ၁.၅ ဆ ပေးရမည်။"
+  },
+  "ea-60d": {
+   "ms": "11 cuti umum bergaji setahun, termasuk 5 cuti wajib. Bekerja pada cuti bergaji: tambahan dua hari gaji; kerja lebih masa sekurang-kurangnya 3 kali kadar sejam.",
+   "en": "11 paid public holidays a year, including 5 fixed ones. Working on a paid holiday: two extra days' wages; overtime at least 3 times the hourly rate.",
+   "zh": "每年11天带薪公共假期，其中5天是固定的。在带薪假日工作：额外两天工资；加班至少是时薪的3倍。",
+   "ta": "ஆண்டுக்கு 11 சம்பளத்துடன் பொது விடுமுறை, அவற்றில் 5 நிலையானவை. சம்பள விடுமுறையில் வேலை: கூடுதலாக இரண்டு நாள் சம்பளம்; மிகைநேரம் மணிக் கூலியின் குறைந்தது 3 மடங்கு.",
+   "bn": "বছরে ১১টি বেতনসহ সরকারি ছুটি, এর মধ্যে ৫টি নির্দিষ্ট। বেতনসহ ছুটির দিনে কাজ: বাড়তি দুই দিনের মজুরি; ওভারটাইমে ঘণ্টা-মজুরির কমপক্ষে ৩ গুণ।",
+   "ne": "वर्षमा ११ वटा तलबसहितको सार्वजनिक बिदा, जसमा ५ निश्चित छन्। तलबसहितको बिदामा काम: थप दुई दिनको ज्याला; ओभरटाइममा घण्टाको दरको कम्तीमा ३ गुणा।",
+   "my": "တစ်နှစ်လျှင် လစာပါအများပြည်သူပိတ်ရက် ၁၁ ရက်၊ ပုံသေ ၅ ရက်ပါဝင်သည်။ လစာပါပိတ်ရက်တွင် အလုပ်လုပ်လျှင် နှစ်ရက်စာလုပ်ခ ထပ်ရမည်၊ အချိန်ပိုကို တစ်နာရီလုပ်ခ၏ အနည်းဆုံး ၃ ဆ။"
+  },
+  "ea-60e": {
+   "ms": "Cuti tahunan bergaji: 8 hari (kurang 2 tahun), 12 hari (2 hingga kurang 5 tahun), 16 hari (5 tahun atau lebih).",
+   "en": "Paid annual leave: 8 days (under 2 years), 12 days (2 to under 5 years), 16 days (5 years or more).",
+   "zh": "带薪年假：8天（不满2年）、12天（2年至不满5年）、16天（5年或以上）。",
+   "ta": "சம்பளத்துடன் ஆண்டு விடுப்பு: 8 நாள் (2 ஆண்டுக்குக் குறைவு), 12 நாள் (2 முதல் 5 ஆண்டுக்குக் குறைவு), 16 நாள் (5 ஆண்டு அல்லது மேல்).",
+   "bn": "বেতনসহ বার্ষিক ছুটি: ৮ দিন (২ বছরের কম), ১২ দিন (২ থেকে ৫ বছরের কম), ১৬ দিন (৫ বছর বা বেশি)।",
+   "ne": "तलबसहितको वार्षिक बिदा: ८ दिन (२ वर्षभन्दा कम), १२ दिन (२ देखि ५ वर्षभन्दा कम), १६ दिन (५ वर्ष वा बढी)।",
+   "my": "လစာပါနှစ်စဉ်ခွင့်- ၈ ရက် (၂ နှစ်အောက်)၊ ၁၂ ရက် (၂ နှစ်မှ ၅ နှစ်အောက်)၊ ၁၆ ရက် (၅ နှစ်နှင့်အထက်)။"
+  },
+  "ea-60f": {
+   "ms": "Cuti sakit bergaji: 14, 18 atau 22 hari setahun mengikut tempoh perkhidmatan; sehingga 60 hari jika dimasukkan ke hospital. Beritahu majikan dalam 48 jam.",
+   "en": "Paid sick leave: 14, 18 or 22 days a year depending on length of service; up to 60 days if hospitalised. Tell your employer within 48 hours.",
+   "zh": "带薪病假：依服务年资每年14、18或22天；住院最多60天。须在48小时内通知雇主。",
+   "ta": "சம்பளத்துடன் நோய் விடுப்பு: சேவைக் காலத்துக்கு ஏற்ப ஆண்டுக்கு 14, 18 அல்லது 22 நாள்; மருத்துவமனையில் அனுமதித்தால் 60 நாள் வரை. 48 மணி நேரத்துக்குள் முதலாளிக்குத் தெரிவியுங்கள்.",
+   "bn": "বেতনসহ অসুস্থতার ছুটি: চাকরির মেয়াদ অনুযায়ী বছরে ১৪, ১৮ বা ২২ দিন; হাসপাতালে ভর্তি হলে ৬০ দিন পর্যন্ত। ৪৮ ঘণ্টার মধ্যে মালিককে জানান।",
+   "ne": "तलबसहितको बिरामी बिदा: सेवा अवधि अनुसार वर्षमा १४, १८ वा २२ दिन; अस्पताल भर्ना भए ६० दिनसम्म। ४८ घण्टाभित्र रोजगारदातालाई जानकारी दिनुहोस्।",
+   "my": "လစာပါဝေဒနာခွင့်- လုပ်သက်အလိုက် တစ်နှစ်လျှင် ၁၄၊ ၁၈ သို့မဟုတ် ၂၂ ရက်၊ ဆေးရုံတင်လျှင် ၆၀ ရက်အထိ။ ၄၈ နာရီအတွင်း အလုပ်ရှင်ကို အကြောင်းကြားပါ။"
+  },
+  "ea-60fa": {
+   "ms": "Pekerja lelaki yang berkahwin berhak cuti paterniti bergaji 7 hari berturut-turut bagi setiap kelahiran.",
+   "en": "A married male employee is entitled to 7 consecutive days of paid paternity leave for each birth.",
+   "zh": "已婚男雇员每次妻子生产有权享有连续7天带薪陪产假。",
+   "ta": "திருமணமான ஆண் ஊழியருக்கு ஒவ்வொரு பிரசவத்துக்கும் தொடர்ச்சியாக 7 நாள் சம்பளத்துடன் தந்தையர் விடுப்பு உண்டு.",
+   "bn": "বিবাহিত পুরুষ কর্মী প্রতিটি সন্তান জন্মের জন্য টানা ৭ দিনের বেতনসহ পিতৃত্বকালীন ছুটির অধিকারী।",
+   "ne": "विवाहित पुरुष कर्मचारीले हरेक जन्मको लागि लगातार ७ दिनको तलबसहितको पितृत्व बिदा पाउँछ।",
+   "my": "အိမ်ထောင်ရှိ အမျိုးသားဝန်ထမ်းသည် ကလေးမွေးတစ်ကြိမ်လျှင် ဆက်တိုက် ၇ ရက် လစာပါ ဖခင်ခွင့်ရပိုင်ခွင့်ရှိသည်။"
+  },
+  "ea-12": {
+   "ms": "Kedua-dua pihak boleh menamatkan kontrak dengan notis bertulis. Jika kontrak tidak menyatakan: 4, 6 atau 8 minggu mengikut tempoh perkhidmatan.",
+   "en": "Either side can end the contract with written notice. If the contract says nothing: 4, 6 or 8 weeks depending on length of service.",
+   "zh": "任何一方都可以用书面通知终止合约。如果合约没有规定：依服务年资为4、6或8周。",
+   "ta": "இரு தரப்பும் எழுத்து மூல அறிவிப்புடன் ஒப்பந்தத்தை முடிக்கலாம். ஒப்பந்தத்தில் இல்லையெனில்: சேவைக் காலத்துக்கு ஏற்ப 4, 6 அல்லது 8 வாரம்.",
+   "bn": "দুই পক্ষই লিখিত নোটিশ দিয়ে চুক্তি শেষ করতে পারে। চুক্তিতে না থাকলে: চাকরির মেয়াদ অনুযায়ী ৪, ৬ বা ৮ সপ্তাহ।",
+   "ne": "दुवै पक्षले लिखित सूचना दिएर सम्झौता समाप्त गर्न सक्छन्। सम्झौतामा नलेखिएको भए: सेवा अवधि अनुसार ४, ६ वा ८ हप्ता।",
+   "my": "နှစ်ဖက်စလုံးက စာဖြင့်အကြောင်းကြားပြီး စာချုပ်ကို အဆုံးသတ်နိုင်သည်။ စာချုပ်တွင်မပါလျှင်- လုပ်သက်အလိုက် ၄၊ ၆ သို့မဟုတ် ၈ ပတ်။"
+  },
+  "ea-69": {
+   "ms": "Ketua Pengarah boleh menyiasat dan memutuskan pertikaian tentang gaji atau bayaran tunai lain yang kena dibayar kepada pekerja, dan memerintahkan majikan membayar.",
+   "en": "The Director General can inquire into and decide disputes about wages or other cash payments owed to an employee, and order the employer to pay.",
+   "zh": "总监可以调查并裁决员工应得工资或其他现金款项的纠纷，并命令雇主支付。",
+   "ta": "ஊழியருக்குச் சேர வேண்டிய சம்பளம் அல்லது பிற பணக் கொடுப்பனவுகள் பற்றிய தகராறுகளைத் தலைமை இயக்குநர் விசாரித்து முடிவு செய்து, முதலாளி பணம் தர உத்தரவிடலாம்.",
+   "bn": "কর্মীর প্রাপ্য বেতন বা অন্য নগদ অর্থ নিয়ে বিরোধ মহাপরিচালক তদন্ত করে সিদ্ধান্ত দিতে এবং মালিককে টাকা দিতে আদেশ দিতে পারেন।",
+   "ne": "कर्मचारीले पाउनुपर्ने तलब वा अन्य नगद भुक्तानीबारेको विवादमा महानिर्देशकले जाँच गरी निर्णय गर्न र रोजगारदातालाई तिर्न आदेश दिन सक्छन्।",
+   "my": "အလုပ်သမားရထိုက်သော လုပ်ခလစာ သို့မဟုတ် အခြားငွေသားပေးချေမှုဆိုင်ရာ အငြင်းပွားမှုများကို ညွှန်ကြားရေးမှူးချုပ်က စုံစမ်း၍ ဆုံးဖြတ်ကာ အလုပ်ရှင်ကို ပေးချေရန် အမိန့်ပေးနိုင်သည်။"
+  },
+  "ea-81b": {
+   "ms": "Majikan mesti menyiasat aduan gangguan seksual. Jika enggan, mesti beritahu anda secara bertulis dalam 30 hari. Anda boleh rujuk kepada Ketua Pengarah.",
+   "en": "The employer must inquire into a sexual harassment complaint. If it refuses, it must tell you in writing within 30 days. You can refer the matter to the Director General.",
+   "zh": "雇主必须调查性骚扰投诉。如果拒绝，必须在30天内书面通知您。您可以把这件事交给总监。",
+   "ta": "பாலியல் தொல்லைப் புகாரை முதலாளி விசாரிக்க வேண்டும். மறுத்தால் 30 நாளுக்குள் எழுத்து மூலம் தெரிவிக்க வேண்டும். தலைமை இயக்குநரிடம் கொண்டு செல்லலாம்.",
+   "bn": "যৌন হয়রানির অভিযোগ মালিককে তদন্ত করতে হবে। অস্বীকার করলে ৩০ দিনের মধ্যে লিখিতভাবে জানাতে হবে। আপনি মহাপরিচালকের কাছে পাঠাতে পারেন।",
+   "ne": "यौन उत्पीडनको उजुरी रोजगारदाताले छानबिन गर्नुपर्छ। अस्वीकार गरे ३० दिनभित्र लिखित जानकारी दिनुपर्छ। तपाईं महानिर्देशकसमक्ष लैजान सक्नुहुन्छ।",
+   "my": "လိင်ပိုင်းဆိုင်ရာနှောင့်ယှက်မှုတိုင်ကြားချက်ကို အလုပ်ရှင်က စုံစမ်းရမည်။ ငြင်းဆန်လျှင် ရက် ၃၀ အတွင်း စာဖြင့်အကြောင်းကြားရမည်။ ညွှန်ကြားရေးမှူးချုပ်ထံ တင်နိုင်သည်။"
+  },
+  "ea-90b": {
+   "ms": "Majikan yang mengugut, menipu atau memaksa pekerja bekerja dan menghalangnya pergi melakukan kesalahan. Denda sehingga RM100,000 atau penjara sehingga 2 tahun, atau kedua-duanya.",
+   "en": "An employer who threatens, deceives or forces a worker to work and stops the worker leaving commits an offence. Fine up to RM100,000, or prison up to 2 years, or both.",
+   "zh": "雇主威胁、欺骗或强迫员工工作并阻止其离开，属于犯罪。罚款最高100,000令吉，或监禁最高2年，或两者兼施。",
+   "ta": "தொழிலாளியை மிரட்டி, ஏமாற்றி அல்லது கட்டாயப்படுத்தி வேலை வாங்கி, வெளியேற விடாமல் தடுக்கும் முதலாளி குற்றம் செய்கிறார். RM100,000 வரை அபராதம், அல்லது 2 ஆண்டுகள் வரை சிறை, அல்லது இரண்டும்.",
+   "bn": "যে মালিক হুমকি, প্রতারণা বা জোর করে কর্মীকে কাজ করান এবং যেতে বাধা দেন, তিনি অপরাধ করেন। ১,০০,০০০ রিঙ্গিত পর্যন্ত জরিমানা, বা ২ বছর পর্যন্ত জেল, বা দুটোই।",
+   "ne": "धम्की, ठगी वा जबरजस्तीले कामदारलाई काम लगाई जान रोक्ने रोजगारदाताले अपराध गर्छ। १,००,००० रिंगिटसम्म जरिवाना, वा २ वर्षसम्म जेल, वा दुवै।",
+   "my": "အလုပ်သမားကို ခြိမ်းခြောက်၍၊ လိမ်၍ သို့မဟုတ် အတင်းခိုင်း၍ ထွက်မသွားစေရန် တားဆီးသော အလုပ်ရှင်သည် ပြစ်မှုကျူးလွန်သည်။ ရင်းဂစ် ၁၀၀,၀၀၀ အထိ ဒဏ်ငွေ၊ သို့မဟုတ် ၂ နှစ်အထိ ထောင်ဒဏ်၊ သို့မဟုတ် နှစ်ခုလုံး။"
+  },
+  "ea-91": {
+   "ms": "Majikan yang tidak membayar gaji dalam masa yang ditetapkan, atau membuat potongan yang tidak dibenarkan, melakukan kesalahan.",
+   "en": "An employer who does not pay wages in time, or makes deductions the Act does not allow, commits an offence.",
+   "zh": "雇主不按时支付工资，或做出法令不允许的扣款，属于犯罪。",
+   "ta": "நேரத்துக்குள் சம்பளம் தராத அல்லது சட்டம் அனுமதிக்காத பிடித்தம் செய்யும் முதலாளி குற்றம் செய்கிறார்.",
+   "bn": "যে মালিক সময়মতো বেতন দেন না বা আইনে অনুমোদিত নয় এমন কর্তন করেন, তিনি অপরাধ করেন।",
+   "ne": "समयमा तलब नदिने वा ऐनले अनुमति नदिएको कटौती गर्ने रोजगारदाताले अपराध गर्छ।",
+   "my": "လုပ်ခလစာကို အချိန်မီမပေးသော သို့မဟုတ် ဥပဒေက မခွင့်ပြုသော နှုတ်ယူမှုပြုလုပ်သော အလုပ်ရှင်သည် ပြစ်မှုကျူးလွန်သည်။"
+  },
+  "mwo-5": {
+   "ms": "Gaji minimum: RM1,700 sebulan atau RM8.72 sejam. Terpakai kepada semua majikan sejak 1 Ogos 2025 (majikan 5 pekerja atau lebih sejak 1 Februari 2025).",
+   "en": "Minimum wage: RM1,700 a month or RM8.72 an hour. It applies to all employers since 1 August 2025 (employers with 5 or more employees since 1 February 2025).",
+   "zh": "最低工资：每月1,700令吉或每小时8.72令吉。自2025年8月1日起适用于所有雇主（有5名或以上员工的雇主自2025年2月1日起）。",
+   "ta": "குறைந்தபட்ச ஊதியம்: மாதம் RM1,700 அல்லது மணிக்கு RM8.72. 2025 ஆகஸ்ட் 1 முதல் எல்லா முதலாளிகளுக்கும் (5 அல்லது அதற்கு மேற்பட்ட ஊழியர்கள் உள்ள முதலாளிகளுக்கு 2025 பிப்ரவரி 1 முதல்).",
+   "bn": "ন্যূনতম মজুরি: মাসে ১,৭০০ রিঙ্গিত বা ঘণ্টায় ৮.৭২ রিঙ্গিত। ১ আগস্ট ২০২৫ থেকে সব মালিকের জন্য (৫ বা বেশি কর্মী থাকলে ১ ফেব্রুয়ারি ২০২৫ থেকে)।",
+   "ne": "न्यूनतम तलब: महिनाको १,७०० रिंगिट वा घण्टाको ८.७२ रिंगिट। १ अगस्ट २०२५ देखि सबै रोजगारदातालाई (५ वा बढी कर्मचारी भएकालाई १ फेब्रुअरी २०२५ देखि)।",
+   "my": "အနည်းဆုံးလုပ်ခလစာ- တစ်လလျှင် ရင်းဂစ် ၁,၇၀၀ သို့မဟုတ် တစ်နာရီလျှင် ရင်းဂစ် ၈.၇၂။ ၂၀၂၅ ဩဂုတ် ၁ မှစ၍ အလုပ်ရှင်အားလုံးနှင့် သက်ဆိုင်သည် (ဝန်ထမ်း ၅ ဦးနှင့်အထက်ရှိသော အလုပ်ရှင်များအတွက် ၂၀၂၅ ဖေဖော်ဝါရီ ၁ မှ)။"
+  },
+  "ira-20": {
+   "ms": "Jika dibuang kerja tanpa sebab yang adil, anda boleh membuat representasi bertulis kepada Ketua Pengarah Perhubungan Perusahaan supaya dikembalikan bekerja, dalam masa 60 hari.",
+   "en": "If you are dismissed without just cause or excuse, you can make written representations to the Director General for Industrial Relations to be reinstated, within 60 days.",
+   "zh": "如果被无正当理由解雇，您可以在60天内向劳资关系总监提交书面陈述，要求复职。",
+   "ta": "நியாயமான காரணம் இல்லாமல் நீக்கப்பட்டால், 60 நாளுக்குள் மீண்டும் வேலையில் சேர்க்கும்படி தொழில் உறவுத் தலைமை இயக்குநருக்கு எழுத்து மூலம் கோரலாம்.",
+   "bn": "ন্যায্য কারণ ছাড়া বরখাস্ত হলে ৬০ দিনের মধ্যে চাকরিতে ফেরার জন্য শিল্প সম্পর্ক মহাপরিচালকের কাছে লিখিত আবেদন করতে পারেন।",
+   "ne": "उचित कारण बिना बर्खास्त भए ६० दिनभित्र पुनः काममा फर्काउन औद्योगिक सम्बन्ध महानिर्देशकलाई लिखित निवेदन दिन सक्नुहुन्छ।",
+   "my": "မျှတသောအကြောင်းမရှိဘဲ အလုပ်ထုတ်ခံရလျှင် ၆၀ ရက်အတွင်း အလုပ်ပြန်ရရန် အလုပ်သမားဆက်ဆံရေးညွှန်ကြားရေးမှူးချုပ်ထံ စာဖြင့်လျှောက်ထားနိုင်သည်။"
+  },
+  "osha-32": {
+   "ms": "Majikan mesti memberitahu pejabat keselamatan dan kesihatan pekerjaan yang terdekat tentang kemalangan di tempat kerja.",
+   "en": "The employer must notify the nearest occupational safety and health office of an accident at the place of work.",
+   "zh": "雇主必须向最近的职业安全与卫生办事处通报工作场所发生的意外。",
+   "ta": "வேலை இடத்தில் நடந்த விபத்தை அருகிலுள்ள தொழில் பாதுகாப்பு, சுகாதார அலுவலகத்துக்கு முதலாளி தெரிவிக்க வேண்டும்.",
+   "bn": "কর্মক্ষেত্রে দুর্ঘটনার কথা মালিককে কাছের পেশাগত নিরাপত্তা ও স্বাস্থ্য অফিসে জানাতে হবে।",
+   "ne": "कार्यस्थलमा भएको दुर्घटनाको बारेमा रोजगारदाताले नजिकको पेसागत सुरक्षा तथा स्वास्थ्य कार्यालयलाई जानकारी दिनुपर्छ।",
+   "my": "အလုပ်ခွင်တွင် မတော်တဆထိခိုက်မှုဖြစ်လျှင် အလုပ်ရှင်က အနီးဆုံး လုပ်ငန်းခွင်ဘေးကင်းလုံခြုံရေးနှင့်ကျန်းမာရေးရုံးသို့ အကြောင်းကြားရမည်။"
+  },
+  "nadopod-5": {
+   "ms": "Jika berlaku kematian, kecederaan serius (lebih 4 hari tidak boleh bekerja) atau kejadian berbahaya, majikan mesti memberitahu JKKP dengan serta-merta dan menghantar laporan dalam 7 hari.",
+   "en": "If there is a death, a serious injury (more than 4 days off work) or a dangerous occurrence, the employer must notify DOSH at once and send a report within 7 days.",
+   "zh": "如发生死亡、严重伤害（超过4天无法工作）或危险事故，雇主必须立即通报JKKP，并在7天内提交报告。",
+   "ta": "மரணம், கடுமையான காயம் (4 நாளுக்கு மேல் வேலை செய்ய இயலாமை) அல்லது ஆபத்தான நிகழ்வு ஏற்பட்டால், முதலாளி உடனே JKKP-க்குத் தெரிவித்து 7 நாளுக்குள் அறிக்கை அனுப்ப வேண்டும்.",
+   "bn": "মৃত্যু, গুরুতর আঘাত (৪ দিনের বেশি কাজ করতে না পারা) বা বিপজ্জনক ঘটনা ঘটলে মালিককে অবিলম্বে JKKP-কে জানাতে এবং ৭ দিনের মধ্যে রিপোর্ট পাঠাতে হবে।",
+   "ne": "मृत्यु, गम्भीर चोट (४ दिनभन्दा बढी काम गर्न नसक्ने) वा खतरनाक घटना भए रोजगारदाताले तुरुन्तै JKKP लाई जानकारी दिनुपर्छ र ७ दिनभित्र प्रतिवेदन पठाउनुपर्छ।",
+   "my": "သေဆုံးမှု၊ ပြင်းထန်သောဒဏ်ရာ (၄ ရက်ထက်ပို၍ အလုပ်မလုပ်နိုင်) သို့မဟုတ် အန္တရာယ်ရှိသည့်ဖြစ်ရပ်ဖြစ်လျှင် အလုပ်ရှင်က JKKP သို့ ချက်ချင်းအကြောင်းကြားပြီး ၇ ရက်အတွင်း အစီရင်ခံစာပို့ရမည်။"
+  },
+  "essa-5": {
+   "ms": "Semua pekerja dalam industri yang dilindungi akta ini mesti diinsuranskan dengan PERKESO, tanpa mengira jumlah gaji.",
+   "en": "All employees in industries covered by the Act must be insured with PERKESO, whatever their wages.",
+   "zh": "受该法令涵盖行业的所有雇员，不论工资多少，都必须向PERKESO投保。",
+   "ta": "இந்தச் சட்டம் உள்ளடக்கும் தொழில்களின் எல்லா ஊழியர்களும் சம்பளம் எவ்வளவு என்றாலும் PERKESO-வில் காப்பீடு செய்யப்பட வேண்டும்.",
+   "bn": "এই আইনের আওতাভুক্ত শিল্পের সব কর্মীকে বেতন যাই হোক PERKESO-তে বিমা করাতে হবে।",
+   "ne": "यो ऐनले समेटेका उद्योगका सबै कर्मचारी, तलब जतिसुकै भए पनि, PERKESO मा बीमा गरिएका हुनुपर्छ।",
+   "my": "ဤဥပဒေလွှမ်းခြုံသည့် လုပ်ငန်းများရှိ ဝန်ထမ်းအားလုံးကို လစာမည်မျှဖြစ်စေ PERKESO တွင် အာမခံထားရမည်။"
+  },
+  "essa-15": {
+   "ms": "Faedah PERKESO termasuk bayaran berkala untuk hilang upaya akibat kecederaan kerja dan rawatan perubatan.",
+   "en": "PERKESO benefits include regular payments for disablement from a work injury, and medical treatment.",
+   "zh": "PERKESO福利包括因工伤致残的定期给付和医疗。",
+   "ta": "PERKESO நன்மைகளில் வேலைக் காயத்தால் ஏற்படும் இயலாமைக்கான தொடர் கொடுப்பனவும் மருத்துவ சிகிச்சையும் அடங்கும்.",
+   "bn": "PERKESO-র সুবিধার মধ্যে কাজের আঘাতে অক্ষমতার জন্য নিয়মিত অর্থ এবং চিকিৎসা আছে।",
+   "ne": "PERKESO का सुविधामा कामको चोटले भएको अशक्तताको लागि नियमित भुक्तानी र उपचार पर्छन्।",
+   "my": "PERKESO အကျိုးခံစားခွင့်တွင် အလုပ်ခွင်ထိခိုက်မှုကြောင့် မသန်စွမ်းလျှင် ပုံမှန်ပေးချေငွေနှင့် ဆေးကုသမှုတို့ ပါဝင်သည်။"
+  },
+  "essa-53": {
+   "ms": "Majikan tidak boleh membuang kerja atau menghukum pekerja semasa dia menerima faedah hilang upaya sementara.",
+   "en": "An employer may not dismiss or punish an employee while the employee receives temporary disablement benefit.",
+   "zh": "雇员领取暂时伤残津贴期间，雇主不可解雇或处罚该雇员。",
+   "ta": "தற்காலிக இயலாமை நன்மை பெறும் ஊழியரை முதலாளி நீக்கவோ தண்டிக்கவோ கூடாது.",
+   "bn": "সাময়িক অক্ষমতার সুবিধা পাওয়ার সময় মালিক কর্মীকে বরখাস্ত বা শাস্তি দিতে পারেন না।",
+   "ne": "अस्थायी अशक्तताको सुविधा पाइरहेको बेला रोजगारदाताले कर्मचारीलाई बर्खास्त वा दण्ड गर्न पाउँदैन।",
+   "my": "ယာယီမသန်စွမ်းအကျိုးခံစားခွင့် ရနေစဉ် အလုပ်သမားကို အလုပ်ရှင်က အလုပ်မထုတ်ရ၊ အပြစ်မပေးရ။"
+  },
+  "eisa-29": {
+   "ms": "Tuntutan SIP yang dibuat selepas 60 hari dari tarikh kehilangan pekerjaan akan ditolak.",
+   "en": "An EIS claim made more than 60 days after the date of losing the job will be rejected.",
+   "zh": "失业日期起60天后提出的就业保险申请将被拒绝。",
+   "ta": "வேலை இழந்த தேதியிலிருந்து 60 நாளுக்குப் பிறகு செய்யும் SIP கோரிக்கை நிராகரிக்கப்படும்.",
+   "bn": "চাকরি হারানোর তারিখের ৬০ দিন পরে করা SIP দাবি বাতিল হবে।",
+   "ne": "जागिर गुमाएको मितिले ६० दिनपछि गरिएको SIP दाबी अस्वीकार हुन्छ।",
+   "my": "အလုပ်ဆုံးရှုံးသည့်ရက်မှ ၆၀ ရက်ကျော်၍ တောင်းခံသော SIP တောင်းဆိုမှုကို ပယ်ချမည်။"
+  },
+  "eisa-30": {
+   "ms": "Kehilangan pekerjaan berlaku jika kontrak ditamatkan atas sebab selain peletakan jawatan sukarela, tamat kontrak, persetujuan bersama, kerja siap, persaraan atau salah laku.",
+   "en": "Loss of employment occurs when the contract ends for a reason other than voluntary resignation, contract expiry, mutual consent, completed work, retirement or misconduct.",
+   "zh": "除自愿辞职、合约期满、双方同意、工作完成、退休或不当行为外，因其他原因终止合约，即算失业。",
+   "ta": "தானாக ராஜினாமா, ஒப்பந்தக் காலாவதி, பரஸ்பர ஒப்புதல், வேலை முடிவு, ஓய்வு, தவறான நடத்தை தவிர வேறு காரணத்தால் ஒப்பந்தம் முடிந்தால் வேலை இழப்பு.",
+   "bn": "স্বেচ্ছায় পদত্যাগ, চুক্তির মেয়াদ শেষ, পারস্পরিক সম্মতি, কাজ শেষ, অবসর বা অসদাচরণ ছাড়া অন্য কারণে চুক্তি শেষ হলে চাকরি হারানো ধরা হয়।",
+   "ne": "स्वेच्छिक राजीनामा, सम्झौता अवधि सकिनु, आपसी सहमति, काम सकिनु, अवकाश वा दुर्व्यवहार बाहेक अन्य कारणले सम्झौता समाप्त भए जागिर गुमाएको मानिन्छ।",
+   "my": "ဆန္ဒအလျောက်နုတ်ထွက်ခြင်း၊ စာချုပ်သက်တမ်းကုန်ခြင်း၊ အပြန်အလှန်သဘောတူညီခြင်း၊ အလုပ်ပြီးစီးခြင်း၊ အနားယူခြင်း၊ အပြုအမူမကောင်းခြင်းမှလွဲ၍ အခြားအကြောင်းကြောင့် စာချုပ်ပြီးဆုံးလျှင် အလုပ်ဆုံးရှုံးသည်ဟု သတ်မှတ်သည်။"
+  },
+  "eisa-34": {
+   "ms": "Anda berhak kepada elaun mencari kerja selepas tuntutan diluluskan. Anda tidak boleh bekerja semasa menerimanya, dan mesti memberitahu PERKESO dalam 7 hari jika dapat kerja.",
+   "en": "You are entitled to a job search allowance once the claim is approved. You may not work while receiving it, and you must tell PERKESO within 7 days if you get a job.",
+   "zh": "申请获批后，您有权领取找工作津贴。领取期间不可以工作，找到工作必须在7天内通知PERKESO。",
+   "ta": "கோரிக்கை அனுமதிக்கப்பட்ட பின் வேலை தேடும் படி பெற உங்களுக்கு உரிமை உண்டு. அதைப் பெறும்போது வேலை செய்யக் கூடாது; வேலை கிடைத்தால் 7 நாளுக்குள் PERKESO-வுக்குத் தெரிவிக்க வேண்டும்.",
+   "bn": "দাবি অনুমোদনের পর আপনি চাকরি খোঁজার ভাতা পাওয়ার অধিকারী। ভাতা পাওয়ার সময় কাজ করা যাবে না, আর কাজ পেলে ৭ দিনের মধ্যে PERKESO-কে জানাতে হবে।",
+   "ne": "दाबी स्वीकृत भएपछि जागिर खोज्ने भत्ता पाउने अधिकार हुन्छ। भत्ता पाउँदा काम गर्न पाइँदैन, र काम पाए ७ दिनभित्र PERKESO लाई जानकारी दिनुपर्छ।",
+   "my": "တောင်းခံမှု အတည်ပြုပြီးနောက် အလုပ်ရှာဖွေရေးစရိတ်ရပိုင်ခွင့်ရှိသည်။ ရနေစဉ် အလုပ်မလုပ်ရ၊ အလုပ်ရလျှင် ၇ ရက်အတွင်း PERKESO ကို အကြောင်းကြားရမည်။"
+  },
+  "gwa-2-gigworker": {
+   "ms": "Pekerja gig ialah individu warganegara atau pemastautin tetap Malaysia yang membuat perjanjian perkhidmatan dengan platform atau entiti kontrak dan menerima pendapatan.",
+   "en": "A gig worker is an individual who is a Malaysian citizen or permanent resident, has a service agreement with a platform or contracting entity, and receives earnings.",
+   "zh": "零工工作者是指与平台或合约实体签订服务协议并领取收入的马来西亚公民或永久居民个人。",
+   "ta": "கிக் தொழிலாளர் என்பவர் தளம் அல்லது ஒப்பந்த நிறுவனத்துடன் சேவை ஒப்பந்தம் செய்து வருமானம் பெறும் மலேசியக் குடிமகன் அல்லது நிரந்தரவாசி.",
+   "bn": "গিগ কর্মী হলেন মালয়েশিয়ার নাগরিক বা স্থায়ী বাসিন্দা, যিনি প্ল্যাটফর্ম বা চুক্তিবদ্ধ সংস্থার সঙ্গে সেবা চুক্তি করেন এবং আয় পান।",
+   "ne": "गिग कामदार भनेको मलेसियाको नागरिक वा स्थायी बासिन्दा हो, जसले प्लेटफर्म वा सम्झौता गर्ने संस्थासँग सेवा सम्झौता गरेको र आम्दानी पाउने गर्छ।",
+   "my": "Gig အလုပ်သမားဆိုသည်မှာ ပလက်ဖောင်း သို့မဟုတ် စာချုပ်ချုပ်ဆိုသည့်အဖွဲ့အစည်းနှင့် ဝန်ဆောင်မှုစာချုပ်ချုပ်ပြီး ဝင်ငွေရသော မလေးရှားနိုင်ငံသား သို့မဟုတ် အမြဲတမ်းနေထိုင်သူ ဖြစ်သည်။"
+  },
+  "gwa-8": {
+   "ms": "Pekerja gig berhak dimaklumkan terma dan kadar pendapatan, dibayar tepat pada masa, dirunding jika terma berubah, tidak ditamatkan tanpa sebab yang adil, dan mendapat mekanisme penyelesaian pertikaian.",
+   "en": "A gig worker has the right to be told the terms and rate of earnings, to be paid on time, to be consulted on changes, not to be ended without just cause, and to have a dispute resolution process.",
+   "zh": "零工工作者有权知道条款和收入费率、准时获得付款、在条款变更时被咨询、不被无正当理由终止，并有争议解决机制。",
+   "ta": "கிக் தொழிலாளருக்கு விதிமுறைகளும் வருமான விகிதமும் தெரிவிக்கப்படவும், நேரத்துக்குப் பணம் பெறவும், மாற்றங்களில் ஆலோசிக்கப்படவும், நியாயமான காரணமின்றி நிறுத்தப்படாமல் இருக்கவும், தகராறு தீர்வு நடைமுறை பெறவும் உரிமை உண்டு.",
+   "bn": "গিগ কর্মীর অধিকার আছে শর্ত ও আয়ের হার জানার, সময়মতো টাকা পাওয়ার, পরিবর্তনে পরামর্শ পাওয়ার, ন্যায্য কারণ ছাড়া বাদ না পড়ার এবং বিরোধ নিষ্পত্তির ব্যবস্থা পাওয়ার।",
+   "ne": "गिग कामदारलाई सर्त र आम्दानीको दर थाहा पाउने, समयमै भुक्तानी पाउने, परिवर्तनमा परामर्श पाउने, उचित कारण बिना नहटाइने र विवाद समाधान प्रक्रिया पाउने अधिकार छ।",
+   "my": "Gig အလုပ်သမားသည် စည်းကမ်းချက်နှင့် ဝင်ငွေနှုန်းကို သိခွင့်၊ အချိန်မှန်ငွေရခွင့်၊ ပြောင်းလဲမှုတွင် ဆွေးနွေးခံရခွင့်၊ မျှတသောအကြောင်းမရှိဘဲ မရပ်စဲခံရခွင့်နှင့် အငြင်းပွားမှုဖြေရှင်းနည်းရခွင့်ရှိသည်။"
+  },
+  "gwa-14": {
+   "ms": "Platform boleh menyahaktifkan akaun hanya jika mengikut perjanjian atau ada salah laku. Ia mesti memberitahu anda, memberi peluang didengar dan memberi penjelasan bertulis.",
+   "en": "A platform may deactivate an account only if the agreement allows it or there is misconduct. It must notify you, let you be heard and give a written explanation.",
+   "zh": "平台只有在协议允许或出现不当行为时才可停用账号。必须通知您、给您陈述的机会并提供书面解释。",
+   "ta": "ஒப்பந்தம் அனுமதித்தால் அல்லது தவறான நடத்தை இருந்தால் மட்டுமே தளம் கணக்கை முடக்கலாம். உங்களுக்குத் தெரிவித்து, கருத்தைக் கேட்கும் வாய்ப்பளித்து எழுத்து மூல விளக்கம் தர வேண்டும்.",
+   "bn": "চুক্তিতে অনুমতি থাকলে বা অসদাচরণ হলেই প্ল্যাটফর্ম অ্যাকাউন্ট বন্ধ করতে পারে। আপনাকে জানাতে, কথা বলার সুযোগ দিতে এবং লিখিত ব্যাখ্যা দিতে হবে।",
+   "ne": "सम्झौताले अनुमति दिएमा वा दुर्व्यवहार भएमा मात्र प्लेटफर्मले खाता बन्द गर्न सक्छ। तपाईंलाई जानकारी दिनुपर्छ, सुन्ने मौका दिनुपर्छ र लिखित स्पष्टीकरण दिनुपर्छ।",
+   "my": "သဘောတူစာချုပ်က ခွင့်ပြုလျှင် သို့မဟုတ် အပြုအမူမကောင်းမှုရှိလျှင်သာ ပလက်ဖောင်းက အကောင့်ပိတ်နိုင်သည်။ သင့်ကို အကြောင်းကြားရမည်၊ ပြောခွင့်ပေးရမည်နှင့် စာဖြင့်ရှင်းလင်းချက်ပေးရမည်။"
+  },
+  "gwa-33": {
+   "ms": "Tribunal Pekerja Gig mendengar dan memutuskan pertikaian yang dirujuk oleh Pendamai atau Menteri, dan boleh memberi award yang adil.",
+   "en": "The Gig Workers Tribunal hears and decides disputes referred to it by the Conciliator or the Minister, and can make a fair award.",
+   "zh": "零工工作者法庭审理并裁决由调解员或部长转介的争议，并可做出公平的裁决。",
+   "ta": "கிக் தொழிலாளர் தீர்ப்பாயம், சமரசர் அல்லது அமைச்சர் அனுப்பும் தகராறுகளை விசாரித்து முடிவு செய்து, நியாயமான தீர்ப்பு வழங்கலாம்.",
+   "bn": "গিগ কর্মী ট্রাইব্যুনাল মধ্যস্থতাকারী বা মন্ত্রীর পাঠানো বিরোধ শুনে সিদ্ধান্ত দেয় এবং ন্যায্য রায় দিতে পারে।",
+   "ne": "गिग कामदार न्यायाधिकरणले मेलमिलापकर्ता वा मन्त्रीले पठाएको विवाद सुनेर निर्णय गर्छ र उचित फैसला दिन सक्छ।",
+   "my": "Gig အလုပ်သမားခုံရုံးသည် ညှိနှိုင်းရေးဆောင် သို့မဟုတ် ဝန်ကြီးမှ လွှဲပို့သည့် အငြင်းပွားမှုများကို ကြားနာ၍ ဆုံးဖြတ်ပြီး မျှတသော ဆုံးဖြတ်ချက်ချနိုင်သည်။"
+  },
+  "gwa-82": {
+   "ms": "Pekerja gig berhak supaya caruman keselamatan sosial ditolak daripada pendapatannya dan dibayar oleh platform kepada PERKESO.",
+   "en": "A gig worker has the right to have social security contributions deducted from earnings and paid by the platform to PERKESO.",
+   "zh": "零工工作者有权让社会保险缴费从收入中扣除，并由平台缴付给PERKESO。",
+   "ta": "கிக் தொழிலாளரின் வருமானத்திலிருந்து சமூகப் பாதுகாப்புப் பங்களிப்பு பிடிக்கப்பட்டு தளம் அதை PERKESO-வுக்குச் செலுத்த உரிமை உண்டு.",
+   "bn": "গিগ কর্মীর আয় থেকে সামাজিক নিরাপত্তা চাঁদা কেটে প্ল্যাটফর্ম কর্তৃক PERKESO-তে দেওয়ার অধিকার আছে।",
+   "ne": "गिग कामदारको आम्दानीबाट सामाजिक सुरक्षा योगदान कटाएर प्लेटफर्मले PERKESO मा तिर्ने अधिकार छ।",
+   "my": "Gig အလုပ်သမားသည် ဝင်ငွေမှ လူမှုဖူလုံရေးထည့်ဝင်ငွေ နှုတ်ယူ၍ ပလက်ဖောင်းက PERKESO သို့ ပေးသွင်းစေခွင့်ရှိသည်။"
+  },
+  "emshaa-24d": {
+   "ms": "Penginapan untuk pekerja mesti diperakukan dengan Perakuan Penginapan.",
+   "en": "Accommodation for employees must be certified with a Certificate for Accommodation.",
+   "zh": "为员工提供的住宿必须持有住宿证书。",
+   "ta": "ஊழியர்களுக்கான தங்குமிடம் தங்குமிடச் சான்றிதழ் பெற்றிருக்க வேண்டும்.",
+   "bn": "কর্মীদের থাকার জায়গার জন্য আবাসন সনদ থাকতে হবে।",
+   "ne": "कर्मचारीको बसोबासको लागि बसोबास प्रमाणपत्र हुनुपर्छ।",
+   "my": "အလုပ်သမားများအတွက် နေစရာသည် နေထိုင်ခွင့်လက်မှတ် ရှိရမည်။"
+  },
+  "emshaa-24f": {
+   "ms": "Penginapan pekerja mesti mematuhi standard minimum di bawah Akta dan peraturannya.",
+   "en": "Employee accommodation must meet the minimum standards under the Act and its regulations.",
+   "zh": "员工住宿必须符合法令及其条例规定的最低标准。",
+   "ta": "ஊழியர் தங்குமிடம் சட்டம் மற்றும் அதன் விதிமுறைகளின் குறைந்தபட்சத் தரத்தை எட்ட வேண்டும்.",
+   "bn": "কর্মীদের থাকার জায়গা আইন ও তার বিধির ন্যূনতম মান পূরণ করতে হবে।",
+   "ne": "कर्मचारीको बसोबासले ऐन र यसका नियमको न्यूनतम मापदण्ड पूरा गर्नुपर्छ।",
+   "my": "အလုပ်သမားနေစရာသည် ဥပဒေနှင့် စည်းမျဉ်းများပါ အနည်းဆုံးစံနှုန်းနှင့် ကိုက်ညီရမည်။"
+  },
+  "emshaa-24g": {
+   "ms": "Majikan boleh memungut sewa penginapan melalui potongan gaji, tertakluk kepada syarat yang ditetapkan Menteri.",
+   "en": "An employer may collect accommodation rent through wage deductions, subject to the conditions set by the Minister.",
+   "zh": "雇主可以通过扣工资来收取住宿租金，但须符合部长订定的条件。",
+   "ta": "அமைச்சர் நிர்ணயிக்கும் நிபந்தனைகளுக்கு உட்பட்டு, தங்குமிட வாடகையை சம்பளப் பிடித்தம் மூலம் முதலாளி வசூலிக்கலாம்.",
+   "bn": "মন্ত্রীর নির্ধারিত শর্ত সাপেক্ষে মালিক বেতন কর্তনের মাধ্যমে থাকার ভাড়া নিতে পারেন।",
+   "ne": "मन्त्रीले तोकेका सर्त अनुसार रोजगारदाताले तलब कटौती मार्फत बस्ने भाडा लिन सक्छ।",
+   "my": "ဝန်ကြီးသတ်မှတ်သည့် စည်းကမ်းချက်များနှင့်အညီ အလုပ်ရှင်က လစာနှုတ်ယူခြင်းဖြင့် နေစရာလခကောက်ခံနိုင်သည်။"
+  }
+ }
+}

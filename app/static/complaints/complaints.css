@@ -1,0 +1,126 @@
+.cmp { padding-bottom: 20px; max-width: 1200px; }
+.cmp > * + * { margin-top: 20px; }
+.cmp > .kai-stepper { margin-bottom: 0; }
+.cmp > .kai-demo-bar { margin-bottom: 0; }
+
+/* Step 1 */
+.cmp-big { min-height: 120px; font-size: 19px; line-height: 1.45; }
+.cmp-actions { display: flex; gap: 10px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+.cmp-lang { width: auto; min-width: 140px; max-width: 180px; min-height: 44px; }
+.cmp-mic { min-height: 44px; }
+.cmp-go { min-height: 48px; padding: 11px 30px; font-size: 18px; }
+.cmp-chips { margin-top: 14px; }
+.cmp-progress { margin-top: 16px; }
+.cmp-progress li { color: var(--kai-muted); }
+.cmp-progress li.ok { color: var(--kai-text); }
+.cmp-progress li.ok::before { background: var(--kai-green); content: "\2713"; }
+.cmp-progress li b { color: var(--kai-navy); }
+.cmp-progress li.ok::before { content: none; }
+.cmp-progress li .kai-tick { position: absolute; left: 0; top: 1px; width: 26px; height: 26px; padding: 5px; box-sizing: border-box; border-radius: 50%; background: var(--kai-green); color: #fff; }
+
+/* Routing chips: the chosen agency lights, the rest dim */
+.cmp-route { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.cmp-route .kai-chip { cursor: default; min-height: 36px; }
+.cmp-route.picked .kai-chip { opacity: .4; }
+.cmp-route.picked .kai-chip.lit { opacity: 1; background: var(--kai-navy); color: #fff; border-color: var(--kai-navy); }
+.kai-motion .cmp-route .kai-chip { transition: opacity var(--kai-t3) var(--kai-ease), background-color var(--kai-t3) var(--kai-ease), color var(--kai-t3) var(--kai-ease), border-color var(--kai-t3) var(--kai-ease); }
+
+/* Step 2: summary card */
+.cmp-top { border-top: 4px solid var(--kai-red); }
+.cmp-top-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.cmp-top h3 { margin: 6px 0 4px; font-size: 24px; }
+.cmp-reason { margin: 0 0 12px; color: var(--kai-muted); }
+.cmp-urgline { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 14px; }
+.cmp-urgline span.t { padding-top: 2px; }
+.kai-badge.big { font-size: 15px; padding: 5px 14px; white-space: nowrap; }
+.cmp-top .kai-stats { margin-bottom: 14px; }
+.cmp-stat-sm b { font-size: 22px; }
+.cmp-meta { display: grid; gap: 5px; font-size: 15px; }
+.cmp-meta a { color: var(--kai-blue); word-break: break-word; }
+.cmp-top .kai-more > div { padding-top: 0; }
+
+/* Step 2: columns */
+.cmp-cols { align-items: start; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.cmp-legend { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 6px; }
+.cmp-legend .kai-chip { cursor: default; font-size: 13px; }
+.cmp-lg-ai { background: #F3FBF5; border-color: #8CCB9F; color: var(--kai-green); }
+.cmp-lg-need { background: #FFFBE6; border-color: #E9D56B; color: #7A5B00; }
+.cmp-form form { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; margin-top: 6px; }
+.cmp-form .kai-field { margin-bottom: 12px; min-width: 0; }
+.cmp-form .kai-field.full { grid-column: 1 / -1; }
+.cmp-form h4 { grid-column: 1 / -1; margin: 12px 0 8px; color: var(--kai-red-dark); font-size: 16px; border-bottom: 2px solid var(--kai-line); padding-bottom: 4px; }
+.cmp-form h4:first-child { margin-top: 4px; }
+.cmp-form .kai-input, .cmp-form .kai-select, .cmp-form .kai-textarea { padding: 9px 10px; font-size: 15px; min-height: 44px; width: 100%; }
+.cmp-form .kai-textarea { min-height: 70px; }
+.cmp-form .manual { background: #FFFBE6; border-color: #E9D56B; }
+.cmp-form .kai-label span.req { color: var(--kai-red); }
+.cmp-need { display: inline-block; margin-left: 6px; background: #FFF3C4; color: #7A5B00; border-radius: 999px; padding: 1px 8px; font-size: 12px; font-weight: 700; vertical-align: middle; }
+.cmp-submit { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+.cmp-send { min-height: 48px; padding: 11px 30px; font-size: 18px; }
+.cmp-send:not(:disabled) { box-shadow: 0 4px 14px rgba(200, 14, 47, .3); }
+.cmp-proto { margin: 12px 0 0; }
+
+/* Documents */
+.cmp-docs-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.cmp-docs-head h3 { margin: 0; }
+.cmp-count { font-weight: 700; color: var(--kai-green); }
+.cmp-doc { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 10px 0; border-top: 1px solid var(--kai-line); align-items: center; }
+.cmp-doc .nm { font-weight: 600; }
+.cmp-doc .why { grid-column: 1 / -1; color: var(--kai-muted); font-size: 14px; }
+.cmp-doc .kai-drop { flex-direction: row; padding: 9px 14px; min-height: 44px; font-size: 14px; font-weight: 600; max-width: 190px; overflow: hidden; }
+.cmp-doc .kai-drop span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cmp-doc.has .nm::before { content: "\2713 "; color: var(--kai-green); }
+.cmp-doc .kai-drop .kai-tick { color: var(--kai-green); width: 1.2em; height: 1.2em; }
+.cmp-docbar { height: 6px; background: var(--kai-line); border-radius: 99px; overflow: hidden; margin: 8px 0 2px; }
+.cmp-docbar i { display: block; height: 100%; background: var(--kai-green); transform-origin: left; transform: scaleX(var(--p, 0)); }
+.kai-motion .cmp-docbar i { transition: transform var(--kai-t3) var(--kai-ease); }
+
+/* Submit busy state (loading shimmer runs only while busy) */
+.cmp-send.busy { position: relative; overflow: hidden; }
+.cmp-send.busy::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .35) 50%, transparent 70%); transform: translateX(-100%); }
+.kai-motion .cmp-send.busy::after { animation: cmp-sweep 1s linear infinite; }
+@keyframes cmp-sweep { to { transform: translateX(100%); } }
+
+/* Timeline line fills down to the current step */
+.cmp-success .kai-timeline { position: relative; }
+.cmp-success .kai-timeline::before { content: ""; position: absolute; left: -3px; top: 0; width: 3px; height: var(--fill, 0px); background: var(--kai-green); transform-origin: top; }
+.kai-motion .cmp-success .kai-timeline.fill::before, .kai-motion .cmp-check .kai-timeline.fill::before { animation: cmp-fill var(--kai-t4) var(--kai-ease) both; }
+.cmp-check .kai-timeline { position: relative; }
+.cmp-check .kai-timeline::before { content: ""; position: absolute; left: -3px; top: 0; width: 3px; height: var(--fill, 0px); background: var(--kai-green); transform-origin: top; }
+@keyframes cmp-fill { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+
+/* Summary */
+.cmp-sum-text { margin: 0 0 10px; line-height: 1.5; }
+.cmp-summary-actions { margin-top: 12px; }
+
+/* Step 3 */
+.cmp-success { border-top: 4px solid var(--kai-green); }
+.cmp-refbox { text-align: center; padding: 6px 0 10px; }
+.cmp-refbox .ok { color: var(--kai-green); font-weight: 700; }
+.cmp-refbox .num { font-size: 36px; font-weight: 800; color: var(--kai-red); letter-spacing: .03em; word-break: break-all; margin: 4px 0 10px; }
+.cmp-refbox .kai-btn { min-height: 44px; }
+.cmp-refbox .num.kai-roll { display: flex; justify-content: center; }
+.cmp-success .tags { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-bottom: 12px; }
+.cmp-success .kai-timeline { max-width: 640px; margin: 14px auto 0; }
+.cmp-success .kai-note { max-width: 640px; margin: 0 auto; }
+.cmp-success .cmp-msg { text-align: center; margin: 12px 0 0; }
+.cmp-success .again { text-align: center; margin-top: 14px; }
+
+.cmp-checkrow { display: flex; gap: 10px; flex-wrap: wrap; }
+.cmp-ref { max-width: 280px; text-transform: uppercase; min-height: 44px; }
+.cmp-check .kai-btn { min-height: 44px; }
+.cmp-foot { text-align: center; }
+
+@media (max-width: 900px) { .cmp-cols { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .cmp-form form { grid-template-columns: 1fr; }
+  .cmp-doc { grid-template-columns: 1fr; }
+  .cmp-doc .kai-drop { max-width: none; }
+  .cmp-refbox .num { font-size: 24px; }
+  .cmp-big { font-size: 17px; }
+  .cmp-go { margin-left: auto; }
+  .cmp-top h3 { font-size: 20px; }
+  .cmp-ref { max-width: none; flex: 1 1 100%; }
+  .cmp .kai-stepper li { font-size: 13px; }
+  .cmp-send { width: 100%; justify-content: center; }
+}

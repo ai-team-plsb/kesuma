@@ -1,0 +1,93 @@
+<link rel="stylesheet" href="/ai/warning/warning.css">
+<div class="kai-hero">
+  <div class="kai-wrap">
+    <div class="kai-crumbs"><a href="/">Laman Utama</a> &rsaquo; <a href="/kesuma-ai">KESUMA AI</a> &rsaquo; Amaran Awal</div>
+    <h1>Amaran Awal <span class="kai-proto">Prototaip</span></h1>
+    <p>AI mengesan titik panas daripada aduan, kemalangan dan sentimen awam, dan menyenaraikan tempat kerja untuk diperiksa JTK dan JKKP.</p>
+  </div>
+</div>
+
+<div class="kai-wrap wr" id="wr">
+  <div class="wr-bar kai-row">
+    <span class="wr-internal">&#128274; Dalaman, untuk pegawai KESUMA</span>
+    <span class="wr-synth">Data sintetik untuk demo</span>
+  </div>
+
+  <div class="kai-card wr-filters">
+    <div class="wr-filters-grid">
+      <label class="kai-field"><span class="kai-label">Tempoh</span>
+        <select class="kai-select" id="f-days"><option value="7">7 hari</option><option value="14" selected>14 hari</option><option value="30">30 hari</option><option value="60">60 hari</option><option value="90">90 hari</option></select></label>
+      <label class="kai-field"><span class="kai-label">Negeri</span><select class="kai-select" id="f-state"><option value="">Semua negeri</option></select></label>
+      <label class="kai-field"><span class="kai-label">Sektor</span><select class="kai-select" id="f-sector"><option value="">Semua sektor</option></select></label>
+      <label class="kai-field"><span class="kai-label">Agensi</span>
+        <select class="kai-select" id="f-agency"><option value="">Semua agensi</option><option value="jtk">JTK</option><option value="jkkp">JKKP</option><option value="perkeso">PERKESO</option></select></label>
+      <div class="kai-field wr-reset"><button class="kai-btn ghost" id="f-reset" type="button">Set semula</button></div>
+    </div>
+  </div>
+
+
+  <div class="wr-kpis kai-stats pending" id="wr-kpis" aria-label="Petunjuk utama" aria-live="polite"></div>
+
+  <div class="wr-main">
+    <div class="kai-card wr-mapcard">
+      <div class="wr-maphead">
+        <h2>Peta amaran mengikut negeri</h2>
+        <div class="wr-legend" aria-label="Petunjuk warna"><span><i class="lv-tinggi"></i>Tinggi</span><span><i class="lv-sederhana"></i>Sederhana</span><span><i class="lv-pantau"></i>Pantau</span><span><i class="lv-normal"></i>Normal</span><span class="wr-legend-dot"><i class="dot"></i>Titik panas</span><span class="wr-legend-dot"><i class="dot fl"></i>Petunjuk buruh paksa</span></div>
+      </div>
+      <div class="wr-map" id="wr-map"><div class="wr-tip" id="wr-tip" hidden></div></div>
+      <div class="wr-chips kai-scroll-x" id="wr-chips"></div>
+      <p class="kai-muted wr-credit">Sempadan negeri: <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a> (Runfola et al., CC BY 4.0; lapisan MYS ADM1 berlesen ODbL, data OpenStreetMap). Peta dipermudahkan; Sabah dan Sarawak digerakkan ke barat daya supaya padat. Klik negeri untuk menapis.</p>
+    </div>
+
+    <div class="wr-side">
+      <section class="wr-banner" id="wr-banner" aria-live="polite" hidden>
+        <div class="wr-banner-top"><span class="wr-banner-ico" aria-hidden="true">&#9888;</span><span class="kai-badge high" id="wr-banner-sev">Tinggi</span> <span class="kai-badge info" id="wr-banner-new" hidden>baru</span><span class="kai-spacer"></span><span class="wr-banner-lbl">Amaran utama</span></div>
+        <p class="wr-banner-ms" id="wr-banner-ms"></p>
+        <p class="wr-banner-en" id="wr-banner-en"></p>
+        <div class="wr-banner-meta" id="wr-banner-meta"></div>
+        <button class="kai-btn navy" id="wr-banner-open" type="button" hidden>Lihat butiran</button>
+      </section>
+      <div class="kai-card wr-feedcard">
+        <div class="kai-row"><h3>Amaran lain</h3><span class="kai-spacer"></span><span class="kai-badge info" id="wr-feed-count"></span></div>
+        <div class="wr-feed" id="wr-feed" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="kai-card wr-trends">
+    <h2>Trend 13 minggu terakhir</h2>
+    <div class="wr-charts">
+      <div><h3>Aduan mingguan</h3><div class="wr-chart"><canvas id="ch-complaints" aria-label="Carta aduan mingguan" role="img"></canvas></div></div>
+      <div><h3>Kemalangan mingguan (JKKP)</h3><div class="wr-chart"><canvas id="ch-accidents" aria-label="Carta kemalangan mingguan" role="img"></canvas></div></div>
+      <div><h3>Hantaran awam negatif</h3><div class="wr-chart"><canvas id="ch-sentiment" aria-label="Carta sentimen negatif" role="img"></canvas></div><p class="kai-muted wr-chart-note" id="wr-sent-note"></p></div>
+    </div>
+  </div>
+
+  <div class="kai-card accent wr-rankcard" id="wr-rank">
+    <div class="kai-row"><h2>Senarai pemeriksaan disyorkan</h2></div>
+    <p class="kai-muted wr-rank-method" id="wr-rank-method"></p>
+    <div class="kai-tabs" role="tablist"><button role="tab" class="on" data-tab="jtk" type="button">JTK (buruh)</button><button role="tab" data-tab="jkkp" type="button">JKKP (keselamatan)</button></div>
+    <div class="wr-table-wrap"><table class="kai-table wr-table" id="wr-table"><thead><tr><th>#</th><th>Tempat kerja</th><th>Skor risiko</th><th>Sebab utama</th><th></th></tr></thead><tbody></tbody></table></div>
+    <div class="wr-rank-foot"><button class="kai-btn ghost" id="wr-rank-all" type="button" hidden></button></div>
+    <div class="wr-draft" id="wr-draft" hidden>
+      <div class="kai-row"><h3>Draf arahan pemeriksaan</h3><span class="kai-spacer"></span>
+        <button class="kai-btn ghost small" id="wr-draft-copy" type="button">Salin</button><button class="kai-btn ghost small" id="wr-draft-close" type="button">Tutup</button></div>
+      <pre id="wr-draft-text"></pre>
+      <p class="kai-note warn">Draf dijana oleh sistem untuk prototaip ini sahaja. Ia perlu disemak dan diluluskan oleh pegawai sebelum digunakan.</p>
+    </div>
+  </div>
+
+  <div class="kai-note wr-sources">
+    <strong>Data sintetik untuk demo.</strong> Semua majikan, individu, aduan, kemalangan dan hantaran di skrin ini adalah rekaan. Aduan sebenar daripada Aduan Pintar ditandakan <span class="kai-badge info">baru</span>.
+    Petunjuk buruh paksa mengikut <a href="https://www.ilo.org/sites/default/files/2025-11/ILO%20Indicators%20of%20Forced%20Labour%202025.pdf" target="_blank" rel="noopener">11 petunjuk ILO (edisi semakan 2025)</a>. Satu petunjuk tidak mengesahkan buruh paksa; ia menandakan risiko untuk disiasat.
+  </div>
+</div>
+
+<div class="wr-overlay" id="wr-overlay" hidden></div>
+<aside class="wr-drawer" id="wr-drawer" role="dialog" aria-modal="true" aria-labelledby="wr-d-title" hidden>
+  <div class="wr-drawer-head"><h2 id="wr-d-title">Butiran amaran</h2><button class="kai-btn ghost small" id="wr-d-close" type="button" aria-label="Tutup">Tutup &#10005;</button></div>
+  <div class="wr-drawer-body" id="wr-d-body"></div>
+</aside>
+
+<script src="/ai/vendor/chart.umd.min.js" defer></script>
+<script src="/ai/warning/warning.js" defer></script>

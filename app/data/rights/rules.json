@@ -1,0 +1,179 @@
+{
+  "_note": "Rules for Semak Hak Saya. Every figure has a 'basis' id pointing at the legal source below. Verified 2026-12-07 against the texts named in 'read_copy'. Do not change a number without re-checking the source.",
+  "verified_on": "2026-12-07",
+  "basis": {
+    "ea_apply": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.1(2); Jadual Pertama perenggan 1 dan 1A (Perintah Pindaan Jadual Pertama 2022, P.U.(A) 262/2022)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf",
+      "note": "Teks AGC seperti pada 1 Jan 2023. Terpakai di Semenanjung Malaysia dan Wilayah Persekutuan Labuan sahaja."
+    },
+    "ea_overtime": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.60A(3) (kerja lebih masa), s.60(3) (hari rehat), s.60D(3) (cuti umum), Jadual Pertama perenggan 1A",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_hours": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.60A(1) (45 jam seminggu, 8 jam sehari)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_rate": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.60I(1A) (gaji bulanan dibahagi 26 = kadar biasa sehari; dibahagi jam kerja biasa = kadar sejam)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_annual": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.60E(1) (cuti tahunan)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_sick": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.60F(1) (cuti sakit dan cuti sakit dimasukkan ke hospital)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_maternity": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.37(1)(d) dan s.37(2) (cuti bersalin 98 hari berturut-turut)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_paternity": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.60FA (cuti paterniti 7 hari berturut-turut)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_notice": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "s.12(2) (notis penamatan jika kontrak tidak menyatakan)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://registrar.utm.my/governan/wp-content/uploads/sites/411/2026/11/Akta-Kerja-1955-Akta-265.pdf"
+    },
+    "ea_domestic": {
+      "act": "Akta Kerja 1955 [Akta 265]", "section": "Jadual Pertama perenggan 2(5) (pekerja domestik): s.12, 14, 16, 22, 58A, 60, 60A-60F, 60FA, 60I, 61 dan 64 tidak terpakai",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://www.legal500.com/intelligence/malaysia/employment-and-hr/employment-amendment-of-first-schedule-order-2022"
+    },
+    "mw_order": {
+      "act": "Perintah Gaji Minimum 2024 [P.U.(A) 376/2024]", "section": "perenggan 3 (RM1,700 sebulan, RM8.72 sejam, mulai 1 Feb 2025), perenggan 5 (majikan kurang 5 pekerja, mulai 1 Ogos 2025), perenggan 2 (pekerja domestik dikecualikan)",
+      "url": "https://amcham.com.my/wp-content/uploads/PUA-376.pdf",
+      "read_copy": "https://amcham.com.my/wp-content/uploads/PUA-376.pdf",
+      "note": "Warta Kerajaan Persekutuan 4 Dis 2024 (salinan AGC). Portal rasmi: https://gajiminimum.mohr.gov.my/"
+    },
+    "mw_2027": {
+      "act": "Bajet 2027 (belum diwartakan)", "section": "Cadangan gaji minimum RM2,000 mulai Jun 2027",
+      "url": "https://theedgemalaysia.com/node/821240",
+      "read_copy": "https://theedgemalaysia.com/node/821240",
+      "note": "Pengumuman kerajaan 9 Okt 2026. Belum ada Perintah Gaji Minimum baharu yang diwartakan pada tarikh semakan."
+    },
+    "ira_s20": {
+      "act": "Akta Perhubungan Perusahaan 1967 [Akta 177]", "section": "s.20(1) dan s.20(1a) (representasi dalam 60 hari selepas dibuang kerja)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://lawplayer.com/my/article/act-177/s-20"
+    },
+    "eis_scope": {
+      "act": "Akta Sistem Insurans Pekerjaan 2017 [Akta 800]", "section": "s.2 dan Jadual Pertama (siapa tidak dilindungi: bawah 18 atau 60 tahun ke atas, penjawat awam, pekerja pihak berkuasa tempatan/badan berkanun, pekerja asing kecuali yang dikecualikan)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://lawplayer.com/my/article/act-800/sch-1"
+    },
+    "eis_benefit": {
+      "act": "Akta Sistem Insurans Pekerjaan 2017 [Akta 800]", "section": "s.3 (faedah), Jadual Ketiga (kadar), Jadual Keempat (syarat caruman)",
+      "url": "https://lom.agc.gov.my/principal.php?type=updated&lang=BI",
+      "read_copy": "https://lawplayer.com/my/article/act-800/sch-3",
+      "note": "Teks AGC seperti pada 1 Nov 2021; kadar dan siling gaji boleh dipinda. Sahkan dengan PERKESO sebelum membuat tuntutan."
+    },
+    "gig_def": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872]", "section": "s.2 (takrif pekerja gig, entiti kontrak, penyedia platform) dan Jadual",
+      "url": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf"
+    },
+    "gig_force": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872]", "section": "s.1(2) (tarikh mula berkuat kuasa ditetapkan melalui warta); berkuat kuasa penuh 31 Mac 2026",
+      "url": "https://theedgemalaysia.com/node/798059",
+      "read_copy": "https://theedgemalaysia.com/node/798059"
+    },
+    "gig_rights": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872]", "section": "s.3, 5, 8, 9, 10 (hak pekerja gig, perjanjian perkhidmatan, larangan ke atas entiti kontrak)",
+      "url": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf"
+    },
+    "gig_earnings": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872]", "section": "s.11 (bayaran dalam 7 hari), s.12 (potongan), s.13 (slip pendapatan)",
+      "url": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf"
+    },
+    "gig_deactivation": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872]", "section": "s.14 (penyahaktifan akaun oleh penyedia platform)",
+      "url": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf"
+    },
+    "gig_social": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872] dan Akta Skim Keselamatan Sosial Pekerjaan Sendiri 2017 [Akta 789]", "section": "s.81-83 dan s.94 Akta 872 (platform mendaftar, memotong dan mencarum kepada PERKESO)",
+      "url": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf"
+    },
+    "gig_rate_1_25": {
+      "act": "Pelaksanaan Akta 872 (kenyataan Menteri Sumber Manusia, 31 Mac 2026)", "section": "potongan PERKESO 1.25% bagi setiap kerja, tidak termasuk tip dan insentif",
+      "url": "https://theedgemalaysia.com/node/798059",
+      "read_copy": "https://theedgemalaysia.com/node/798059",
+      "note": "Sumber berita. Sahkan kadar dan faedah di https://www.perkeso.gov.my/"
+    },
+    "gig_dispute": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872]", "section": "s.17-19 (aduan dalaman 30 hari, Pendamai JPPM), s.33 dan s.35-36 (Tribunal), s.42 (award), s.44 (rayuan 14 hari)",
+      "url": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf"
+    },
+    "gig_tpg": {
+      "act": "Tribunal Pekerja Gig (laman rasmi KESUMA)", "section": "Soalan Lazim: aduan melalui Pendamai JPPM, bukan terus ke tribunal; peguam tidak dibenarkan",
+      "url": "https://www.mohr.gov.my/tpg/",
+      "read_copy": "https://www.mohr.gov.my/tpg/"
+    },
+    "gig_income": {
+      "act": "Akta Pekerja Gig 2025 [Akta 872], Bahagian VI (Majlis Perundingan)", "section": "s.46-50 (Majlis mengesyor kadar; Menteri membuat perintah). Majlis MyGiG bermula 1 Apr 2026",
+      "url": "https://theedgemalaysia.com/node/798059",
+      "read_copy": "https://theedgemalaysia.com/node/798059"
+    },
+    "gig_eaduan": {
+      "act": "Laman Akta Pekerja Gig 2025 (KESUMA)", "section": "eAduan Gig",
+      "url": "https://www.mohr.gov.my/aktapekerjagig2025/",
+      "read_copy": "https://www.mohr.gov.my/aktapekerjagig2025/"
+    },
+    "sksp": {
+      "act": "Akta Skim Keselamatan Sosial Pekerjaan Sendiri 2017 [Akta 789]", "section": "Skim Keselamatan Sosial Pekerjaan Sendiri (SKSPS) ditadbir PERKESO",
+      "url": "https://www.perkeso.gov.my/",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "note": "Akta 789 dinamakan dalam s.83(b) Akta 872. Syarat pendaftaran dan faedah: PERKESO."
+    },
+    "labour_sabah_sarawak": {
+      "act": "Ordinan Buruh Sabah [Bab 67] / Ordinan Buruh Sarawak [Bab 76]", "section": "Akta Kerja 1955 terpakai di Semenanjung Malaysia sahaja (s.1(2)); Sabah dan Sarawak ada ordinan sendiri",
+      "url": "https://www.jtkswk.gov.my/",
+      "read_copy": "https://dosh.gov.my/wp-content/uploads/2026/04/Act-872-GIG-WORKERS-ACT-2025.pdf",
+      "note": "Akta 872 s.2 menamakan kedua-dua ordinan. Kadar dan hari cuti tidak disemak di sini; rujuk JTK Sabah atau JTK Sarawak."
+    }
+  },
+  "constants": {
+    "first_schedule_wage_limit": 4000,
+    "weekly_hours_limit": 45,
+    "daily_hours_assumed": 8,
+    "monthly_divisor": 26,
+    "ot_weekday": 1.5, "ot_rest_day": 2.0, "ot_public_holiday": 3.0, "public_holiday_extra_days": 2,
+    "annual_leave": [{"under_years": 2, "days": 8}, {"under_years": 5, "days": 12}, {"under_years": null, "days": 16}],
+    "sick_leave": [{"under_years": 2, "days": 14}, {"under_years": 5, "days": 18}, {"under_years": null, "days": 22}],
+    "hospital_leave": 60, "maternity_days": 98, "paternity_days": 7,
+    "notice_weeks": [{"under_years": 2, "weeks": 4}, {"under_years": 5, "weeks": 6}, {"under_years": null, "weeks": 8}],
+    "min_wage": {"monthly": 1700, "hourly": 8.72, "daily": {"6": 65.38, "5": 78.46, "4": 98.08}, "from_large": "2025-02-01", "from_small": "2025-08-01", "next_announced": 2000, "next_when": "Jun 2027"},
+    "dismissal_days": 60,
+    "eis": {"min_age": 18, "max_age_exclusive": 60, "search_months": "3 hingga 6", "search_rates": "80%, 50%, 40%, 40%, 30%, 30% daripada gaji anggapan bagi bulan 1 hingga 6", "min_contrib": "12 bulan caruman dalam 24 bulan sebelum kehilangan pekerjaan"},
+    "gig": {"pay_days": 7, "deduct_lookback_months": 3, "suspend_days": 14, "grievance_days": 30, "appeal_days": 14, "socso_rate": "1.25%", "in_force": "2026-03-31"}
+  },
+  "extra_contacts": {
+    "tpg": {"phone": "03-8091 5545", "email": "tpg@mohr.gov.my", "address": "Aras 6-12, Menara PERKESO Putrajaya, No. 6, Persiaran Perdana, Presint 2, 62100 W.P. Putrajaya", "url": "https://www.mohr.gov.my/tpg/", "source": "https://www.mohr.gov.my/tpg/ (pengaki laman, salinan tempatan)"},
+    "gig_eaduan": {"short": "eAduan Gig", "name_ms": "eAduan Pekerja Gig (KESUMA)", "scope_ms": "Aduan pekerja gig: bayaran pendapatan, akaun digantung, pelanggaran perjanjian.", "phone": "03 8880 6200", "email": "gigkesuma@mohr.gov.my", "url": "https://eaduan-gig.mohr.gov.my/", "source": "https://www.mohr.gov.my/aktapekerjagig2025/ (salinan tempatan)"}
+  },
+  "unverified": [
+    "Kadar dan faedah tepat PERKESO untuk pekerja gig (selain kadar caruman 1.25% daripada sumber berita)",
+    "Nombor telefon JTKSM, JPPM, JTK Sabah, JTK Sarawak dan PERKESO (tiada dalam agencies.json; tidak disahkan)",
+    "Kadar OT, jumlah cuti dan notis di bawah Ordinan Buruh Sabah (Bab 67) dan Sarawak (Bab 76)",
+    "Sama ada pekerja domestik layak SIP (Akta 800 tidak menyenaraikan mereka dalam Jadual Pertama; sahkan dengan PERKESO)",
+    "Kadar pendapatan minimum pekerja gig (belum ditetapkan pada tarikh semakan)"
+  ]
+}

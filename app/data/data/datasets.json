@@ -1,0 +1,98 @@
+[
+ {
+  "id": "lfs_month",
+  "title_en": "Monthly Principal Labour Force Statistics",
+  "title_ms": "Statistik Tenaga Buruh Bulanan Utama",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/lfs_month",
+  "csv": "https://storage.dosm.gov.my/labour/lfs_month.csv",
+  "frequency": "MONTHLY",
+  "coverage_from": 2010,
+  "data_as_of": "2026-09",
+  "updated": "2026-11-11"
+ },
+ {
+  "id": "lfs_qtr",
+  "title_en": "Quarterly Principal Labour Force Statistics",
+  "title_ms": "Statistik Tenaga Buruh Suku Tahunan Utama",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/lfs_qtr",
+  "csv": "https://storage.dosm.gov.my/labour/lfs_qtr.csv",
+  "frequency": "QUARTERLY",
+  "coverage_from": 2010,
+  "data_as_of": "2026-Q3",
+  "updated": "2026-11-11"
+ },
+ {
+  "id": "lfs_qtr_age",
+  "title_en": "Quarterly Principal Labour Force Statistics",
+  "title_ms": "Statistik Tenaga Buruh Suku Tahunan Utama",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/lfs_qtr",
+  "csv": "https://storage.dosm.gov.my/labour/lfs_qtr_age.csv",
+  "frequency": "QUARTERLY",
+  "coverage_from": 2010,
+  "data_as_of": "2026-Q3",
+  "updated": "2026-11-11"
+ },
+ {
+  "id": "lfs_month_youth",
+  "title_en": "Monthly Youth Unemployment",
+  "title_ms": "Pengangguran Belia Bulanan",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/lfs_month_youth",
+  "csv": "https://storage.dosm.gov.my/labour/lfs_month_youth.csv",
+  "frequency": "MONTHLY",
+  "coverage_from": 2016,
+  "data_as_of": "2026-06",
+  "updated": "2026-11-11"
+ },
+ {
+  "id": "lfs_qtr_state",
+  "title_en": "Quarterly Principal Labour Force Statistics by State",
+  "title_ms": "Statistik Tenaga Buruh Suku Tahunan Utama mengikut Negeri",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/lfs_qtr_state",
+  "csv": "https://storage.dosm.gov.my/labour/lfs_qtr_state.csv",
+  "frequency": "QUARTERLY",
+  "coverage_from": 2017,
+  "data_as_of": "2026-Q3",
+  "updated": "2026-11-11"
+ },
+ {
+  "id": "lfs_state_sex",
+  "title_en": "Annual Principal Labour Force Statistics by State & Sex",
+  "title_ms": "Statistik Tenaga Buruh Tahunan Utama mengikut Negeri & Jantina",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/lfs_state_sex",
+  "csv": "https://storage.dosm.gov.my/labour/lfs_state_sex.csv",
+  "frequency": "YEARLY",
+  "coverage_from": 1982,
+  "data_as_of": "2025",
+  "updated": "2026-10-11"
+ },
+ {
+  "id": "lfs_year_sex",
+  "title_en": "Annual Principal Labour Force Statistics by Sex",
+  "title_ms": "Statistik Tenaga Buruh Tahunan Utama mengikut Jantina",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/lfs_year_sex",
+  "csv": "https://storage.dosm.gov.my/labour/lfs_year_sex.csv",
+  "frequency": "YEARLY",
+  "coverage_from": 1982,
+  "data_as_of": "2025",
+  "updated": "2026-10-11"
+ },
+ {
+  "id": "formal_wages_state",
+  "title_en": "Monthly Formal Sector Wages by State",
+  "title_ms": "Gaji Sektor Formal Bulanan mengikut Negeri",
+  "agency": "Jabatan Perangkaan Malaysia (DOSM)",
+  "url": "https://open.dosm.gov.my/data-catalogue/formal_wages_state",
+  "csv": "https://storage.dosm.gov.my/labour/formal_wages_state.csv",
+  "frequency": "MONTHLY",
+  "coverage_from": 2022,
+  "data_as_of": "2026-06",
+  "updated": "2026-10-27"
+ }
+]

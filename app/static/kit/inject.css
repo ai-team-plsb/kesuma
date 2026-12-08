@@ -1,0 +1,22 @@
+﻿/* Menu entry and floating assistant button added to the copied site. */
+.kai-new { display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 6px; background: #C80E2F; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .05em; vertical-align: 2px; line-height: 1.5; }
+.offcanvas-menu .kai-menu .kai-open { display: block !important; }
+
+.kai-fab { position: fixed; right: 22px; bottom: 150px; z-index: 99990; display: flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; padding: 12px 18px 12px 14px; background: linear-gradient(45deg, #030E5D 0%, #0B1F9E 100%); color: #fff; font: 600 16px "Source Sans Pro", "Segoe UI", Arial, sans-serif; box-shadow: 0 8px 26px rgba(3, 14, 93, .35); cursor: pointer; }
+.kai-fab:hover { background: linear-gradient(45deg, #571418 0%, #C80E2F 100%); }
+.kai-fab-dot { position: absolute; top: 6px; left: 34px; width: 10px; height: 10px; border-radius: 50%; background: #22C55E; border: 2px solid #fff; }
+.kai-fab.compact { padding: 14px; }
+.kai-fab.compact .kai-fab-label { display: none; }
+@media (max-width: 600px) { .kai-fab-label { display: none; } .kai-fab { padding: 14px; bottom: 96px; right: 14px; } }
+
+.kai-panel { position: fixed; right: 22px; bottom: 214px; z-index: 99991; width: 410px; height: min(680px, calc(100vh - 240px)); min-height: 420px; background: #fff; border-radius: 16px; box-shadow: 0 18px 60px rgba(3, 14, 93, .35); display: none; flex-direction: column; overflow: hidden; border: 1px solid #DDE2EE; }
+.kai-panel.open { display: flex; transform-origin: 100% 100%; animation: kai-panel-pop .26s cubic-bezier(.22, 1, .36, 1); }
+.kai-fab { animation: kai-fab-in .5s cubic-bezier(.22, 1, .36, 1) .6s both; }
+@keyframes kai-fab-in { from { opacity: 0; transform: translateY(10px) scale(.92); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .kai-fab, .kai-panel.open { animation: none; } }
+.kai-panel-head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: linear-gradient(45deg, #030E5D 0%, #0B1F9E 100%); color: #fff; font: 15px "Source Sans Pro", "Segoe UI", Arial, sans-serif; }
+.kai-panel-head span { font-size: 12px; opacity: .8; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kai-panel-head a, .kai-panel-head button { color: #fff; background: none; border: 0; font-size: 22px; line-height: 1; cursor: pointer; text-decoration: none; padding: 0 4px; }
+.kai-panel iframe { flex: 1; border: 0; width: 100%; }
+@media (max-width: 600px) { .kai-panel { right: 0; bottom: 0; width: 100vw; height: 100vh; max-height: none; border-radius: 0; } }
+@keyframes kai-panel-pop { from { opacity: 0; transform: translateY(12px) scale(.94); } to { opacity: 1; transform: none; } }

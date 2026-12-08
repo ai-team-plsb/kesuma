@@ -1,0 +1,2082 @@
+[
+ {
+  "id": "E001",
+  "name": "Sinar Mutiara Pembinaan Sdn Bhd",
+  "state": "Johor",
+  "district": "Johor Bahru",
+  "sector": "Pembinaan",
+  "director": "Lim Chee Keong",
+  "address": "No. 18, Jalan Tembaga 3, Kawasan Perindustrian Tebrau, Johor Bahru, Johor",
+  "parent": "Permata Seri Holdings Sdn Bhd",
+  "group": "johor",
+  "size": 220,
+  "aliases": [
+   "Sinar Mutiara Pembinaan",
+   "SINAR MUTIARA PEMBINAAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E002",
+  "name": "Nusa Kerja Perkhidmatan Sdn Bhd",
+  "state": "Johor",
+  "district": "Kulai",
+  "sector": "Perkhidmatan",
+  "director": "Lim Chee Keong",
+  "address": "No. 7, Jalan Kenanga 2, Kulai, Johor",
+  "parent": "Permata Seri Holdings Sdn Bhd",
+  "group": "johor",
+  "size": 160,
+  "aliases": [
+   "Nusa Kerja Perkhidmatan",
+   "NUSA KERJA PERKHIDMATAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E003",
+  "name": "Lautan Emas Pembersihan Sdn Bhd",
+  "state": "Johor",
+  "district": "Pasir Gudang",
+  "sector": "Perkhidmatan",
+  "director": "Rosli bin Hamid",
+  "address": "No. 18, Jalan Tembaga 3, Kawasan Perindustrian Tebrau, Johor Bahru, Johor",
+  "parent": null,
+  "group": "johor",
+  "size": 140,
+  "aliases": [
+   "Lautan Emas Pembersihan",
+   "LAUTAN EMAS PEMBERSIHAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E004",
+  "name": "Seri Tenaga Pembekal Pekerja Sdn Bhd",
+  "state": "Johor",
+  "district": "Iskandar Puteri",
+  "sector": "Perkhidmatan",
+  "director": "Rosli bin Hamid",
+  "address": "Lot 22, Jalan Nusa Perintis, Iskandar Puteri, Johor",
+  "parent": null,
+  "group": "johor",
+  "size": 90,
+  "aliases": [
+   "Seri Tenaga Pembekal Pekerja",
+   "SERI TENAGA PEMBEKAL PEKERJA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E005",
+  "name": "Mesra Pasar Raya Sdn Bhd",
+  "state": "Selangor",
+  "district": "Petaling",
+  "sector": "Runcit & borong",
+  "director": "Wong Siew Lan",
+  "address": "No. 49, Jalan Rajawali 3, Klang, Selangor",
+  "parent": "Segar Niaga Holdings Sdn Bhd",
+  "group": "selangor-runcit",
+  "size": 80,
+  "aliases": [
+   "Mesra Pasar Raya",
+   "MESRA PASAR RAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E006",
+  "name": "Segar Niaga Borong Sdn Bhd",
+  "state": "Selangor",
+  "district": "Klang",
+  "sector": "Runcit & borong",
+  "director": "Hasan bin Ibrahim",
+  "address": "No. 30, Jalan Mawar 1, Gombak, Selangor",
+  "parent": "Segar Niaga Holdings Sdn Bhd",
+  "group": "selangor-runcit",
+  "size": 60,
+  "aliases": [
+   "Segar Niaga Borong",
+   "SEGAR NIAGA BORONG SDN. BHD."
+  ]
+ },
+ {
+  "id": "E007",
+  "name": "Kedai Runcit Mewah Sdn Bhd",
+  "state": "Selangor",
+  "district": "Gombak",
+  "sector": "Runcit & borong",
+  "director": "Wong Siew Lan",
+  "address": "No. 52, Lorong Industri 3, Klang, Selangor",
+  "parent": null,
+  "group": "selangor-runcit",
+  "size": 40,
+  "aliases": [
+   "Kedai Runcit Mewah",
+   "KEDAI RUNCIT MEWAH SDN. BHD."
+  ]
+ },
+ {
+  "id": "E008",
+  "name": "Bina Kukuh Struktur Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Pembinaan",
+  "director": "Tan Boon Kiat",
+  "address": "No. 5, Jalan Kejuruteraan 1, Hulu Langat, Selangor",
+  "parent": null,
+  "group": "bina-kukuh",
+  "size": 180,
+  "aliases": [
+   "Bina Kukuh Struktur",
+   "BINA KUKUH STRUKTUR SDN. BHD."
+  ]
+ },
+ {
+  "id": "E009",
+  "name": "Teguh Sinar Kejuruteraan Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Cheras",
+  "sector": "Pembinaan",
+  "director": "Tan Boon Kiat",
+  "address": "No. 78, Jalan Rajawali 7, Segambut, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": "bina-kukuh",
+  "size": 150,
+  "aliases": [
+   "Teguh Sinar Kejuruteraan",
+   "TEGUH SINAR KEJURUTERAAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E010",
+  "name": "Gemilang Tapak Pembinaan Sdn Bhd",
+  "state": "Selangor",
+  "district": "Petaling",
+  "sector": "Pembinaan",
+  "director": "Ng Pei Shan",
+  "address": "No. 5, Jalan Kejuruteraan 1, Hulu Langat, Selangor",
+  "parent": null,
+  "group": "bina-kukuh",
+  "size": 120,
+  "aliases": [
+   "Gemilang Tapak Pembinaan",
+   "GEMILANG TAPAK PEMBINAAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E011",
+  "name": "Anggerik Komponen Elektronik Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Barat Daya",
+  "sector": "Elektrik & elektronik",
+  "director": "Lee Mei Ling",
+  "address": "No. 59, Jalan Tun Razak 9, Timur Laut, Pulau Pinang",
+  "parent": "Bayu Teknologi Holdings Sdn Bhd",
+  "group": "penang-ee",
+  "size": 400,
+  "aliases": [
+   "Anggerik Komponen Elektronik",
+   "ANGGERIK KOMPONEN ELEKTRONIK SDN. BHD."
+  ]
+ },
+ {
+  "id": "E012",
+  "name": "Bayu Pembungkusan Presisi Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Tengah",
+  "sector": "Elektrik & elektronik",
+  "director": "Lee Mei Ling",
+  "address": "No. 15, Jalan Cempaka 2, Timur Laut, Pulau Pinang",
+  "parent": "Bayu Teknologi Holdings Sdn Bhd",
+  "group": "penang-ee",
+  "size": 220,
+  "aliases": [
+   "Bayu Pembungkusan Presisi",
+   "BAYU PEMBUNGKUSAN PRESISI SDN. BHD."
+  ]
+ },
+ {
+  "id": "E013",
+  "name": "Fajar Pembuatan Logam Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Seremban",
+  "sector": "Pembuatan",
+  "director": "Zulkifli bin Ismail",
+  "address": "No. 75, Jalan Perindustrian 8, Jempol, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 300,
+  "aliases": [
+   "Fajar Pembuatan Logam",
+   "FAJAR PEMBUATAN LOGAM SDN. BHD."
+  ]
+ },
+ {
+  "id": "E014",
+  "name": "Delima Estet Sawit Sdn Bhd",
+  "state": "Sabah",
+  "district": "Lahad Datu",
+  "sector": "Perladangan",
+  "director": "Gopal a/l Raman",
+  "address": "No. 31, Jalan Perindustrian 5, Kota Kinabalu, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 500,
+  "aliases": [
+   "Delima Estet Sawit",
+   "DELIMA ESTET SAWIT SDN. BHD."
+  ]
+ },
+ {
+  "id": "E015",
+  "name": "Cahaya Restoran Aman Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Cheras",
+  "sector": "Restoran & makanan",
+  "director": "Lim Dollah",
+  "address": "No. 61, Jalan Cempaka 1, Lembah Pantai, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 8,
+  "aliases": [
+   "Cahaya Restoran Aman",
+   "CAHAYA RESTORAN AMAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E016",
+  "name": "Dunia Makanan Selera Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Tengah",
+  "sector": "Restoran & makanan",
+  "director": "Wong Mahmud",
+  "address": "No. 53, Jalan Kenari 1, Barat Daya, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 8,
+  "aliases": [
+   "Dunia Makanan Selera",
+   "DUNIA MAKANAN SELERA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E017",
+  "name": "Maju Restoran Aman Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Utara",
+  "sector": "Restoran & makanan",
+  "director": "Tan Yap",
+  "address": "No. 42, Jalan Mawar 7, Barat Daya, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 8,
+  "aliases": [
+   "Maju Restoran Aman",
+   "MAJU RESTORAN AMAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E018",
+  "name": "Bayu Restoran Selera Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Lembah Pantai",
+  "sector": "Restoran & makanan",
+  "director": "Mira Wahab",
+  "address": "No. 37, Jalan Tun Razak 4, Lembah Pantai, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Bayu Restoran Selera",
+   "BAYU RESTORAN SELERA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E019",
+  "name": "Delima Katering Rasa Sdn Bhd",
+  "state": "Selangor",
+  "district": "Petaling",
+  "sector": "Restoran & makanan",
+  "director": "Lina Foo",
+  "address": "No. 33, Jalan Kenari 8, Sepang, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 8,
+  "aliases": [
+   "Delima Katering Rasa",
+   "DELIMA KATERING RASA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E020",
+  "name": "Bumi Katering Utama Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Cheras",
+  "sector": "Restoran & makanan",
+  "director": "Naim Effendi",
+  "address": "No. 31, Jalan Perindustrian 8, Segambut, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 25,
+  "aliases": [
+   "Bumi Katering Utama",
+   "BUMI KATERING UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E021",
+  "name": "Mega Restoran Nusa Sdn Bhd",
+  "state": "Selangor",
+  "district": "Sepang",
+  "sector": "Restoran & makanan",
+  "director": "Mohd Yap",
+  "address": "No. 67, Jalan Mawar 7, Gombak, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 8,
+  "aliases": [
+   "Mega Restoran Nusa",
+   "MEGA RESTORAN NUSA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E022",
+  "name": "Bumi Restoran Aman Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Kepong",
+  "sector": "Restoran & makanan",
+  "director": "Farah Rahman",
+  "address": "No. 47, Jalan Rajawali 1, Cheras, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Bumi Restoran Aman",
+   "BUMI RESTORAN AMAN SDN. BHD."
+  ]
+ },
+ {
+  "id": "E023",
+  "name": "Teguh Makanan Selera Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Kepong",
+  "sector": "Restoran & makanan",
+  "director": "Piri Pillai",
+  "address": "No. 29, Jalan Mawar 1, Cheras, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 25,
+  "aliases": [
+   "Teguh Makanan Selera",
+   "TEGUH MAKANAN SELERA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E024",
+  "name": "Gemilang Restoran Utama Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Kepong",
+  "sector": "Restoran & makanan",
+  "director": "Ahmad Hashim",
+  "address": "No. 41, Jalan Kenari 2, Cheras, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 8,
+  "aliases": [
+   "Gemilang Restoran Utama",
+   "GEMILANG RESTORAN UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E025",
+  "name": "Lestari Makanan Utama Sdn Bhd",
+  "state": "Selangor",
+  "district": "Gombak",
+  "sector": "Restoran & makanan",
+  "director": "Chong Teoh",
+  "address": "No. 59, Jalan Cempaka 2, Gombak, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 25,
+  "aliases": [
+   "Lestari Makanan Utama",
+   "LESTARI MAKANAN UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E026",
+  "name": "Perdana Restoran Nusa Sdn Bhd",
+  "state": "Selangor",
+  "district": "Petaling",
+  "sector": "Restoran & makanan",
+  "director": "Jamal Rahman",
+  "address": "No. 24, Jalan Mawar 4, Klang, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 25,
+  "aliases": [
+   "Perdana Restoran Nusa",
+   "PERDANA RESTORAN NUSA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E027",
+  "name": "Hijau Makanan Nusa Sdn Bhd",
+  "state": "Selangor",
+  "district": "Kuala Langat",
+  "sector": "Restoran & makanan",
+  "director": "Tariq Yap",
+  "address": "No. 63, Jalan Cempaka 5, Gombak, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 25,
+  "aliases": [
+   "Hijau Makanan Nusa",
+   "HIJAU MAKANAN NUSA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E028",
+  "name": "Orkid Restoran Nusa Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Restoran & makanan",
+  "director": "Salmah Yap",
+  "address": "No. 63, Jalan Cempaka 3, Kuala Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 8,
+  "aliases": [
+   "Orkid Restoran Nusa",
+   "ORKID RESTORAN NUSA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E029",
+  "name": "Intan Komponen Jaya Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Utara",
+  "sector": "Elektrik & elektronik",
+  "director": "Farah Hashim",
+  "address": "No. 60, Jalan Kenari 6, Barat Daya, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Intan Komponen Jaya",
+   "INTAN KOMPONEN JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E030",
+  "name": "Teguh Pengangkutan Prima Sdn Bhd",
+  "state": "Melaka",
+  "district": "Jasin",
+  "sector": "Pengangkutan & logistik",
+  "director": "Farah Khoo",
+  "address": "No. 6, Jalan Mawar 8, Melaka Tengah, Melaka",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Teguh Pengangkutan Prima",
+   "TEGUH PENGANGKUTAN PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E031",
+  "name": "Suria Makanan Global Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Timur Laut",
+  "sector": "Restoran & makanan",
+  "director": "Chong Hashim",
+  "address": "No. 5, Jalan Tun Razak 9, Seberang Perai Tengah, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Suria Makanan Global",
+   "SURIA MAKANAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E032",
+  "name": "Era Perladangan Bersatu Sdn Bhd",
+  "state": "Selangor",
+  "district": "Petaling",
+  "sector": "Perladangan",
+  "director": "Aziz Ooi",
+  "address": "No. 44, Lorong Industri 1, Kuala Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Era Perladangan Bersatu",
+   "ERA PERLADANGAN BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E033",
+  "name": "Cahaya Runcit Jaya Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Timur Laut",
+  "sector": "Runcit & borong",
+  "director": "Lim Wahab",
+  "address": "No. 11, Jalan Tun Razak 8, Timur Laut, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Cahaya Runcit Jaya",
+   "CAHAYA RUNCIT JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E034",
+  "name": "Zamrud Elektronik Bersatu Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Kuching",
+  "sector": "Elektrik & elektronik",
+  "director": "Ahmad Yap",
+  "address": "No. 21, Lorong Industri 9, Sibu, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Zamrud Elektronik Bersatu",
+   "ZAMRUD ELEKTRONIK BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E035",
+  "name": "Wawasan Runcit Prima Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Runcit & borong",
+  "director": "Mohd Mahmud",
+  "address": "No. 25, Jalan Rajawali 5, Klang, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Wawasan Runcit Prima",
+   "WAWASAN RUNCIT PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E036",
+  "name": "Gemilang Kejuruteraan Utama Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Utara",
+  "sector": "Pembinaan",
+  "director": "Naim Gunasegaran",
+  "address": "No. 43, Jalan Perindustrian 1, Timur Laut, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Gemilang Kejuruteraan Utama",
+   "GEMILANG KEJURUTERAAN UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E037",
+  "name": "Perdana Tekstil Prima Sdn Bhd",
+  "state": "Sabah",
+  "district": "Lahad Datu",
+  "sector": "Pembuatan",
+  "director": "Omar Bahar",
+  "address": "No. 62, Jalan Tun Razak 6, Tawau, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Perdana Tekstil Prima",
+   "PERDANA TEKSTIL PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E038",
+  "name": "Cahaya Pembungkusan Global Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Rembau",
+  "sector": "Pembuatan",
+  "director": "Naim Ghani",
+  "address": "No. 70, Jalan Tun Razak 5, Seremban, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Cahaya Pembungkusan Global",
+   "CAHAYA PEMBUNGKUSAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E039",
+  "name": "Gading Struktur Utama Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Timur Laut",
+  "sector": "Pembinaan",
+  "director": "Yusri Effendi",
+  "address": "No. 38, Jalan Perindustrian 3, Seberang Perai Utara, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Gading Struktur Utama",
+   "GADING STRUKTUR UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E040",
+  "name": "Bayu Perkhidmatan Maju Sdn Bhd",
+  "state": "Perak",
+  "district": "Kinta",
+  "sector": "Perkhidmatan",
+  "director": "Chong Ehsan",
+  "address": "No. 10, Jalan Kenari 3, Larut Matang, Perak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Bayu Perkhidmatan Maju",
+   "BAYU PERKHIDMATAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E041",
+  "name": "Perdana Estet Utama Sdn Bhd",
+  "state": "Terengganu",
+  "district": "Kemaman",
+  "sector": "Perladangan",
+  "director": "Qistina Lazim",
+  "address": "No. 22, Jalan Tun Razak 5, Kemaman, Terengganu",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Perdana Estet Utama",
+   "PERDANA ESTET UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E042",
+  "name": "Era Pengurusan Prima Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Lembah Pantai",
+  "sector": "Perkhidmatan",
+  "director": "Umar Dollah",
+  "address": "No. 67, Jalan Tun Razak 2, Segambut, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Era Pengurusan Prima",
+   "ERA PENGURUSAN PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E043",
+  "name": "Lestari Katering Utama Sdn Bhd",
+  "state": "Perak",
+  "district": "Kinta",
+  "sector": "Restoran & makanan",
+  "director": "Omar Rahman",
+  "address": "No. 13, Jalan Tun Razak 2, Kinta, Perak",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Lestari Katering Utama",
+   "LESTARI KATERING UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E044",
+  "name": "Bumi Kejuruteraan Bersatu Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Timur Laut",
+  "sector": "Pembinaan",
+  "director": "Qistina Ghani",
+  "address": "No. 18, Jalan Mawar 6, Seberang Perai Utara, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Bumi Kejuruteraan Bersatu",
+   "BUMI KEJURUTERAAN BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E045",
+  "name": "Era Pembinaan Maju Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Miri",
+  "sector": "Pembinaan",
+  "director": "Kumar Gunasegaran",
+  "address": "No. 13, Jalan Rajawali 7, Kuching, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Era Pembinaan Maju",
+   "ERA PEMBINAAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E046",
+  "name": "Bumi Kargo Jaya Sdn Bhd",
+  "state": "Sabah",
+  "district": "Lahad Datu",
+  "sector": "Pengangkutan & logistik",
+  "director": "Wong Idris",
+  "address": "No. 76, Jalan Tun Razak 6, Lahad Datu, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Bumi Kargo Jaya",
+   "BUMI KARGO JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E047",
+  "name": "Bayu Komponen Prima Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Utara",
+  "sector": "Elektrik & elektronik",
+  "director": "Aziz Bahar",
+  "address": "No. 12, Jalan Rajawali 1, Timur Laut, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Bayu Komponen Prima",
+   "BAYU KOMPONEN PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E048",
+  "name": "Orkid Teknologi Global Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Kepong",
+  "sector": "Elektrik & elektronik",
+  "director": "Piri Chew",
+  "address": "No. 28, Jalan Kenari 4, Lembah Pantai, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Orkid Teknologi Global",
+   "ORKID TEKNOLOGI GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E049",
+  "name": "Kencana Sawit Maju Sdn Bhd",
+  "state": "Sabah",
+  "district": "Tawau",
+  "sector": "Perladangan",
+  "director": "Chong Wahab",
+  "address": "No. 27, Jalan Cempaka 1, Kota Kinabalu, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Kencana Sawit Maju",
+   "KENCANA SAWIT MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E050",
+  "name": "Maju Restoran Bersatu Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Restoran & makanan",
+  "director": "Ivan Bakar",
+  "address": "No. 18, Jalan Rajawali 7, Petaling, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Maju Restoran Bersatu",
+   "MAJU RESTORAN BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E051",
+  "name": "Raya Pembersihan Maju Sdn Bhd",
+  "state": "Kelantan",
+  "district": "Pasir Mas",
+  "sector": "Perkhidmatan",
+  "director": "Piri Mahmud",
+  "address": "No. 52, Lorong Industri 4, Tanah Merah, Kelantan",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Raya Pembersihan Maju",
+   "RAYA PEMBERSIHAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E052",
+  "name": "Raya Tekstil Global Sdn Bhd",
+  "state": "Melaka",
+  "district": "Jasin",
+  "sector": "Pembuatan",
+  "director": "Tariq Abdullah",
+  "address": "No. 63, Jalan Tun Razak 3, Alor Gajah, Melaka",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Raya Tekstil Global",
+   "RAYA TEKSTIL GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E053",
+  "name": "Gading Borong Jaya Sdn Bhd",
+  "state": "Perlis",
+  "district": "Kangar",
+  "sector": "Runcit & borong",
+  "director": "Mira Nasir",
+  "address": "No. 22, Lorong Industri 2, Arau, Perlis",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Gading Borong Jaya",
+   "GADING BORONG JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E054",
+  "name": "Mewah Katering Jaya Sdn Bhd",
+  "state": "Melaka",
+  "district": "Melaka Tengah",
+  "sector": "Restoran & makanan",
+  "director": "Piri Rahman",
+  "address": "No. 33, Jalan Mawar 7, Alor Gajah, Melaka",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Mewah Katering Jaya",
+   "MEWAH KATERING JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E055",
+  "name": "Mewah Struktur Utama Sdn Bhd",
+  "state": "Kelantan",
+  "district": "Kota Bharu",
+  "sector": "Pembinaan",
+  "director": "Lim Bahar",
+  "address": "No. 12, Jalan Kenari 3, Tanah Merah, Kelantan",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Mewah Struktur Utama",
+   "MEWAH STRUKTUR UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E056",
+  "name": "Fajar Tekstil Utama Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Kuching",
+  "sector": "Pembuatan",
+  "director": "Lee Sulaiman",
+  "address": "No. 7, Jalan Perindustrian 8, Kuching, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Fajar Tekstil Utama",
+   "FAJAR TEKSTIL UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E057",
+  "name": "Cahaya Restoran Maju Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Lembah Pantai",
+  "sector": "Restoran & makanan",
+  "director": "Wani Nasir",
+  "address": "No. 51, Jalan Kenari 5, Segambut, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Cahaya Restoran Maju",
+   "CAHAYA RESTORAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E058",
+  "name": "Sri Restoran Jaya Sdn Bhd",
+  "state": "Perlis",
+  "district": "Kangar",
+  "sector": "Restoran & makanan",
+  "director": "Ahmad Bahar",
+  "address": "No. 38, Jalan Perindustrian 6, Kangar, Perlis",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Sri Restoran Jaya",
+   "SRI RESTORAN JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E059",
+  "name": "Fajar Makanan Jaya Sdn Bhd",
+  "state": "Pahang",
+  "district": "Kuantan",
+  "sector": "Restoran & makanan",
+  "director": "Tan Gunasegaran",
+  "address": "No. 24, Jalan Kenari 5, Cameron Highlands, Pahang",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Fajar Makanan Jaya",
+   "FAJAR MAKANAN JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E060",
+  "name": "Wawasan Makanan Maju Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Rembau",
+  "sector": "Restoran & makanan",
+  "director": "Mohd Ooi",
+  "address": "No. 72, Jalan Rajawali 9, Jempol, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Wawasan Makanan Maju",
+   "WAWASAN MAKANAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E061",
+  "name": "Wawasan Elektronik Jaya Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Seremban",
+  "sector": "Elektrik & elektronik",
+  "director": "Mohd Idris",
+  "address": "No. 53, Jalan Mawar 9, Port Dickson, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Wawasan Elektronik Jaya",
+   "WAWASAN ELEKTRONIK JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E062",
+  "name": "Zamrud Kejuruteraan Global Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Tengah",
+  "sector": "Pembinaan",
+  "director": "Jamal Ooi",
+  "address": "No. 78, Jalan Perindustrian 3, Barat Daya, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Zamrud Kejuruteraan Global",
+   "ZAMRUD KEJURUTERAAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E063",
+  "name": "Zamrud Logistik Maju Sdn Bhd",
+  "state": "Sabah",
+  "district": "Sandakan",
+  "sector": "Pengangkutan & logistik",
+  "director": "Ivan Lazim",
+  "address": "No. 24, Jalan Cempaka 2, Tawau, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Zamrud Logistik Maju",
+   "ZAMRUD LOGISTIK MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E064",
+  "name": "Maju Struktur Utama Sdn Bhd",
+  "state": "Perak",
+  "district": "Kerian",
+  "sector": "Pembinaan",
+  "director": "Mohd Halim",
+  "address": "No. 38, Jalan Mawar 1, Larut Matang, Perak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Maju Struktur Utama",
+   "MAJU STRUKTUR UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E065",
+  "name": "Harapan Katering Prima Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Jempol",
+  "sector": "Restoran & makanan",
+  "director": "Jamal Chew",
+  "address": "No. 29, Jalan Cempaka 3, Seremban, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Harapan Katering Prima",
+   "HARAPAN KATERING PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E066",
+  "name": "Unggul Elektronik Bersatu Sdn Bhd",
+  "state": "Terengganu",
+  "district": "Kemaman",
+  "sector": "Elektrik & elektronik",
+  "director": "Rajendran Bahar",
+  "address": "No. 76, Jalan Rajawali 3, Kuala Terengganu, Terengganu",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Unggul Elektronik Bersatu",
+   "UNGGUL ELEKTRONIK BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E067",
+  "name": "Nusantara Borong Jaya Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Utara",
+  "sector": "Runcit & borong",
+  "director": "Kamal Chew",
+  "address": "No. 80, Jalan Perindustrian 9, Seberang Perai Utara, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Nusantara Borong Jaya",
+   "NUSANTARA BORONG JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E068",
+  "name": "Jaya Tekstil Utama Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Miri",
+  "sector": "Pembuatan",
+  "director": "Aziz Daud",
+  "address": "No. 10, Jalan Tun Razak 6, Bintulu, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Jaya Tekstil Utama",
+   "JAYA TEKSTIL UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E069",
+  "name": "Nusantara Perladangan Maju Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Lembah Pantai",
+  "sector": "Perladangan",
+  "director": "Yusri Daud",
+  "address": "No. 31, Jalan Rajawali 9, Cheras, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Nusantara Perladangan Maju",
+   "NUSANTARA PERLADANGAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E070",
+  "name": "Lestari Pengangkutan Maju Sdn Bhd",
+  "state": "Pahang",
+  "district": "Temerloh",
+  "sector": "Pengangkutan & logistik",
+  "director": "Vimala Pillai",
+  "address": "No. 64, Jalan Perindustrian 6, Temerloh, Pahang",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Lestari Pengangkutan Maju",
+   "LESTARI PENGANGKUTAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E071",
+  "name": "Utama Estet Bersatu Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Bintulu",
+  "sector": "Perladangan",
+  "director": "Umar Wahab",
+  "address": "No. 51, Jalan Kenari 2, Kuching, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Utama Estet Bersatu",
+   "UTAMA ESTET BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E072",
+  "name": "Orkid Pengurusan Global Sdn Bhd",
+  "state": "Sabah",
+  "district": "Kota Kinabalu",
+  "sector": "Perkhidmatan",
+  "director": "Mira Teoh",
+  "address": "No. 10, Jalan Rajawali 8, Kota Kinabalu, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Orkid Pengurusan Global",
+   "ORKID PENGURUSAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E073",
+  "name": "Orkid Pengurusan Bersatu Sdn Bhd",
+  "state": "Johor",
+  "district": "Segamat",
+  "sector": "Perkhidmatan",
+  "director": "Tariq Zainal",
+  "address": "No. 30, Lorong Industri 3, Kulai, Johor",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Orkid Pengurusan Bersatu",
+   "ORKID PENGURUSAN BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E074",
+  "name": "Anggerik Elektronik Jaya Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Bintulu",
+  "sector": "Elektrik & elektronik",
+  "director": "Lina Hashim",
+  "address": "No. 66, Jalan Kenari 4, Bintulu, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Anggerik Elektronik Jaya",
+   "ANGGERIK ELEKTRONIK JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E075",
+  "name": "Anggerik Pembungkusan Jaya Sdn Bhd",
+  "state": "Johor",
+  "district": "Pasir Gudang",
+  "sector": "Pembuatan",
+  "director": "Rajendran Sulaiman",
+  "address": "No. 9, Lorong Industri 8, Batu Pahat, Johor",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Anggerik Pembungkusan Jaya",
+   "ANGGERIK PEMBUNGKUSAN JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E076",
+  "name": "Perdana Pengangkutan Maju Sdn Bhd",
+  "state": "Johor",
+  "district": "Pasir Gudang",
+  "sector": "Pengangkutan & logistik",
+  "director": "Rajendran Lazim",
+  "address": "No. 46, Jalan Rajawali 4, Iskandar Puteri, Johor",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Perdana Pengangkutan Maju",
+   "PERDANA PENGANGKUTAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E077",
+  "name": "Fajar Perkhidmatan Jaya Sdn Bhd",
+  "state": "Kedah",
+  "district": "Kulim",
+  "sector": "Perkhidmatan",
+  "director": "Qistina Nasir",
+  "address": "No. 73, Jalan Perindustrian 3, Langkawi, Kedah",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Fajar Perkhidmatan Jaya",
+   "FAJAR PERKHIDMATAN JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E078",
+  "name": "Delima Pengurusan Bersatu Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Miri",
+  "sector": "Perkhidmatan",
+  "director": "Aziz Jaafar",
+  "address": "No. 2, Jalan Cempaka 6, Bintulu, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Delima Pengurusan Bersatu",
+   "DELIMA PENGURUSAN BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E079",
+  "name": "Kencana Komponen Global Sdn Bhd",
+  "state": "Sabah",
+  "district": "Kota Kinabalu",
+  "sector": "Elektrik & elektronik",
+  "director": "Tan Rahman",
+  "address": "No. 51, Jalan Mawar 7, Kota Kinabalu, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Kencana Komponen Global",
+   "KENCANA KOMPONEN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E080",
+  "name": "Cahaya Pengangkutan Maju Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Tengah",
+  "sector": "Pengangkutan & logistik",
+  "director": "Vimala Hashim",
+  "address": "No. 23, Lorong Industri 6, Seberang Perai Tengah, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Cahaya Pengangkutan Maju",
+   "CAHAYA PENGANGKUTAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E081",
+  "name": "Unggul Katering Jaya Sdn Bhd",
+  "state": "Selangor",
+  "district": "Gombak",
+  "sector": "Restoran & makanan",
+  "director": "Lee Fong",
+  "address": "No. 55, Jalan Rajawali 4, Petaling, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Unggul Katering Jaya",
+   "UNGGUL KATERING JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E082",
+  "name": "Orkid Kargo Global Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Kuching",
+  "sector": "Pengangkutan & logistik",
+  "director": "Kamal Ghani",
+  "address": "No. 10, Jalan Tun Razak 3, Sibu, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Orkid Kargo Global",
+   "ORKID KARGO GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E083",
+  "name": "Delima Katering Bersatu Sdn Bhd",
+  "state": "Melaka",
+  "district": "Melaka Tengah",
+  "sector": "Restoran & makanan",
+  "director": "Ahmad Idris",
+  "address": "No. 53, Jalan Perindustrian 7, Alor Gajah, Melaka",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Delima Katering Bersatu",
+   "DELIMA KATERING BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E084",
+  "name": "Nusantara Komponen Prima Sdn Bhd",
+  "state": "Kedah",
+  "district": "Kuala Muda",
+  "sector": "Elektrik & elektronik",
+  "director": "Chong Ghani",
+  "address": "No. 21, Jalan Cempaka 1, Kulim, Kedah",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Nusantara Komponen Prima",
+   "NUSANTARA KOMPONEN PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E085",
+  "name": "Mega Pengangkutan Jaya Sdn Bhd",
+  "state": "Melaka",
+  "district": "Melaka Tengah",
+  "sector": "Pengangkutan & logistik",
+  "director": "Umar Bakar",
+  "address": "No. 4, Jalan Rajawali 8, Alor Gajah, Melaka",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Mega Pengangkutan Jaya",
+   "MEGA PENGANGKUTAN JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E086",
+  "name": "Lestari Tekstil Bersatu Sdn Bhd",
+  "state": "Sabah",
+  "district": "Lahad Datu",
+  "sector": "Pembuatan",
+  "director": "Razak Pillai",
+  "address": "No. 75, Jalan Tun Razak 7, Tawau, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Lestari Tekstil Bersatu",
+   "LESTARI TEKSTIL BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E087",
+  "name": "Teguh Perkhidmatan Maju Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Tengah",
+  "sector": "Perkhidmatan",
+  "director": "Lina Sulaiman",
+  "address": "No. 30, Jalan Mawar 7, Timur Laut, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Teguh Perkhidmatan Maju",
+   "TEGUH PERKHIDMATAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E088",
+  "name": "Utama Runcit Utama Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Timur Laut",
+  "sector": "Runcit & borong",
+  "director": "Piri Ghani",
+  "address": "No. 25, Jalan Mawar 9, Seberang Perai Utara, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Utama Runcit Utama",
+   "UTAMA RUNCIT UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E089",
+  "name": "Cahaya Runcit Maju Sdn Bhd",
+  "state": "Selangor",
+  "district": "Gombak",
+  "sector": "Runcit & borong",
+  "director": "Ahmad Lazim",
+  "address": "No. 36, Jalan Kenari 9, Klang, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Cahaya Runcit Maju",
+   "CAHAYA RUNCIT MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E090",
+  "name": "Jaya Logistik Maju Sdn Bhd",
+  "state": "Selangor",
+  "district": "Klang",
+  "sector": "Pengangkutan & logistik",
+  "director": "Umar Lazim",
+  "address": "No. 32, Jalan Rajawali 1, Petaling, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Jaya Logistik Maju",
+   "JAYA LOGISTIK MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E091",
+  "name": "Orkid Logistik Prima Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Timur Laut",
+  "sector": "Pengangkutan & logistik",
+  "director": "Siti Teoh",
+  "address": "No. 71, Jalan Perindustrian 8, Seberang Perai Utara, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Orkid Logistik Prima",
+   "ORKID LOGISTIK PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E092",
+  "name": "Bumi Kargo Utama Sdn Bhd",
+  "state": "Selangor",
+  "district": "Klang",
+  "sector": "Pengangkutan & logistik",
+  "director": "Salmah Lazim",
+  "address": "No. 61, Jalan Perindustrian 9, Hulu Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Bumi Kargo Utama",
+   "BUMI KARGO UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E093",
+  "name": "Lestari Restoran Global Sdn Bhd",
+  "state": "Selangor",
+  "district": "Kuala Langat",
+  "sector": "Restoran & makanan",
+  "director": "Hana Wahab",
+  "address": "No. 58, Jalan Kenari 1, Kuala Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Lestari Restoran Global",
+   "LESTARI RESTORAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E094",
+  "name": "Teguh Teknologi Utama Sdn Bhd",
+  "state": "Selangor",
+  "district": "Klang",
+  "sector": "Elektrik & elektronik",
+  "director": "Kumar Sulaiman",
+  "address": "No. 53, Lorong Industri 3, Kuala Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Teguh Teknologi Utama",
+   "TEGUH TEKNOLOGI UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E095",
+  "name": "Perdana Pembersihan Global Sdn Bhd",
+  "state": "Sabah",
+  "district": "Sandakan",
+  "sector": "Perkhidmatan",
+  "director": "Chong Halim",
+  "address": "No. 66, Jalan Tun Razak 5, Sandakan, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Perdana Pembersihan Global",
+   "PERDANA PEMBERSIHAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E096",
+  "name": "Sri Komponen Global Sdn Bhd",
+  "state": "Kedah",
+  "district": "Langkawi",
+  "sector": "Elektrik & elektronik",
+  "director": "Yusri Jaafar",
+  "address": "No. 28, Jalan Perindustrian 6, Kulim, Kedah",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Sri Komponen Global",
+   "SRI KOMPONEN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E097",
+  "name": "Anggerik Pembinaan Global Sdn Bhd",
+  "state": "Pahang",
+  "district": "Bentong",
+  "sector": "Pembinaan",
+  "director": "Jamal Sulaiman",
+  "address": "No. 75, Jalan Tun Razak 2, Temerloh, Pahang",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Anggerik Pembinaan Global",
+   "ANGGERIK PEMBINAAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E098",
+  "name": "Bumi Sawit Prima Sdn Bhd",
+  "state": "Selangor",
+  "district": "Kuala Langat",
+  "sector": "Perladangan",
+  "director": "Mira Zainal",
+  "address": "No. 61, Jalan Rajawali 3, Hulu Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Bumi Sawit Prima",
+   "BUMI SAWIT PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E099",
+  "name": "Dunia Pengurusan Prima Sdn Bhd",
+  "state": "Johor",
+  "district": "Johor Bahru",
+  "sector": "Perkhidmatan",
+  "director": "Omar Halim",
+  "address": "No. 18, Lorong Industri 8, Segamat, Johor",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Dunia Pengurusan Prima",
+   "DUNIA PENGURUSAN PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E100",
+  "name": "Bayu Teknologi Bersatu Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Rembau",
+  "sector": "Elektrik & elektronik",
+  "director": "Wani Idris",
+  "address": "No. 26, Jalan Tun Razak 8, Seremban, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Bayu Teknologi Bersatu",
+   "BAYU TEKNOLOGI BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E101",
+  "name": "Maju Pasar Raya Prima Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Kepong",
+  "sector": "Runcit & borong",
+  "director": "Wong Wahab",
+  "address": "No. 23, Jalan Kenari 7, Segambut, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Maju Pasar Raya Prima",
+   "MAJU PASAR RAYA PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E102",
+  "name": "Gading Runcit Maju Sdn Bhd",
+  "state": "Selangor",
+  "district": "Klang",
+  "sector": "Runcit & borong",
+  "director": "Siti Sulaiman",
+  "address": "No. 69, Jalan Rajawali 2, Petaling, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Gading Runcit Maju",
+   "GADING RUNCIT MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E103",
+  "name": "Jaya Kargo Maju Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Pengangkutan & logistik",
+  "director": "Vimala Khoo",
+  "address": "No. 74, Jalan Cempaka 1, Klang, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Jaya Kargo Maju",
+   "JAYA KARGO MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E104",
+  "name": "Unggul Logistik Utama Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Segambut",
+  "sector": "Pengangkutan & logistik",
+  "director": "Tan Chan",
+  "address": "No. 61, Jalan Mawar 5, Cheras, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Unggul Logistik Utama",
+   "UNGGUL LOGISTIK UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E105",
+  "name": "Delima Pasar Raya Global Sdn Bhd",
+  "state": "Johor",
+  "district": "Johor Bahru",
+  "sector": "Runcit & borong",
+  "director": "Lee Lazim",
+  "address": "No. 59, Lorong Industri 7, Johor Bahru, Johor",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Delima Pasar Raya Global",
+   "DELIMA PASAR RAYA GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E106",
+  "name": "Mega Struktur Global Sdn Bhd",
+  "state": "Perak",
+  "district": "Kerian",
+  "sector": "Pembinaan",
+  "director": "Farah Pillai",
+  "address": "No. 47, Jalan Perindustrian 9, Kinta, Perak",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Mega Struktur Global",
+   "MEGA STRUKTUR GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E107",
+  "name": "Bayu Tekstil Maju Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Kepong",
+  "sector": "Pembuatan",
+  "director": "Wong Sulaiman",
+  "address": "No. 70, Jalan Mawar 8, Kepong, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Bayu Tekstil Maju",
+   "BAYU TEKSTIL MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E108",
+  "name": "Wawasan Kejuruteraan Jaya Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Pembinaan",
+  "director": "Tan Jaafar",
+  "address": "No. 39, Jalan Perindustrian 3, Hulu Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Wawasan Kejuruteraan Jaya",
+   "WAWASAN KEJURUTERAAN JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E109",
+  "name": "Bayu Perkhidmatan Global Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Barat Daya",
+  "sector": "Perkhidmatan",
+  "director": "Kamal Effendi",
+  "address": "No. 47, Jalan Cempaka 6, Barat Daya, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Bayu Perkhidmatan Global",
+   "BAYU PERKHIDMATAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E110",
+  "name": "Perdana Pembersihan Bersatu Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Perkhidmatan",
+  "director": "Hana Daud",
+  "address": "No. 40, Jalan Mawar 8, Hulu Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Perdana Pembersihan Bersatu",
+   "PERDANA PEMBERSIHAN BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E111",
+  "name": "Suria Runcit Jaya Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Runcit & borong",
+  "director": "Umar Ooi",
+  "address": "No. 26, Jalan Rajawali 3, Petaling, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Suria Runcit Jaya",
+   "SURIA RUNCIT JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E112",
+  "name": "Mewah Makanan Maju Sdn Bhd",
+  "state": "Perak",
+  "district": "Kinta",
+  "sector": "Restoran & makanan",
+  "director": "Lim Ghani",
+  "address": "No. 14, Jalan Cempaka 7, Kinta, Perak",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Mewah Makanan Maju",
+   "MEWAH MAKANAN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E113",
+  "name": "Bayu Makanan Utama Sdn Bhd",
+  "state": "Perak",
+  "district": "Kerian",
+  "sector": "Restoran & makanan",
+  "director": "Umar Foo",
+  "address": "No. 42, Jalan Perindustrian 4, Kerian, Perak",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Bayu Makanan Utama",
+   "BAYU MAKANAN UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E114",
+  "name": "Zamrud Perabot Jaya Sdn Bhd",
+  "state": "Selangor",
+  "district": "Hulu Langat",
+  "sector": "Pembuatan",
+  "director": "Ivan Fong",
+  "address": "No. 33, Jalan Perindustrian 3, Hulu Langat, Selangor",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Zamrud Perabot Jaya",
+   "ZAMRUD PERABOT JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E115",
+  "name": "Wawasan Teknologi Jaya Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Utara",
+  "sector": "Elektrik & elektronik",
+  "director": "Piri Halim",
+  "address": "No. 38, Jalan Kenari 5, Barat Daya, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Wawasan Teknologi Jaya",
+   "WAWASAN TEKNOLOGI JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E116",
+  "name": "Anggerik Estet Jaya Sdn Bhd",
+  "state": "Sabah",
+  "district": "Tawau",
+  "sector": "Perladangan",
+  "director": "Kamal Rahman",
+  "address": "No. 27, Jalan Mawar 4, Tawau, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Anggerik Estet Jaya",
+   "ANGGERIK ESTET JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E117",
+  "name": "Intan Logistik Prima Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Seremban",
+  "sector": "Pengangkutan & logistik",
+  "director": "Tariq Bakar",
+  "address": "No. 25, Jalan Mawar 3, Seremban, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Intan Logistik Prima",
+   "INTAN LOGISTIK PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E118",
+  "name": "Gemilang Pembuatan Prima Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Kuching",
+  "sector": "Pembuatan",
+  "director": "Wong Abdullah",
+  "address": "No. 43, Jalan Rajawali 2, Bintulu, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Gemilang Pembuatan Prima",
+   "GEMILANG PEMBUATAN PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E119",
+  "name": "Perdana Sawit Maju Sdn Bhd",
+  "state": "Terengganu",
+  "district": "Kemaman",
+  "sector": "Perladangan",
+  "director": "Siti Hashim",
+  "address": "No. 54, Jalan Cempaka 5, Kuala Terengganu, Terengganu",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Perdana Sawit Maju",
+   "PERDANA SAWIT MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E120",
+  "name": "Anggerik Pasar Raya Global Sdn Bhd",
+  "state": "Perak",
+  "district": "Kinta",
+  "sector": "Runcit & borong",
+  "director": "Piri Khoo",
+  "address": "No. 6, Lorong Industri 8, Kerian, Perak",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Anggerik Pasar Raya Global",
+   "ANGGERIK PASAR RAYA GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E121",
+  "name": "Bumi Struktur Jaya Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Sibu",
+  "sector": "Pembinaan",
+  "director": "Mohd Nasir",
+  "address": "No. 71, Jalan Cempaka 7, Bintulu, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Bumi Struktur Jaya",
+   "BUMI STRUKTUR JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E122",
+  "name": "Mewah Katering Utama Sdn Bhd",
+  "state": "Sarawak",
+  "district": "Miri",
+  "sector": "Restoran & makanan",
+  "director": "Ivan Ooi",
+  "address": "No. 38, Jalan Mawar 8, Miri, Sarawak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Mewah Katering Utama",
+   "MEWAH KATERING UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E123",
+  "name": "Cahaya Komponen Maju Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Jempol",
+  "sector": "Elektrik & elektronik",
+  "director": "Chong Abdullah",
+  "address": "No. 58, Lorong Industri 4, Rembau, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 250,
+  "aliases": [
+   "Cahaya Komponen Maju",
+   "CAHAYA KOMPONEN MAJU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E124",
+  "name": "Unggul Kargo Utama Sdn Bhd",
+  "state": "Pulau Pinang",
+  "district": "Seberang Perai Tengah",
+  "sector": "Pengangkutan & logistik",
+  "director": "Tariq Ghani",
+  "address": "No. 41, Jalan Rajawali 1, Seberang Perai Tengah, Pulau Pinang",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Unggul Kargo Utama",
+   "UNGGUL KARGO UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E125",
+  "name": "Era Perkhidmatan Bersatu Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Rembau",
+  "sector": "Perkhidmatan",
+  "director": "Umar Daud",
+  "address": "No. 64, Jalan Kenari 4, Rembau, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 120,
+  "aliases": [
+   "Era Perkhidmatan Bersatu",
+   "ERA PERKHIDMATAN BERSATU SDN. BHD."
+  ]
+ },
+ {
+  "id": "E126",
+  "name": "Delima Estet Jaya Sdn Bhd",
+  "state": "W.P. Labuan",
+  "district": "Labuan",
+  "sector": "Perladangan",
+  "director": "Naim Rahman",
+  "address": "No. 44, Jalan Mawar 8, Labuan, W.P. Labuan",
+  "parent": null,
+  "group": null,
+  "size": 60,
+  "aliases": [
+   "Delima Estet Jaya",
+   "DELIMA ESTET JAYA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E127",
+  "name": "Intan Makanan Prima Sdn Bhd",
+  "state": "Perak",
+  "district": "Larut Matang",
+  "sector": "Restoran & makanan",
+  "director": "Tan Idris",
+  "address": "No. 13, Jalan Tun Razak 1, Larut Matang, Perak",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Intan Makanan Prima",
+   "INTAN MAKANAN PRIMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E128",
+  "name": "Sri Kejuruteraan Global Sdn Bhd",
+  "state": "Sabah",
+  "district": "Tawau",
+  "sector": "Pembinaan",
+  "director": "Yusri Ooi",
+  "address": "No. 25, Jalan Rajawali 7, Lahad Datu, Sabah",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Sri Kejuruteraan Global",
+   "SRI KEJURUTERAAN GLOBAL SDN. BHD."
+  ]
+ },
+ {
+  "id": "E129",
+  "name": "Suria Komponen Utama Sdn Bhd",
+  "state": "W.P. Kuala Lumpur",
+  "district": "Lembah Pantai",
+  "sector": "Elektrik & elektronik",
+  "director": "Tan Sulaiman",
+  "address": "No. 56, Jalan Rajawali 9, Cheras, W.P. Kuala Lumpur",
+  "parent": null,
+  "group": null,
+  "size": 15,
+  "aliases": [
+   "Suria Komponen Utama",
+   "SURIA KOMPONEN UTAMA SDN. BHD."
+  ]
+ },
+ {
+  "id": "E130",
+  "name": "Bayu Komponen Maju Sdn Bhd",
+  "state": "Negeri Sembilan",
+  "district": "Jempol",
+  "sector": "Elektrik & elektronik",
+  "director": "Salmah Ghani",
+  "address": "No. 5, Jalan Kenari 6, Port Dickson, Negeri Sembilan",
+  "parent": null,
+  "group": null,
+  "size": 30,
+  "aliases": [
+   "Bayu Komponen Maju",
+   "BAYU KOMPONEN MAJU SDN. BHD."
+  ]
+ }
+]

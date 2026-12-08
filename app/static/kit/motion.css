@@ -1,0 +1,107 @@
+﻿/* KESUMA AI motion: short, soft and only where it explains something.
+   Everything here runs only when <html> has .kai-motion (set by motion.js). Reduced-motion devices and automated
+   tests do not get the class, so they see each page in its final state at once. */
+:root {
+  --kai-ease: cubic-bezier(.22, 1, .36, 1);   /* ease-out: fast start, soft landing, no overshoot */
+  --kai-ease-io: cubic-bezier(.65, 0, .35, 1);
+  --kai-t1: 160ms;
+  --kai-t2: 280ms;
+  --kai-t3: 450ms;
+  --kai-t4: 700ms;
+}
+
+/* Page opening: hero lines rise one after another */
+.kai-motion .kai-hero .kai-crumbs, .kai-motion .kai-hero h1, .kai-motion .kai-hero p,
+.kai-motion .kai-hero-actions, .kai-motion .kai-hero .hub-facts { animation: kai-rise var(--kai-t3) var(--kai-ease) both; }
+.kai-motion .kai-hero h1 { animation-delay: 60ms; }
+.kai-motion .kai-hero p { animation-delay: 120ms; }
+.kai-motion .kai-hero-actions, .kai-motion .kai-hero .hub-facts { animation-delay: 180ms; }
+
+/* Main content and any grid of cards rise in order (also when a page adds them later) */
+.kai-motion .kai-main > .kai-wrap > *, .kai-motion .kai-main .kai-grid > *, .kai-motion .kai-stats > * {
+  animation: kai-rise var(--kai-t3) var(--kai-ease) both;
+}
+.kai-motion .kai-main > .kai-wrap > :nth-child(2), .kai-motion .kai-grid > :nth-child(2), .kai-motion .kai-stats > :nth-child(2) { animation-delay: 60ms; }
+.kai-motion .kai-main > .kai-wrap > :nth-child(3), .kai-motion .kai-grid > :nth-child(3), .kai-motion .kai-stats > :nth-child(3) { animation-delay: 120ms; }
+.kai-motion .kai-main > .kai-wrap > :nth-child(4), .kai-motion .kai-grid > :nth-child(4), .kai-motion .kai-stats > :nth-child(4) { animation-delay: 180ms; }
+.kai-motion .kai-main > .kai-wrap > :nth-child(5), .kai-motion .kai-grid > :nth-child(5), .kai-motion .kai-stats > :nth-child(5) { animation-delay: 240ms; }
+.kai-motion .kai-main > .kai-wrap > :nth-child(n+6), .kai-motion .kai-grid > :nth-child(n+6), .kai-motion .kai-stats > :nth-child(n+6) { animation-delay: 300ms; }
+
+/* Scroll reveal (KAI.reveal) */
+.kai-motion .kai-r { opacity: 0; transform: translateY(14px); }
+.kai-motion .kai-r.kai-in { opacity: 1; transform: none; transition: opacity var(--kai-t3) var(--kai-ease), transform var(--kai-t3) var(--kai-ease); transition-delay: var(--kai-d, 0ms); }
+
+/* Buttons and chips: lift a little on hover, press down on click */
+.kai-motion .kai-btn, .kai-motion .kai-chip { transition: transform var(--kai-t1) var(--kai-ease), box-shadow var(--kai-t2) var(--kai-ease), background-color var(--kai-t2) var(--kai-ease), color var(--kai-t2) var(--kai-ease), border-color var(--kai-t2) var(--kai-ease); }
+.kai-motion .kai-btn:hover:not(:disabled) { transform: translateY(-1px); }
+.kai-motion .kai-btn:active:not(:disabled), .kai-motion .kai-chip:active { transform: translateY(0) scale(.97); }
+
+/* Chat bubbles arrive from their own side */
+.kai-motion .kai-msg.user { animation: kai-from-right var(--kai-t2) var(--kai-ease) both; }
+.kai-motion .kai-msg.bot { animation: kai-from-left var(--kai-t2) var(--kai-ease) both; }
+
+/* Steps bar: the line fills, the tick pops in, the current step glows softly twice */
+.kai-stepper li::after { background: linear-gradient(var(--kai-green), var(--kai-green)) left / 0 100% no-repeat, var(--kai-line); }
+.kai-stepper li.done::after { background: linear-gradient(var(--kai-green), var(--kai-green)) left / 100% 100% no-repeat, var(--kai-line); }
+.kai-motion .kai-stepper li::after { transition: background-size var(--kai-t3) var(--kai-ease); }
+.kai-motion .kai-stepper li.done::before { animation: kai-step-pop var(--kai-t2) var(--kai-ease) both; }
+.kai-motion .kai-stepper li.now::before { animation: kai-glow 1.6s var(--kai-ease) 2; }
+.kai-motion .kai-timeline li.done::before { animation: kai-pop-dot var(--kai-t2) var(--kai-ease) both; }
+.kai-motion .kai-timeline li.now::before { animation: kai-pulse 1.4s 3; }
+
+/* Drawn tick (KAI.tick()) */
+.kai-tick { width: 1.05em; height: 1.05em; vertical-align: -0.17em; flex: none; }
+.kai-tick path { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 26; stroke-dashoffset: 0; }
+.kai-motion .kai-tick path { animation: kai-draw var(--kai-t3) var(--kai-ease) both; animation-delay: var(--kai-d, 0ms); }
+.kai-demo-bar .txt .kai-tick { margin-right: 6px; color: var(--kai-green); }
+
+/* Fold-out icon: + turns into - (the content opens smoothly in motion.js) */
+.kai-more > summary::after { content: ""; width: 14px; height: 14px; flex: none; transform: none;
+  background: linear-gradient(var(--kai-blue), var(--kai-blue)) center / 14px 2px no-repeat,
+              linear-gradient(var(--kai-blue), var(--kai-blue)) center / 2px 14px no-repeat; }
+.kai-more[open] > summary::after { content: ""; background-size: 14px 2px, 2px 0; transform: rotate(180deg); }
+.kai-motion .kai-more > summary::after { transition: background-size var(--kai-t2) var(--kai-ease), transform var(--kai-t2) var(--kai-ease); }
+
+/* Loading placeholders (KAI.skeleton()) */
+.kai-skel-box { display: block; }
+.kai-skel { display: block; height: 14px; border-radius: 7px; background: linear-gradient(90deg, #EEF1F8 25%, #DFE5F3 37%, #EEF1F8 63%) 0 0 / 400% 100%; }
+.kai-skel + .kai-skel { margin-top: 10px; }
+.kai-skel.title { height: 22px; width: 55%; }
+.kai-motion .kai-skel { animation: kai-shimmer 1.3s linear infinite; }
+
+/* Ring that fills to a value (KAI.ring()) */
+.kai-ring { position: relative; display: inline-grid; place-items: center; flex: none; }
+.kai-ring svg { transform: rotate(-90deg); display: block; }
+.kai-ring .track { stroke: var(--kai-line); }
+.kai-ring .bar { stroke: var(--kai-ring, var(--kai-green)); stroke-linecap: round; }
+.kai-ring b { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; font-size: .95em; color: var(--kai-navy); }
+
+/* Rolling digits (KAI.roll()) */
+.kai-roll { display: inline-flex; vertical-align: bottom; }
+.kai-roll > span { display: inline-block; height: 1.2em; line-height: 1.2em; overflow: hidden; }
+.kai-roll > span > span { display: block; transition: transform var(--kai-t4) var(--kai-ease); }
+.kai-roll > span > span > span { display: block; height: 1.2em; }
+
+/* Tab bar: one red underline that slides to the current solution */
+.kai-switcher .kai-wrap { position: relative; }
+.kai-switcher.has-ind a.on { border-color: transparent; }
+.kai-switcher .kai-ind { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--kai-red); border-radius: 3px 3px 0 0; pointer-events: none; }
+.kai-motion .kai-switcher .kai-ind { transition: transform var(--kai-t3) var(--kai-ease), width var(--kai-t3) var(--kai-ease); }
+
+/* Toasts slide up */
+.kai-motion .kai-toast { animation: kai-toast-in var(--kai-t2) var(--kai-ease) both; }
+
+@keyframes kai-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes kai-from-left { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+@keyframes kai-from-right { from { opacity: 0; transform: translateX(12px); } to { opacity: 1; transform: none; } }
+@keyframes kai-step-pop { 0% { transform: translateX(-50%) scale(.6); opacity: 0; } 100% { transform: translateX(-50%) scale(1); opacity: 1; } }
+@keyframes kai-pop-dot { 0% { transform: scale(.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes kai-glow { 0% { box-shadow: 0 0 0 0 rgba(200, 14, 47, .35); } 70% { box-shadow: 0 0 0 9px rgba(200, 14, 47, 0); } 100% { box-shadow: 0 0 0 4px rgba(200, 14, 47, .12); } }
+@keyframes kai-draw { from { stroke-dashoffset: 26; } to { stroke-dashoffset: 0; } }
+@keyframes kai-shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@keyframes kai-toast-in { from { opacity: 0; transform: translate(-50%, 10px); } to { opacity: 1; transform: translate(-50%, 0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .kai-skel { animation: none !important; }
+  .kai-r { opacity: 1 !important; transform: none !important; }
+}

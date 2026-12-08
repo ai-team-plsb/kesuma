@@ -1,0 +1,13 @@
+{
+ "label": "Data sintetik untuk demo",
+ "generated_for_end": "2026-12-07",
+ "days": 90,
+ "seed": 20260607,
+ "counts": {
+  "complaints": 354,
+  "accidents": 75,
+  "posts": 202,
+  "employers": 130
+ },
+ "note": "Semua majikan, individu, alamat dan hantaran adalah rekaan. Tarikh dianjak supaya data sentiasa berakhir hari ini."
+}

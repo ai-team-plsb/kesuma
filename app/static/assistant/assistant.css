@@ -1,0 +1,164 @@
+/* KESUMA AI assistant page (portal chat + embed panel). Builds on /ai/kit/kit.css. */
+.as-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.as-wrap { padding-top: 22px; }
+.as-main { display: grid; gap: 22px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+.as-side > * + * { margin-top: 14px; }
+.as-how { margin: 4px 0 8px 20px; padding: 0; }
+.as-how li { margin: 3px 0; }
+.as-sources { list-style: none; margin: 0; padding: 0; }
+.as-sources li { padding: 7px 0; border-top: 1px solid var(--kai-line); }
+.as-sources li:first-child { border-top: 0; }
+.as-sources a { color: var(--kai-blue); overflow-wrap: anywhere; }
+
+/* Chat panel: header, scrolling messages, pinned composer */
+.as-card { display: flex; flex-direction: column; height: min(82vh, 780px); min-height: 560px; padding: 0; overflow: hidden; position: relative; }
+.as-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--kai-line); flex: none; }
+.as-title { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.as-title strong { color: var(--kai-navy); font-size: 19px; }
+.as-langsel { flex: none; }
+.as-langsel select { min-width: 150px; padding: 8px 10px; font-size: 15px; min-height: 44px; }
+#as-demoslot:empty { display: none; }
+#as-demoslot { padding: 10px 14px 0; flex: none; }
+#as-demoslot .kai-demo-bar { margin: 0; }
+.as-chat { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; scroll-behavior: smooth; background: var(--kai-bg); }
+.as-chat .kai-msg { max-width: 94%; }
+.as-chat .kai-msg.user { max-width: 84%; }
+.as-chips { flex: none; padding: 8px 14px 6px; background: var(--kai-bg); border-top: 1px solid var(--kai-line); }
+.as-chips .kai-chip { white-space: nowrap; font-size: 14px; min-height: 36px; }
+.as-foot { flex: none; border-top: 1px solid var(--kai-line); background: #fff; padding: 10px 14px 10px; }
+.as-composer { display: flex; gap: 8px; align-items: flex-end; }
+.as-input { flex: 1; min-width: 0; min-height: 48px; height: 48px; max-height: 120px; resize: none; padding: 12px 14px; font-size: 16px; line-height: 1.3; }
+.as-btn { flex: none; width: 48px; height: 48px; padding: 0; }
+.as-btn svg { width: 22px; height: 22px; fill: currentColor; }
+.as-btn.recording { background: var(--kai-red); animation: kai-pulse 1.2s infinite; }
+.as-hint { margin-top: 6px; font-size: 13px; line-height: 1.3; }
+.as-hint.warn { color: #7A2A00; }
+.as-rec { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-weight: 700; color: var(--kai-red); font-size: 14px; }
+.as-rec[hidden] { display: none; }
+.as-rec i { width: 10px; height: 10px; border-radius: 50%; background: var(--kai-red); animation: kai-pulse 1.2s infinite; }
+.as-rec-h { font-weight: 400; color: var(--kai-muted); }
+
+/* Empty state */
+.as-empty { margin: auto; text-align: center; width: 100%; max-width: 640px; padding: 4px 0; }
+.as-empty-ic { width: 56px; height: 56px; border-radius: 50%; background: var(--kai-navy); color: #fff; display: inline-flex; align-items: center; justify-content: center; }
+.as-empty-ic svg { width: 28px; height: 28px; fill: currentColor; }
+.as-empty h3 { margin: 10px 0 4px; font-size: 22px; }
+.as-langs-line { color: var(--kai-muted); font-size: 14px; margin: 0 0 14px; }
+.as-cards { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); text-align: left; }
+.as-sug { background: #fff; border: 1px solid var(--kai-line); border-radius: 12px; padding: 11px 13px; font: 600 15px/1.35 var(--kai-font); color: var(--kai-text); cursor: pointer; min-height: 64px; display: flex; flex-direction: column; gap: 5px; text-align: left; }
+.as-sug:hover { border-color: var(--kai-navy); box-shadow: var(--kai-shadow); }
+.as-tag { align-self: flex-start; font-size: 11.5px; font-weight: 700; letter-spacing: .03em; background: #E8ECF8; color: var(--kai-navy); border-radius: 999px; padding: 1px 8px; }
+
+/* Answer bubble */
+.as-bubble .as-sum { font-weight: 700; font-size: 17px; line-height: 1.4; color: var(--kai-navy); margin: 0 0 4px; }
+.as-bubble .kai-steps { margin: 8px 0 8px; }
+.as-bubble .kai-note { margin: 8px 0; }
+.as-meta { font-size: 12.5px; color: var(--kai-muted); margin-bottom: 6px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.as-sec-title { font-weight: 700; color: var(--kai-red-dark); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; margin: 12px 0 2px; }
+.as-bubble .kai-cite { margin-top: 8px; }
+.as-bubble .kai-cite blockquote { font-size: 14.5px; max-height: 180px; overflow-y: auto; border-left: 2px solid #E8C5CB; padding-left: 10px; margin-top: 8px; }
+.as-gist { margin-top: 8px; font-size: 14.5px; color: #20253A; }
+.as-gist b { color: var(--kai-navy); }
+.as-qnote { font-size: 12.5px; color: var(--kai-muted); margin-top: 6px; overflow-wrap: anywhere; }
+.as-bubble .kai-more { margin-top: 8px; }
+.as-bubble .kai-more > summary { font-size: 14.5px; padding: 10px 12px; }
+.as-bubble .kai-more .kai-cite { margin-top: 0; border-left-width: 3px; }
+.as-agency { border: 1px solid var(--kai-line); border-radius: 10px; background: #F8FAFF; padding: 9px 12px; margin-top: 8px; font-size: 14.5px; }
+.as-agency strong { color: var(--kai-navy); }
+.as-agency-row { display: flex; gap: 2px 14px; flex-wrap: wrap; margin-top: 3px; }
+.as-agency a { color: var(--kai-blue); overflow-wrap: anywhere; }
+.as-agency-other { color: var(--kai-muted); font-size: 13px; margin-top: 6px; }
+.as-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.as-actions .kai-btn { min-height: 44px; padding: 8px 16px; font-size: 15px; justify-content: center; flex: 1 1 140px; max-width: 220px; }
+.as-actions .as-svg svg { width: 18px; height: 18px; }
+.as-voice-note { font-size: 13px; color: #7A2A00; background: #FFF4E5; border-radius: 8px; padding: 6px 10px; margin-top: 8px; }
+.as-follow { margin-top: 12px; }
+.as-follow .kai-chip { min-height: 36px; white-space: nowrap; }
+.as-disc { margin-top: 10px; font-size: 12.5px; color: var(--kai-muted); }
+.as-urgent { border-left: 4px solid var(--kai-red); }
+.as-svg { display: inline-flex; align-items: center; }
+.as-svg svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* Voice-note bubble */
+.as-vnote { display: flex; align-items: center; gap: 10px; min-width: 210px; }
+.as-play { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; color: var(--kai-navy); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.as-play svg { width: 18px; height: 18px; fill: currentColor; margin-left: 2px; }
+.as-wave { display: flex; align-items: center; gap: 2px; height: 28px; flex: 1; }
+.as-wave i { display: block; width: 3px; border-radius: 2px; background: rgba(255, 255, 255, .5); }
+.as-wave i.on { background: #fff; }
+.as-vdur { font-size: 12px; opacity: .9; flex: none; }
+.as-transcript { margin-top: 6px; font-size: 15px; min-height: 1.2em; }
+.as-demo-tag { display: block; font-size: 11px; opacity: .8; margin-top: 3px; }
+
+/* Embed: 410 x ~640 floating panel, compact chat only */
+html.as-embed .as-hero, html.as-embed .kai-switcher, html.as-embed .as-side, html.as-embed .as-title .kai-muted { display: none !important; }
+html.as-embed body, html.as-embed .kai-main { background: #fff; }
+html.as-embed .kai-main { padding: 0; }
+html.as-embed .as-wrap { padding: 0; max-width: none; }
+html.as-embed .as-main { display: block; }
+html.as-embed .as-card { height: 100vh; min-height: 0; border: 0; border-radius: 0; box-shadow: none; }
+html.as-embed .as-head { padding: 10px 12px; }
+html.as-embed .as-title strong { font-size: 16px; }
+html.as-embed .as-langsel select { min-width: 120px; padding: 6px 8px; font-size: 14px; min-height: 40px; }
+html.as-embed .as-chat { padding: 12px; }
+html.as-embed .as-chat .kai-msg { font-size: 15px; padding: 10px 12px; max-width: 98%; }
+html.as-embed .as-chat .kai-msg.user { max-width: 92%; }
+html.as-embed .as-cards { grid-template-columns: 1fr; gap: 8px; }
+html.as-embed .as-sug { min-height: 0; padding: 9px 12px; font-size: 14.5px; }
+html.as-embed .as-empty h3 { font-size: 19px; margin-top: 6px; }
+html.as-embed .as-empty-ic { width: 44px; height: 44px; }
+html.as-embed .as-hint { display: none; }
+html.as-embed .as-foot { padding: 8px 10px; }
+html.as-embed .as-bubble .as-sum { font-size: 16px; }
+
+@media (max-width: 900px) {
+  .as-main { grid-template-columns: 1fr; }
+  .as-card { height: 78vh; min-height: 520px; }
+}
+@media (max-width: 520px) {
+  .as-cards { grid-template-columns: 1fr; }
+  .as-head { padding: 10px 12px; }
+  .as-title strong { font-size: 17px; }
+  .as-title .kai-muted { display: none; }
+  .as-langsel select { min-width: 0; width: 132px; }
+  .as-chat { padding: 12px; }
+  .as-chat .kai-msg { max-width: 100%; }
+  .as-chat .kai-msg.user { max-width: 92%; }
+  .as-actions .kai-btn { max-width: none; }
+  .as-hint { display: none; }
+}
+
+/* compact hero so the chat starts higher */
+.as-hero { padding: 18px 0 18px; }
+.as-hero h1 { font-size: 30px; margin: 4px 0 6px; }
+.as-hero p { font-size: 16px; }
+.as-hero .kai-hero-actions { margin-top: 12px; }
+.as-wrap { padding-top: 14px; }
+.as-card { height: clamp(560px, calc(100vh - 120px), 720px); }
+@media (max-width: 900px) { .as-card { height: 78vh; min-height: 520px; } }
+@media (max-width: 520px) { .as-empty h3 { font-size: 19px; } .as-hero h1 { font-size: 25px; } }
+html.as-embed .as-langsel select { min-width: 0; width: 140px; }
+
+/* Motion (only when the kit allows it: html.kai-motion) */
+.as-rec .as-bars { display: inline-flex; align-items: center; gap: 3px; height: 22px; }
+.as-bars i { display: block; width: 3px; height: 20px; border-radius: 2px; background: var(--kai-red); transform: scaleY(.3); transform-origin: center; }
+.as-rec > i { display: none; }
+.kai-motion .as-bars:not(.live) i { animation: as-idle 1.1s ease-in-out infinite; }
+.kai-motion .as-bars:not(.live) i:nth-child(2) { animation-delay: .12s; }
+.kai-motion .as-bars:not(.live) i:nth-child(3) { animation-delay: .24s; }
+.kai-motion .as-bars:not(.live) i:nth-child(4) { animation-delay: .36s; }
+.kai-motion .as-bars:not(.live) i:nth-child(5) { animation-delay: .48s; }
+.kai-motion .as-bars:not(.live) i:nth-child(6) { animation-delay: .6s; }
+.kai-motion .as-bars.live i { transition: transform 70ms linear; }
+@keyframes as-idle { 0%, 100% { transform: scaleY(.25); } 50% { transform: scaleY(.7); } }
+.as-eq-sm { display: inline-flex; align-items: flex-end; gap: 2px; height: 16px; width: 14px; }
+.as-eq-sm i { display: block; width: 3px; height: 100%; background: currentColor; border-radius: 1px; transform-origin: bottom; transform: scaleY(.5); }
+.kai-motion .as-eq-sm i { animation: as-eq .7s ease-in-out infinite; }
+.kai-motion .as-eq-sm i:nth-child(2) { animation-delay: .15s; }
+.kai-motion .as-eq-sm i:nth-child(3) { animation-delay: .3s; }
+@keyframes as-eq { 0%, 100% { transform: scaleY(.25); } 50% { transform: scaleY(1); } }
+.as-mark { background: linear-gradient(#FFE27A, #FFE27A) no-repeat left center / 100% 100%; color: inherit; padding: 0 1px; border-radius: 2px; }
+.kai-motion .as-mark { background-size: 0% 100%; transition: background-size 700ms var(--kai-ease); }
+.kai-motion .as-mark.on { background-size: 100% 100%; }
+.as-rec .as-bars i { width: 3px; height: 20px; border-radius: 2px; animation: none; }
+.kai-motion .as-rec .as-bars:not(.live) i { animation: as-idle 1.1s ease-in-out infinite; }

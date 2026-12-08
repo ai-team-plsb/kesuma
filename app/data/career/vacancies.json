@@ -1,0 +1,1285 @@
+{
+ "_note": "Data contoh (sintetik), bukan iklan sebenar MyFutureJobs. Majikan rekaan. Julat gaji munasabah (anggaran sendiri). 'days_ago' ialah umur iklan relatif kepada hari ini.",
+ "real_search": "https://www.myfuturejobs.gov.my/",
+ "vacancies": [
+  {
+   "id": "V001",
+   "title": "Operator Pengeluaran Kanan (SMT)",
+   "masco": "8212",
+   "employer": "Kencana Mikrotek Sdn Bhd",
+   "town": "Batu Pahat",
+   "state": "Johor",
+   "salary_min": 2300,
+   "salary_max": 3000,
+   "required": [
+    "smt",
+    "machine_operation",
+    "qc_inspection",
+    "esd"
+   ],
+   "nice": [
+    "plc",
+    "lean_5s",
+    "ipc_standards"
+   ],
+   "days_ago": 2,
+   "type": "Tetap"
+  },
+  {
+   "id": "V002",
+   "title": "Juruteknik Penyelenggaraan Pengeluaran",
+   "masco": "3119",
+   "employer": "Mutiara Automasi Sdn Bhd",
+   "town": "Senai",
+   "state": "Johor",
+   "salary_min": 2700,
+   "salary_max": 3500,
+   "required": [
+    "troubleshooting",
+    "preventive_maintenance",
+    "plc",
+    "electrical_wiring"
+   ],
+   "nice": [
+    "pneumatic_hydraulic",
+    "sensors_control"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V003",
+   "title": "Pembantu Juruteknik Automasi (Latihan)",
+   "masco": "3113",
+   "employer": "Delima Kawalan Industri Sdn Bhd",
+   "town": "Batu Pahat",
+   "state": "Johor",
+   "salary_min": 2200,
+   "salary_max": 2900,
+   "required": [
+    "electronics_basic",
+    "troubleshooting",
+    "plc"
+   ],
+   "nice": [
+    "hmi_scada",
+    "pneumatic_hydraulic",
+    "machine_operation"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V004",
+   "title": "Penyelia Talian Pengeluaran (Elektronik)",
+   "masco": "3122",
+   "employer": "Bayu Presisi Elektronik Sdn Bhd",
+   "town": "Skudai",
+   "state": "Johor",
+   "salary_min": 3200,
+   "salary_max": 4300,
+   "required": [
+    "leadership",
+    "smt",
+    "qc_inspection",
+    "production_planning"
+   ],
+   "nice": [
+    "plc",
+    "spc",
+    "lean_5s",
+    "shift_work"
+   ],
+   "days_ago": 1,
+   "type": "Tetap"
+  },
+  {
+   "id": "V005",
+   "title": "Juruteknik Mesin SMT",
+   "masco": "3114",
+   "employer": "Kilat Mikro Semikonduktor Sdn Bhd",
+   "town": "Johor Bahru",
+   "state": "Johor",
+   "salary_min": 2800,
+   "salary_max": 3700,
+   "required": [
+    "smt",
+    "troubleshooting",
+    "machine_operation",
+    "esd"
+   ],
+   "nice": [
+    "plc",
+    "ipc_standards",
+    "preventive_maintenance"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V006",
+   "title": "Juruteknik Kawalan Kualiti (QC)",
+   "masco": "3119",
+   "employer": "Seri Teknik Ketepatan Sdn Bhd",
+   "town": "Batu Pahat",
+   "state": "Johor",
+   "salary_min": 2400,
+   "salary_max": 3200,
+   "required": [
+    "qc_inspection",
+    "metrology",
+    "iso_sop"
+   ],
+   "nice": [
+    "spc",
+    "lean_5s",
+    "aoi_xray"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V007",
+   "title": "Operator Mesin Automasi (Syif)",
+   "masco": "8212",
+   "employer": "Anggerik Elektrik Sdn Bhd",
+   "town": "Pontian",
+   "state": "Johor",
+   "salary_min": 2100,
+   "salary_max": 2800,
+   "required": [
+    "machine_operation",
+    "qc_inspection",
+    "shift_work"
+   ],
+   "nice": [
+    "plc",
+    "hmi_scada",
+    "smt",
+    "esd"
+   ],
+   "days_ago": 2,
+   "type": "Tetap"
+  },
+  {
+   "id": "V008",
+   "title": "Pemasang Peralatan Elektronik Kanan",
+   "masco": "8212",
+   "employer": "Citra Komponen Sdn Bhd",
+   "town": "Kluang",
+   "state": "Johor",
+   "salary_min": 2000,
+   "salary_max": 2700,
+   "required": [
+    "soldering",
+    "electronics_basic",
+    "qc_inspection"
+   ],
+   "nice": [
+    "plc",
+    "smt",
+    "esd",
+    "ipc_standards"
+   ],
+   "days_ago": 7,
+   "type": "Tetap"
+  },
+  {
+   "id": "V009",
+   "title": "Inspektor QC Elektronik (AOI)",
+   "masco": "3119",
+   "employer": "Zamrud Optik Elektronik Sdn Bhd",
+   "town": "Johor Bahru",
+   "state": "Johor",
+   "salary_min": 2300,
+   "salary_max": 3000,
+   "required": [
+    "qc_inspection",
+    "aoi_xray",
+    "ipc_standards"
+   ],
+   "nice": [
+    "smt",
+    "spc"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V010",
+   "title": "Operator Mesin Pengacuan Plastik",
+   "masco": "8142",
+   "employer": "Pelangi Plastik Moden Sdn Bhd",
+   "town": "Batu Pahat",
+   "state": "Johor",
+   "salary_min": 1900,
+   "salary_max": 2600,
+   "required": [
+    "plastic_injection",
+    "machine_operation",
+    "qc_inspection"
+   ],
+   "nice": [
+    "lean_5s",
+    "shift_work"
+   ],
+   "days_ago": 8,
+   "type": "Tetap"
+  },
+  {
+   "id": "V011",
+   "title": "Juruteknik Elektrik Industri",
+   "masco": "3113",
+   "employer": "Taman Jaya Fabrikasi Sdn Bhd",
+   "town": "Muar",
+   "state": "Johor",
+   "salary_min": 2600,
+   "salary_max": 3600,
+   "required": [
+    "electrical_wiring",
+    "troubleshooting",
+    "plc",
+    "safety_osh"
+   ],
+   "nice": [
+    "hmi_scada",
+    "sensors_control",
+    "blueprint"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V012",
+   "title": "Operator Pengeluaran Am",
+   "masco": "8189",
+   "employer": "Nusa Perintis Makanan Sdn Bhd",
+   "town": "Segamat",
+   "state": "Johor",
+   "salary_min": 1800,
+   "salary_max": 2300,
+   "required": [
+    "machine_operation",
+    "qc_inspection",
+    "food_safety"
+   ],
+   "nice": [
+    "lean_5s",
+    "packing_labelling",
+    "shift_work"
+   ],
+   "days_ago": 9,
+   "type": "Tetap"
+  },
+  {
+   "id": "V013",
+   "title": "Operator Pembungkusan dan Pelabelan",
+   "masco": "8183",
+   "employer": "Harmoni Pembungkusan Sdn Bhd",
+   "town": "Pasir Gudang",
+   "state": "Johor",
+   "salary_min": 1800,
+   "salary_max": 2300,
+   "required": [
+    "packing_labelling",
+    "machine_operation"
+   ],
+   "nice": [
+    "qc_inspection",
+    "forklift"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V014",
+   "title": "Juruteknik Penyelenggaraan Mekanikal",
+   "masco": "3115",
+   "employer": "Pasak Jentera Utama Sdn Bhd",
+   "town": "Pasir Gudang",
+   "state": "Johor",
+   "salary_min": 2600,
+   "salary_max": 3500,
+   "required": [
+    "preventive_maintenance",
+    "troubleshooting",
+    "pneumatic_hydraulic",
+    "blueprint"
+   ],
+   "nice": [
+    "plc",
+    "welding",
+    "safety_osh"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V015",
+   "title": "Juruteknik Ujian Produk",
+   "masco": "3114",
+   "employer": "Lembah Sensor Teknologi Sdn Bhd",
+   "town": "Kulai",
+   "state": "Johor",
+   "salary_min": 2500,
+   "salary_max": 3300,
+   "required": [
+    "electronics_basic",
+    "troubleshooting",
+    "metrology"
+   ],
+   "nice": [
+    "plc",
+    "soldering",
+    "smt"
+   ],
+   "days_ago": 10,
+   "type": "Tetap"
+  },
+  {
+   "id": "V016",
+   "title": "Jurutera Proses Pengeluaran",
+   "masco": "2141",
+   "employer": "Perdana Mikroelektronik Sdn Bhd",
+   "town": "Iskandar Puteri",
+   "state": "Johor",
+   "salary_min": 4800,
+   "salary_max": 6800,
+   "required": [
+    "production_planning",
+    "spc",
+    "lean_5s",
+    "iso_sop"
+   ],
+   "nice": [
+    "plc",
+    "project_management",
+    "cad"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V017",
+   "title": "Operator CNC",
+   "masco": "7223",
+   "employer": "Ketapang Pemesinan Sdn Bhd",
+   "town": "Skudai",
+   "state": "Johor",
+   "salary_min": 2200,
+   "salary_max": 3100,
+   "required": [
+    "cnc_machining",
+    "blueprint",
+    "metrology"
+   ],
+   "nice": [
+    "machine_operation",
+    "cad"
+   ],
+   "days_ago": 11,
+   "type": "Tetap"
+  },
+  {
+   "id": "V018",
+   "title": "Operator Forklift",
+   "masco": "8344",
+   "employer": "Alam Logistik Nusantara Sdn Bhd",
+   "town": "Batu Pahat",
+   "state": "Johor",
+   "salary_min": 1900,
+   "salary_max": 2600,
+   "required": [
+    "forklift",
+    "warehouse",
+    "safety_osh"
+   ],
+   "nice": [
+    "erp_sap",
+    "shift_work"
+   ],
+   "days_ago": 2,
+   "type": "Tetap"
+  },
+  {
+   "id": "V019",
+   "title": "Pemandu Lori Berat (Kelas E)",
+   "masco": "8332",
+   "employer": "Samudera Pengangkutan Sdn Bhd",
+   "town": "Pasir Gudang",
+   "state": "Johor",
+   "salary_min": 2400,
+   "salary_max": 3600,
+   "required": [
+    "heavy_driving",
+    "licence_gdl",
+    "logistics_dispatch"
+   ],
+   "nice": [
+    "safety_osh",
+    "customs_forwarding"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V020",
+   "title": "Pemandu Lori 10 Tan",
+   "masco": "8332",
+   "employer": "Wawasan Edaran Sdn Bhd",
+   "town": "Klang",
+   "state": "Selangor",
+   "salary_min": 2300,
+   "salary_max": 3200,
+   "required": [
+    "heavy_driving",
+    "licence_gdl",
+    "safety_osh"
+   ],
+   "nice": [
+    "logistics_dispatch",
+    "shift_work"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V021",
+   "title": "Pemandu Prime Mover (Kontena)",
+   "masco": "8332",
+   "employer": "Pelabuhan Utara Kargo Sdn Bhd",
+   "town": "Perai",
+   "state": "Pulau Pinang",
+   "salary_min": 2800,
+   "salary_max": 4000,
+   "required": [
+    "heavy_driving",
+    "licence_gdl",
+    "safety_osh"
+   ],
+   "nice": [
+    "customs_forwarding",
+    "shift_work"
+   ],
+   "days_ago": 7,
+   "type": "Tetap"
+  },
+  {
+   "id": "V022",
+   "title": "Pembantu Gudang",
+   "masco": "9333",
+   "employer": "Titian Rantaian Bekalan Sdn Bhd",
+   "town": "Johor Bahru",
+   "state": "Johor",
+   "salary_min": 1800,
+   "salary_max": 2300,
+   "required": [
+    "warehouse",
+    "safety_osh"
+   ],
+   "nice": [
+    "forklift",
+    "erp_sap"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V023",
+   "title": "Kerani Stor dan Inventori",
+   "masco": "4321",
+   "employer": "Gemilang Pengedaran Sdn Bhd",
+   "town": "Muar",
+   "state": "Johor",
+   "salary_min": 2000,
+   "salary_max": 2700,
+   "required": [
+    "warehouse",
+    "document_control",
+    "excel"
+   ],
+   "nice": [
+    "erp_sap",
+    "forklift"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V024",
+   "title": "Penghantar Barang (Van)",
+   "masco": "8322",
+   "employer": "Kilat Kurier Nusa Sdn Bhd",
+   "town": "Seremban",
+   "state": "Negeri Sembilan",
+   "salary_min": 1900,
+   "salary_max": 2800,
+   "required": [
+    "licence_car",
+    "logistics_dispatch",
+    "customer_service"
+   ],
+   "nice": [
+    "heavy_driving"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V025",
+   "title": "Eksekutif Penghantaran dan Kastam",
+   "masco": "3331",
+   "employer": "Jambatan Dagang Sdn Bhd",
+   "town": "Johor Bahru",
+   "state": "Johor",
+   "salary_min": 3000,
+   "salary_max": 4200,
+   "required": [
+    "customs_forwarding",
+    "excel",
+    "logistics_dispatch"
+   ],
+   "nice": [
+    "erp_sap",
+    "english"
+   ],
+   "days_ago": 8,
+   "type": "Tetap"
+  },
+  {
+   "id": "V026",
+   "title": "Operator Jentera Berat (Excavator)",
+   "masco": "8342",
+   "employer": "Teguh Tanah Binaan Sdn Bhd",
+   "town": "Kuantan",
+   "state": "Pahang",
+   "salary_min": 2500,
+   "salary_max": 3500,
+   "required": [
+    "crane_operation",
+    "safety_osh"
+   ],
+   "nice": [
+    "blueprint"
+   ],
+   "days_ago": 9,
+   "type": "Tetap"
+  },
+  {
+   "id": "V027",
+   "title": "Pemandu Bas Pekerja",
+   "masco": "8331",
+   "employer": "Sentosa Bas Persiaran Sdn Bhd",
+   "town": "Nilai",
+   "state": "Negeri Sembilan",
+   "salary_min": 2100,
+   "salary_max": 2800,
+   "required": [
+    "psv",
+    "safety_osh"
+   ],
+   "nice": [
+    "shift_work"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V028",
+   "title": "Jurukimpal (MIG/TIG)",
+   "masco": "7212",
+   "employer": "Perkasa Fabrikasi Besi Sdn Bhd",
+   "town": "Pasir Gudang",
+   "state": "Johor",
+   "salary_min": 2400,
+   "salary_max": 3800,
+   "required": [
+    "welding",
+    "blueprint",
+    "fabrication"
+   ],
+   "nice": [
+    "safety_osh",
+    "crane_operation"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V029",
+   "title": "Jurukimpal Struktur",
+   "masco": "7212",
+   "employer": "Karisma Struktur Keluli Sdn Bhd",
+   "town": "Kuantan",
+   "state": "Pahang",
+   "salary_min": 2500,
+   "salary_max": 3900,
+   "required": [
+    "welding",
+    "fabrication",
+    "blueprint"
+   ],
+   "nice": [
+    "safety_osh",
+    "scaffolding"
+   ],
+   "days_ago": 12,
+   "type": "Tetap"
+  },
+  {
+   "id": "V030",
+   "title": "Juruelektrik Bertauliah",
+   "masco": "7411",
+   "employer": "Cahaya Kuasa Elektrik Sdn Bhd",
+   "town": "Melaka",
+   "state": "Melaka",
+   "salary_min": 2400,
+   "salary_max": 3400,
+   "required": [
+    "electrical_wiring",
+    "blueprint",
+    "safety_osh"
+   ],
+   "nice": [
+    "plc",
+    "troubleshooting"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V031",
+   "title": "Juruteknik Penyaman Udara",
+   "masco": "7127",
+   "employer": "Dingin Sejuk Servis Sdn Bhd",
+   "town": "Shah Alam",
+   "state": "Selangor",
+   "salary_min": 2300,
+   "salary_max": 3300,
+   "required": [
+    "hvac",
+    "troubleshooting",
+    "electrical_wiring"
+   ],
+   "nice": [
+    "safety_osh"
+   ],
+   "days_ago": 7,
+   "type": "Tetap"
+  },
+  {
+   "id": "V032",
+   "title": "Mekanik Kenderaan",
+   "masco": "7231",
+   "employer": "Roda Maju Automotif Sdn Bhd",
+   "town": "Ipoh",
+   "state": "Perak",
+   "salary_min": 2100,
+   "salary_max": 3200,
+   "required": [
+    "automotive_service",
+    "troubleshooting"
+   ],
+   "nice": [
+    "hybrid_ev",
+    "licence_car"
+   ],
+   "days_ago": 10,
+   "type": "Tetap"
+  },
+  {
+   "id": "V033",
+   "title": "Penyelia Tapak Binaan",
+   "masco": "3123",
+   "employer": "Bina Cekap Jaya Sdn Bhd",
+   "town": "Kota Kinabalu",
+   "state": "Sabah",
+   "salary_min": 3500,
+   "salary_max": 5000,
+   "required": [
+    "site_supervision",
+    "safety_osh",
+    "blueprint",
+    "leadership"
+   ],
+   "nice": [
+    "project_management",
+    "surveying"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V034",
+   "title": "Tukang Paip",
+   "masco": "7126",
+   "employer": "Aliran Jernih Perkhidmatan Sdn Bhd",
+   "town": "Kajang",
+   "state": "Selangor",
+   "salary_min": 2100,
+   "salary_max": 3000,
+   "required": [
+    "plumbing",
+    "blueprint"
+   ],
+   "nice": [
+    "safety_osh"
+   ],
+   "days_ago": 14,
+   "type": "Tetap"
+  },
+  {
+   "id": "V035",
+   "title": "Pemasang Perancah",
+   "masco": "7119",
+   "employer": "Mercu Perancah Sdn Bhd",
+   "town": "Bintulu",
+   "state": "Sarawak",
+   "salary_min": 2400,
+   "salary_max": 3400,
+   "required": [
+    "scaffolding",
+    "safety_osh"
+   ],
+   "nice": [
+    "crane_operation"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V036",
+   "title": "Juruteknik Instrumen dan Kawalan",
+   "masco": "3139",
+   "employer": "Gas Cerah Teknologi Sdn Bhd",
+   "town": "Kemaman",
+   "state": "Terengganu",
+   "salary_min": 3200,
+   "salary_max": 4600,
+   "required": [
+    "plc",
+    "hmi_scada",
+    "sensors_control",
+    "troubleshooting"
+   ],
+   "nice": [
+    "safety_osh",
+    "preventive_maintenance"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V037",
+   "title": "Kerani Akaun",
+   "masco": "4311",
+   "employer": "Bintang Permai Trading Sdn Bhd",
+   "town": "Batu Pahat",
+   "state": "Johor",
+   "salary_min": 2000,
+   "salary_max": 2700,
+   "required": [
+    "bookkeeping",
+    "excel",
+    "ms_office"
+   ],
+   "nice": [
+    "accounting_software",
+    "payroll"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V038",
+   "title": "Pembantu Tadbir (Perkeranian)",
+   "masco": "4419",
+   "employer": "Seri Murni Perkhidmatan Sdn Bhd",
+   "town": "Johor Bahru",
+   "state": "Johor",
+   "salary_min": 1900,
+   "salary_max": 2500,
+   "required": [
+    "admin_support",
+    "ms_office",
+    "document_control"
+   ],
+   "nice": [
+    "data_entry",
+    "english"
+   ],
+   "days_ago": 2,
+   "type": "Tetap"
+  },
+  {
+   "id": "V039",
+   "title": "Pegawai Kemasukan Data",
+   "masco": "4132",
+   "employer": "Data Lestari Sdn Bhd",
+   "town": "Kuala Lumpur",
+   "state": "W.P. Kuala Lumpur",
+   "salary_min": 1900,
+   "salary_max": 2500,
+   "required": [
+    "data_entry",
+    "excel"
+   ],
+   "nice": [
+    "ms_office",
+    "english"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V040",
+   "title": "Eksekutif Pentadbiran",
+   "masco": "3343",
+   "employer": "Sri Sinar Properti Sdn Bhd",
+   "town": "Petaling Jaya",
+   "state": "Selangor",
+   "salary_min": 2800,
+   "salary_max": 3800,
+   "required": [
+    "admin_support",
+    "ms_office",
+    "document_control",
+    "english"
+   ],
+   "nice": [
+    "excel",
+    "hr_admin"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V041",
+   "title": "Kerani Gaji",
+   "masco": "4313",
+   "employer": "Nusantara Pelaburan Sdn Bhd",
+   "town": "Melaka",
+   "state": "Melaka",
+   "salary_min": 2200,
+   "salary_max": 3000,
+   "required": [
+    "payroll",
+    "excel"
+   ],
+   "nice": [
+    "accounting_software",
+    "ms_office"
+   ],
+   "days_ago": 9,
+   "type": "Tetap"
+  },
+  {
+   "id": "V042",
+   "title": "Eksekutif Akaun",
+   "masco": "2411",
+   "employer": "Rimba Raya Holdings Sdn Bhd",
+   "town": "Kuala Lumpur",
+   "state": "W.P. Kuala Lumpur",
+   "salary_min": 3200,
+   "salary_max": 4600,
+   "required": [
+    "bookkeeping",
+    "accounting_software",
+    "excel"
+   ],
+   "nice": [
+    "payroll",
+    "english"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V043",
+   "title": "Penyambut Tetamu dan Pembantu Pejabat",
+   "masco": "4226",
+   "employer": "Klinik Mesra Keluarga Sdn Bhd",
+   "town": "Kuantan",
+   "state": "Pahang",
+   "salary_min": 1800,
+   "salary_max": 2300,
+   "required": [
+    "customer_service",
+    "admin_support"
+   ],
+   "nice": [
+    "ms_office",
+    "data_entry"
+   ],
+   "days_ago": 7,
+   "type": "Tetap"
+  },
+  {
+   "id": "V044",
+   "title": "Pegawai Khidmat Pelanggan",
+   "masco": "4222",
+   "employer": "Talian Mesra Pelanggan Sdn Bhd",
+   "town": "Cyberjaya",
+   "state": "Selangor",
+   "salary_min": 2100,
+   "salary_max": 3000,
+   "required": [
+    "customer_service",
+    "english",
+    "ms_office"
+   ],
+   "nice": [
+    "mandarin",
+    "tamil"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V045",
+   "title": "Eksekutif Pembelian",
+   "masco": "3323",
+   "employer": "Cahaya Teknik Pembuatan Sdn Bhd",
+   "town": "Kulai",
+   "state": "Johor",
+   "salary_min": 3000,
+   "salary_max": 4200,
+   "required": [
+    "purchasing",
+    "excel",
+    "erp_sap"
+   ],
+   "nice": [
+    "english",
+    "iso_sop"
+   ],
+   "days_ago": 8,
+   "type": "Tetap"
+  },
+  {
+   "id": "V046",
+   "title": "Pembantu Jualan Kedai",
+   "masco": "5223",
+   "employer": "Pasar Mesra Runcit Sdn Bhd",
+   "town": "Muar",
+   "state": "Johor",
+   "salary_min": 1700,
+   "salary_max": 2200,
+   "required": [
+    "sales",
+    "customer_service",
+    "cashier_pos"
+   ],
+   "nice": [
+    "mandarin"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V047",
+   "title": "Penyelia Kedai Runcit",
+   "masco": "5222",
+   "employer": "Ladang Segar Mart Sdn Bhd",
+   "town": "Seremban",
+   "state": "Negeri Sembilan",
+   "salary_min": 2300,
+   "salary_max": 3000,
+   "required": [
+    "sales",
+    "leadership",
+    "cashier_pos",
+    "customer_service"
+   ],
+   "nice": [
+    "erp_sap",
+    "budgeting"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V048",
+   "title": "Juruwang",
+   "masco": "4211",
+   "employer": "Bank Rakyat Mikro Sdn Bhd",
+   "town": "Alor Setar",
+   "state": "Kedah",
+   "salary_min": 2000,
+   "salary_max": 2800,
+   "required": [
+    "cashier_pos",
+    "customer_service",
+    "bookkeeping"
+   ],
+   "nice": [
+    "english"
+   ],
+   "days_ago": 10,
+   "type": "Tetap"
+  },
+  {
+   "id": "V049",
+   "title": "Pelayan Restoran",
+   "masco": "5131",
+   "employer": "Warung Selera Kampung Sdn Bhd",
+   "town": "Kota Bharu",
+   "state": "Kelantan",
+   "salary_min": 1700,
+   "salary_max": 2100,
+   "required": [
+    "service_hospitality",
+    "customer_service"
+   ],
+   "nice": [
+    "food_safety"
+   ],
+   "days_ago": 2,
+   "type": "Tetap"
+  },
+  {
+   "id": "V050",
+   "title": "Pembantu Dapur",
+   "masco": "9411",
+   "employer": "Kafe Laut Biru Sdn Bhd",
+   "town": "Kuala Terengganu",
+   "state": "Terengganu",
+   "salary_min": 1700,
+   "salary_max": 2200,
+   "required": [
+    "cooking",
+    "food_safety"
+   ],
+   "nice": [
+    "service_hospitality"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V051",
+   "title": "Pengawal Keselamatan",
+   "masco": "5414",
+   "employer": "Perisai Jaga Sdn Bhd",
+   "town": "Johor Bahru",
+   "state": "Johor",
+   "salary_min": 1800,
+   "salary_max": 2500,
+   "required": [
+    "security_guarding",
+    "shift_work"
+   ],
+   "nice": [
+    "safety_osh"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V052",
+   "title": "Tukang Cuci dan Pembersihan Premis",
+   "masco": "9112",
+   "employer": "Bersih Kilat Servis Sdn Bhd",
+   "town": "Kuching",
+   "state": "Sarawak",
+   "salary_min": 1700,
+   "salary_max": 2100,
+   "required": [
+    "cleaning"
+   ],
+   "nice": [
+    "safety_osh"
+   ],
+   "days_ago": 8,
+   "type": "Tetap"
+  },
+  {
+   "id": "V053",
+   "title": "Pembangun Perisian Junior (Python)",
+   "masco": "2512",
+   "employer": "Digital Pintar Teknologi Sdn Bhd",
+   "town": "Cyberjaya",
+   "state": "Selangor",
+   "salary_min": 3500,
+   "salary_max": 5200,
+   "required": [
+    "python",
+    "sql_db",
+    "git"
+   ],
+   "nice": [
+    "javascript",
+    "cloud",
+    "testing_qa"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V054",
+   "title": "Pembangun Web (PHP/Laravel)",
+   "masco": "2513",
+   "employer": "Kreatif Laman Web Sdn Bhd",
+   "town": "Kuala Lumpur",
+   "state": "W.P. Kuala Lumpur",
+   "salary_min": 3000,
+   "salary_max": 4800,
+   "required": [
+    "php_web",
+    "sql_db",
+    "git"
+   ],
+   "nice": [
+    "javascript"
+   ],
+   "days_ago": 6,
+   "type": "Tetap"
+  },
+  {
+   "id": "V055",
+   "title": "Juruteknik Sokongan IT",
+   "masco": "3512",
+   "employer": "Pantas Sistem Perniagaan Sdn Bhd",
+   "town": "Bayan Lepas",
+   "state": "Pulau Pinang",
+   "salary_min": 2400,
+   "salary_max": 3400,
+   "required": [
+    "it_support",
+    "networking",
+    "ms_office"
+   ],
+   "nice": [
+    "linux_server",
+    "customer_service"
+   ],
+   "days_ago": 3,
+   "type": "Tetap"
+  },
+  {
+   "id": "V056",
+   "title": "Juruteknik Rangkaian",
+   "masco": "3513",
+   "employer": "Gentian Cepat Komunikasi Sdn Bhd",
+   "town": "Seremban",
+   "state": "Negeri Sembilan",
+   "salary_min": 2600,
+   "salary_max": 3600,
+   "required": [
+    "networking",
+    "it_support",
+    "linux_server"
+   ],
+   "nice": [
+    "cybersecurity"
+   ],
+   "days_ago": 9,
+   "type": "Tetap"
+  },
+  {
+   "id": "V057",
+   "title": "Pentadbir Sistem",
+   "masco": "2522",
+   "employer": "Awan Selatan Hosting Sdn Bhd",
+   "town": "Johor Bahru",
+   "state": "Johor",
+   "salary_min": 4000,
+   "salary_max": 6000,
+   "required": [
+    "linux_server",
+    "networking",
+    "cloud"
+   ],
+   "nice": [
+    "python",
+    "cybersecurity"
+   ],
+   "days_ago": 5,
+   "type": "Tetap"
+  },
+  {
+   "id": "V058",
+   "title": "Eksekutif Pemasaran Digital",
+   "masco": "2431",
+   "employer": "Warna Jenama Kreatif Sdn Bhd",
+   "town": "George Town",
+   "state": "Pulau Pinang",
+   "salary_min": 2800,
+   "salary_max": 4200,
+   "required": [
+    "digital_marketing",
+    "sales",
+    "english"
+   ],
+   "nice": [
+    "data_analysis"
+   ],
+   "days_ago": 7,
+   "type": "Tetap"
+  },
+  {
+   "id": "V059",
+   "title": "Operator Pengeluaran (Semikonduktor)",
+   "masco": "8212",
+   "employer": "Pulau Mutiara Semikonduktor Sdn Bhd",
+   "town": "Bayan Lepas",
+   "state": "Pulau Pinang",
+   "salary_min": 2100,
+   "salary_max": 2900,
+   "required": [
+    "machine_operation",
+    "esd",
+    "qc_inspection",
+    "shift_work"
+   ],
+   "nice": [
+    "smt",
+    "aoi_xray"
+   ],
+   "days_ago": 2,
+   "type": "Tetap"
+  },
+  {
+   "id": "V060",
+   "title": "Juruteknik Peralatan Semikonduktor",
+   "masco": "3114",
+   "employer": "Lembah Silikon Pulau Sdn Bhd",
+   "town": "Kulim",
+   "state": "Kedah",
+   "salary_min": 2900,
+   "salary_max": 4000,
+   "required": [
+    "troubleshooting",
+    "electronics_basic",
+    "preventive_maintenance"
+   ],
+   "nice": [
+    "plc",
+    "esd"
+   ],
+   "days_ago": 4,
+   "type": "Tetap"
+  },
+  {
+   "id": "V061",
+   "title": "Penyelia Gudang",
+   "masco": "1324",
+   "employer": "Taiping Edaran Pusat Sdn Bhd",
+   "town": "Taiping",
+   "state": "Perak",
+   "salary_min": 3000,
+   "salary_max": 4200,
+   "required": [
+    "warehouse",
+    "leadership",
+    "erp_sap"
+   ],
+   "nice": [
+    "forklift",
+    "budgeting"
+   ],
+   "days_ago": 12,
+   "type": "Tetap"
+  }
+ ]
+}
